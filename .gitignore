@@ -1,0 +1,6 @@
+node_modules/
+*.bak
+fix_cache.json
+game_lookups_cache.json
+hds_search_cache.json
+*_report.json
