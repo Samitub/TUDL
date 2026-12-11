@@ -1,0 +1,65 @@
+name: Denni aktualizace dat
+
+on:
+  schedule:
+    - cron: '0 4 * * *'   # každý den ve 4:00 UTC (5:00 nebo 6:00 u nás)
+  workflow_dispatch:       # tlačítko "Run workflow" pro ruční spuštění
+
+permissions:
+  contents: write          # workflow smí commitnout změněné JSONy
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      # Skripty se pouštějí z kořene repozitáře, ať se *_list.json zapíšou tam.
+      # Názvy souborů uprav přesně podle složek (velikost písmen na Linuxu záleží).
+      # continue-on-error: když jeden zdroj selže, ostatní se stáhnou dál.
+
+      - name: AREDL
+        run: node AREDL/AREDL.js
+        continue-on-error: true
+
+      - name: NCDL
+        run: node NCDL/NCDL.js
+        continue-on-error: true
+
+      - name: IDS
+        run: node IDS/IDS.js
+        continue-on-error: true
+
+      - name: HDS
+        run: node HDS/HDS.js
+        continue-on-error: true
+
+      - name: NLW_LW
+        run: node NLW_LW/NLW_LW.js
+        continue-on-error: true
+
+      # Připraveno na později:
+      # - name: GDDL
+      #   run: node GDDL/GDDL.js
+      #   continue-on-error: true
+      # - name: GDDP
+      #   run: node GDDP/GDDP.js
+      #   continue-on-error: true
+      # - name: Merge
+      #   run: node merge.js
+
+      - name: Save changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add *_list.json tudl_master.json 2>/dev/null || git add *_list.json
+          if git diff --cached --quiet; then
+            echo "Žádné změny."
+          else
+            git commit -m "Denní aktualizace dat $(date -u +%F)"
+            git push
+          fi
