@@ -195,7 +195,7 @@ async function buildIDSList() {
 
       list.push({
         id: level.id,
-        name: level.name.replace(/\s+/g, ' ').trim(),
+        name: level.name,
         creator: level.creator.trim(),
         tiers: {
           ids: level.tier.replace(/\s+/g, ' ').trim()
