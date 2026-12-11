@@ -221,26 +221,6 @@ async function buildNLWLWMaster() {
     const uniqueLevelsMap = new Map();
     const levelsWithoutId = [];
 
-    // Merciless levely z NLW si vezmou popis z LW (párování podle ID)
-    const lwById = new Map(lwLevels.map(level => [String(level.id), level]));
-    for (const level of nlwLevels.filter(level => level.tiers.nlw_lw === 'Merciless')) 
-    {
-      const lw = lwById.get(String(level.id));
-      if (lw?.notes) level.notes = lw.notes;
-      else console.log(`Merciless bez LW popisu: ${level.name}`);
-    }
-
-    for (const level of combinedLevels) {
-      if (level.id !== null && level.id !== undefined) {
-        const stringId = String(level.id);
-        if (!uniqueLevelsMap.has(stringId)) {
-          uniqueLevelsMap.set(stringId, level);
-        }
-      } else {
-        levelsWithoutId.push(level);
-      }
-    }
-
     const finalMasterList = [...Array.from(uniqueLevelsMap.values()), ...levelsWithoutId];
 
     checkLw(finalMasterList, aredl);
