@@ -1,31 +1,5 @@
 [
   {
-    "id": 136107495,
-    "name": "Bisharp Minor",
-    "creator": "Fawxu",
-    "tiers": {
-      "ncdl": 0
-    },
-    "stats": {
-      "enjoyment": 65.63,
-      "length": "1:12",
-      "victors": 18,
-      "coins": 0,
-      "rating": "Featured",
-      "difficulty": "Extreme Demon",
-      "game_version": "2.2",
-      "worst_fail": 87
-    },
-    "verifier": "Fawxu",
-    "extra": false,
-    "description": "Started as a Sharp Minor pastiche, ended up more like a re-imagining of Flat Major or something. Hope you like it anyways :) #DemonTime",
-    "packs": [],
-    "ncdl_id": 207,
-    "added": null,
-    "history": [],
-    "copies": []
-  },
-  {
     "id": 144988390,
     "name": "Antarctic Lights",
     "creator": "declanlc & more",
@@ -720,12 +694,12 @@
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.2",
       "worst_fail": 96
     },
-    "verifier": null,
+    "verifier": "BigThunder556",
     "extra": true,
-    "description": null,
+    "description": "Started in 2017 by Walroose, finished in 2024 by MercuryDT and more | verified by BigThunder556",
     "packs": [
       "Epic Pack V2"
     ],
@@ -913,12 +887,12 @@
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.2",
       "worst_fail": 74
     },
-    "verifier": null,
+    "verifier": "Inverse",
     "extra": false,
-    "description": null,
+    "description": "My first solo extremo demo. I verified this map in 2,594 attempts (22k old attempts on a buffed version) (update verified by Inverse)",
     "packs": [
       "Space Pack V4",
       "Hot Pack"
@@ -1279,12 +1253,12 @@
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 89
     },
-    "verifier": null,
+    "verifier": "kyoto",
     "extra": false,
-    "description": null,
+    "description": "verified by harry styles",
     "packs": [
       "Weather Trilogy",
       "EndLevel Pack"
@@ -1422,18 +1396,18 @@
       "ncdl": 21
     },
     "stats": {
-      "enjoyment": 59.44,
+      "enjoyment": 59.78,
       "length": "1:10",
-      "victors": 77,
+      "victors": 79,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 94
     },
-    "verifier": null,
+    "verifier": "Dr. Joe",
     "extra": false,
-    "description": null,
+    "description": "Update by Joe",
     "packs": [
       "Paracosm Pack",
       "EndLevel Pack"
@@ -1985,9 +1959,9 @@
       "ncdl": 27
     },
     "stats": {
-      "enjoyment": 71.71,
+      "enjoyment": 71.73,
       "length": "1:00",
-      "victors": 68,
+      "victors": 69,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -2080,17 +2054,17 @@
     },
     "stats": {
       "enjoyment": 47.63,
-      "length": "2:14",
+      "length": "2:16",
       "victors": 29,
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 97
     },
-    "verifier": null,
+    "verifier": "Sillow",
     "extra": false,
-    "description": null,
+    "description": "L|O_O|J Your skull as a child did not drop as hard as this map L|X_X|J L|+_+|J",
     "packs": [
       "Epic Pack V2",
       "Hot Pack",
@@ -2687,9 +2661,9 @@
       "ncdl": 35
     },
     "stats": {
-      "enjoyment": 68.39,
+      "enjoyment": 68.1,
       "length": "1:10",
-      "victors": 117,
+      "victors": 118,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -2817,9 +2791,9 @@
       "ncdl": 37
     },
     "stats": {
-      "enjoyment": 63.97,
+      "enjoyment": 63.88,
       "length": "2:03",
-      "victors": 174,
+      "victors": 175,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -3022,17 +2996,17 @@
     },
     "stats": {
       "enjoyment": 39.35,
-      "length": "1:51",
+      "length": "1:52",
       "victors": 40,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 85
     },
-    "verifier": null,
+    "verifier": "Metalface221",
     "extra": false,
-    "description": null,
+    "description": "Extreme NC demon started in 2.0, second half finished in 2.1 to give a more accurate description. crazy it's actully rated, thanks a lot.",
     "packs": [
       "Space Pack V3",
       "Metalface221 Pack"
@@ -3227,9 +3201,9 @@
       "ncdl": 41
     },
     "stats": {
-      "enjoyment": 82.07,
+      "enjoyment": 82.04,
       "length": "1:27",
-      "victors": 88,
+      "victors": 89,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -3368,17 +3342,17 @@
     },
     "stats": {
       "enjoyment": 63.08,
-      "length": "1:01",
+      "length": "0:00",
       "victors": 59,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.2",
       "worst_fail": 94
     },
-    "verifier": null,
+    "verifier": "ThePrimeEvil",
     "extra": false,
-    "description": null,
+    "description": "Poltergeist Reborn made by Pennutoh and verified by me in 20654 attempts.",
     "packs": [
       "Remake V2 Pack",
       "Pennutoh Pack"
@@ -3663,12 +3637,12 @@
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 62
     },
-    "verifier": null,
+    "verifier": "royen",
     "extra": false,
-    "description": null,
+    "description": "Je taime, tu es genial! Merci davoir joue! Je remercie particulierement samu.",
     "packs": [
       "Remake V2 Pack",
       "1.9 GDPS Pack"
@@ -3750,18 +3724,18 @@
       "ncdl": 47
     },
     "stats": {
-      "enjoyment": 58.63,
+      "enjoyment": 58.91,
       "length": "1:11",
-      "victors": 188,
+      "victors": 189,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "1.9/2.0",
       "worst_fail": 78
     },
-    "verifier": null,
+    "verifier": "Kevelia",
     "extra": false,
-    "description": null,
+    "description": "Another generic NC level",
     "packs": [
       "Lyric Pack II",
       "Bass Pack",
@@ -3844,9 +3818,9 @@
       "ncdl": 48
     },
     "stats": {
-      "enjoyment": 64.32,
+      "enjoyment": 64.11,
       "length": "0:59",
-      "victors": 191,
+      "victors": 192,
       "coins": 2,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -4177,7 +4151,7 @@
       "ncdl": 52
     },
     "stats": {
-      "enjoyment": 55.85,
+      "enjoyment": 55.59,
       "length": "0:58",
       "victors": 59,
       "coins": 0,
@@ -4356,12 +4330,12 @@
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
-      "game_version": null,
+      "game_version": "2.2",
       "worst_fail": 80
     },
-    "verifier": null,
+    "verifier": "Somie",
     "extra": false,
-    "description": null,
+    "description": "\"The everlasting cold of Mt. Circles.\"",
     "packs": [],
     "ncdl_id": 40,
     "added": "2026-01-30",
@@ -4460,11 +4434,45 @@
     ]
   },
   {
+    "id": 136107495,
+    "name": "Bisharp Minor",
+    "creator": "Fawxu",
+    "tiers": {
+      "ncdl": 55
+    },
+    "stats": {
+      "enjoyment": 65.63,
+      "length": "1:12",
+      "victors": 18,
+      "coins": 0,
+      "rating": "Featured",
+      "difficulty": "Extreme Demon",
+      "game_version": "2.2",
+      "worst_fail": 87
+    },
+    "verifier": "Fawxu",
+    "extra": false,
+    "description": "Started as a Sharp Minor pastiche, ended up more like a re-imagining of Flat Major or something. Hope you like it anyways :) #DemonTime",
+    "packs": [],
+    "ncdl_id": 207,
+    "added": "2026-12-11",
+    "history": [
+      {
+        "from": null,
+        "to": 55,
+        "type": "CREATE",
+        "reason": "Below In Circles\nAbove Tung Tung Sahurcles",
+        "date": "2026-12-11"
+      }
+    ],
+    "copies": []
+  },
+  {
     "id": 146066774,
     "name": "Tung Tung Sahurcles",
     "creator": "ArraegenGD",
     "tiers": {
-      "ncdl": 55
+      "ncdl": 56
     },
     "stats": {
       "enjoyment": 68.84,
@@ -4500,12 +4508,12 @@
     "name": "Bangarang",
     "creator": "LP44",
     "tiers": {
-      "ncdl": 56
+      "ncdl": 57
     },
     "stats": {
-      "enjoyment": 56.63,
+      "enjoyment": 57.19,
       "length": "1:30",
-      "victors": 92,
+      "victors": 93,
       "coins": 3,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
@@ -4619,7 +4627,7 @@
     "name": "Redemption",
     "creator": "ZestWagon",
     "tiers": {
-      "ncdl": 57
+      "ncdl": 58
     },
     "stats": {
       "enjoyment": 61.94,
@@ -4739,12 +4747,12 @@
     "name": "No Survivors",
     "creator": "Fawxu",
     "tiers": {
-      "ncdl": 58
+      "ncdl": 59
     },
     "stats": {
-      "enjoyment": 74.22,
+      "enjoyment": 74.14,
       "length": "1:17",
-      "victors": 129,
+      "victors": 130,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -4773,7 +4781,7 @@
     "name": "Nine CircleX",
     "creator": "ViPriN, Rustam, & Zobros",
     "tiers": {
-      "ncdl": 59
+      "ncdl": 60
     },
     "stats": {
       "enjoyment": 48.22,
@@ -4895,7 +4903,7 @@
     "name": "Cant Let Go Circles",
     "creator": "awesomeme360",
     "tiers": {
-      "ncdl": 60
+      "ncdl": 61
     },
     "stats": {
       "enjoyment": 55.21,
@@ -4929,7 +4937,7 @@
     "name": "Time Lapse",
     "creator": "GrenadeofTacos",
     "tiers": {
-      "ncdl": 61
+      "ncdl": 62
     },
     "stats": {
       "enjoyment": 45.71,
@@ -5040,7 +5048,7 @@
     "name": "Falling Stars",
     "creator": "nyseoul",
     "tiers": {
-      "ncdl": 62
+      "ncdl": 63
     },
     "stats": {
       "enjoyment": 48.94,
@@ -5167,7 +5175,7 @@
     "name": "infinite circles v2",
     "creator": "GMDomy",
     "tiers": {
-      "ncdl": 63
+      "ncdl": 64
     },
     "stats": {
       "enjoyment": 45.45,
@@ -5288,7 +5296,7 @@
     "name": "IMPULSE",
     "creator": "jbooster",
     "tiers": {
-      "ncdl": 64
+      "ncdl": 65
     },
     "stats": {
       "enjoyment": 40.39,
@@ -5407,7 +5415,7 @@
     "name": "The Mines Circles",
     "creator": "royen & more",
     "tiers": {
-      "ncdl": 65
+      "ncdl": 66
     },
     "stats": {
       "enjoyment": 57.4,
@@ -5520,7 +5528,7 @@
     "name": "Undergound",
     "creator": "Metalface221",
     "tiers": {
-      "ncdl": 66
+      "ncdl": 67
     },
     "stats": {
       "enjoyment": 68.1,
@@ -5648,7 +5656,7 @@
     "name": "Crimson Clutter",
     "creator": "RedUniverse",
     "tiers": {
-      "ncdl": 67
+      "ncdl": 68
     },
     "stats": {
       "enjoyment": 60.33,
@@ -5774,7 +5782,7 @@
     "name": "hallucinate",
     "creator": "vayulena",
     "tiers": {
-      "ncdl": 68
+      "ncdl": 69
     },
     "stats": {
       "enjoyment": 73.42,
@@ -5894,7 +5902,7 @@
     "name": "Psychedelic Circles",
     "creator": "spuddles",
     "tiers": {
-      "ncdl": 69
+      "ncdl": 70
     },
     "stats": {
       "enjoyment": 50.8,
@@ -6037,12 +6045,12 @@
     "name": "Neliswave",
     "creator": "MaFFaKa & MinAY",
     "tiers": {
-      "ncdl": 70
+      "ncdl": 71
     },
     "stats": {
-      "enjoyment": 66.84,
+      "enjoyment": 67.44,
       "length": "1:00",
-      "victors": 66,
+      "victors": 67,
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Insane Demon",
@@ -6150,7 +6158,7 @@
     "name": "Future Circles",
     "creator": "KeiAs",
     "tiers": {
-      "ncdl": 71
+      "ncdl": 72
     },
     "stats": {
       "enjoyment": 55.91,
@@ -6295,7 +6303,7 @@
     "name": "Sinister Glow",
     "creator": "cherryteam",
     "tiers": {
-      "ncdl": 72
+      "ncdl": 73
     },
     "stats": {
       "enjoyment": 47.11,
@@ -6443,7 +6451,7 @@
     "name": "In Cargill",
     "creator": "LP44",
     "tiers": {
-      "ncdl": 73
+      "ncdl": 74
     },
     "stats": {
       "enjoyment": 68.65,
@@ -6577,7 +6585,7 @@
     "name": "Apollo 13",
     "creator": "Metalface221",
     "tiers": {
-      "ncdl": 74
+      "ncdl": 75
     },
     "stats": {
       "enjoyment": 69.1,
@@ -6736,7 +6744,7 @@
     "name": "Planet Circles",
     "creator": "Liccho & xSolar",
     "tiers": {
-      "ncdl": 75
+      "ncdl": 76
     },
     "stats": {
       "enjoyment": 39.61,
@@ -6898,7 +6906,7 @@
     "name": "Catastrophic",
     "creator": "Lalter",
     "tiers": {
-      "ncdl": 76
+      "ncdl": 77
     },
     "stats": {
       "enjoyment": 57.79,
@@ -7032,7 +7040,7 @@
     "name": "Flat Major",
     "creator": "TigerXero & Metalface221",
     "tiers": {
-      "ncdl": 77
+      "ncdl": 78
     },
     "stats": {
       "enjoyment": 63.62,
@@ -7173,7 +7181,7 @@
     "name": "The Secret Box",
     "creator": "Metalface221",
     "tiers": {
-      "ncdl": 78
+      "ncdl": 79
     },
     "stats": {
       "enjoyment": 67.66,
@@ -7182,12 +7190,12 @@
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 92
     },
-    "verifier": null,
+    "verifier": "Metalface221",
     "extra": false,
-    "description": null,
+    "description": "Nerfed Back down, so it's more \"fun\" now",
     "packs": [
       "Lyric Pack I",
       "Metalface221 Pack"
@@ -7315,7 +7323,7 @@
     "name": "Rubenia",
     "creator": "TeamNPC",
     "tiers": {
-      "ncdl": 79
+      "ncdl": 80
     },
     "stats": {
       "enjoyment": 39.07,
@@ -7496,21 +7504,21 @@
     "name": "Purgatory",
     "creator": "Bonsow",
     "tiers": {
-      "ncdl": 80
+      "ncdl": 81
     },
     "stats": {
-      "enjoyment": 59.64,
+      "enjoyment": 60,
       "length": "1:48",
-      "victors": 94,
+      "victors": 95,
       "coins": 2,
       "rating": "Featured",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.2",
       "worst_fail": 93
     },
-    "verifier": null,
+    "verifier": "Bonsow",
     "extra": false,
-    "description": null,
+    "description": "Escape the Nine Circles and ascend through purgatory",
     "packs": [],
     "ncdl_id": 63,
     "added": "2026-01-30",
@@ -7635,7 +7643,7 @@
     "name": "pulsar",
     "creator": "iIAkariIi & Shiryuu7 (Hacked)",
     "tiers": {
-      "ncdl": 81
+      "ncdl": 82
     },
     "stats": {
       "enjoyment": 61.76,
@@ -7644,12 +7652,12 @@
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 82
     },
     "verifier": null,
     "extra": false,
-    "description": null,
+    "description": "A collab between me and zhander. Honestly he is an amazing creator took 1575 attempts to verify",
     "packs": [
       "Epic Pack V1",
       "Space Pack V2",
@@ -7785,7 +7793,7 @@
     "name": "FaifBass",
     "creator": "NucleusCore34 & WhoIsManiu",
     "tiers": {
-      "ncdl": 82
+      "ncdl": 83
     },
     "stats": {
       "enjoyment": 40.57,
@@ -7794,12 +7802,12 @@
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.0",
       "worst_fail": 93
     },
     "verifier": null,
     "extra": true,
-    "description": null,
+    "description": "THIS IS FAIFBASS! GAMEPLAY BY FAIFTEX, DECORATED BY ME! AREN'T YOU TIRED YET?",
     "packs": [
       "Bass Pack"
     ],
@@ -7919,7 +7927,7 @@
     "name": "Sonic Wave Unlimited",
     "creator": "APTbutAwesome",
     "tiers": {
-      "ncdl": 83
+      "ncdl": 84
     },
     "stats": {
       "enjoyment": 70.23,
@@ -8063,7 +8071,7 @@
     "name": "Antique Circles",
     "creator": "LmAnubis",
     "tiers": {
-      "ncdl": 84
+      "ncdl": 85
     },
     "stats": {
       "enjoyment": 50.26,
@@ -8202,7 +8210,7 @@
     "name": "Power",
     "creator": "ToxYc & Alvaromg15",
     "tiers": {
-      "ncdl": 85
+      "ncdl": 86
     },
     "stats": {
       "enjoyment": 50.67,
@@ -8355,12 +8363,12 @@
     "name": "After Image",
     "creator": "ColinT",
     "tiers": {
-      "ncdl": 86
+      "ncdl": 87
     },
     "stats": {
       "enjoyment": 45.48,
       "length": "1:14",
-      "victors": 92,
+      "victors": 93,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -8510,7 +8518,7 @@
     "name": "Through the Aether",
     "creator": "BibbyDib111",
     "tiers": {
-      "ncdl": 87
+      "ncdl": 88
     },
     "stats": {
       "enjoyment": 58.52,
@@ -8519,12 +8527,12 @@
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 89
     },
-    "verifier": null,
+    "verifier": "BibbyDib111",
     "extra": false,
-    "description": null,
+    "description": "Take a journey through an alternate dimension. My latest attempt at making a NC level, let me know what you think!",
     "packs": [],
     "ncdl_id": 62,
     "added": "2026-01-30",
@@ -8649,7 +8657,7 @@
     "name": "Heritage",
     "creator": "Karma8",
     "tiers": {
-      "ncdl": 88
+      "ncdl": 89
     },
     "stats": {
       "enjoyment": 60.74,
@@ -8690,12 +8698,12 @@
     "name": "Zacarias",
     "creator": "BrazilTeam",
     "tiers": {
-      "ncdl": 89
+      "ncdl": 90
     },
     "stats": {
-      "enjoyment": 76.39,
+      "enjoyment": 75.6,
       "length": "1:02",
-      "victors": 149,
+      "victors": 150,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -8839,12 +8847,12 @@
     "name": "Nine Paws",
     "creator": "MaxyLAND & More",
     "tiers": {
-      "ncdl": 90
+      "ncdl": 91
     },
     "stats": {
-      "enjoyment": 62.1,
+      "enjoyment": 62.38,
       "length": "1:13",
-      "victors": 141,
+      "victors": 142,
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Insane Demon",
@@ -8989,7 +8997,7 @@
     "name": "Frozen Jawbreaker",
     "creator": "ItzMika & Salvador",
     "tiers": {
-      "ncdl": 91
+      "ncdl": 92
     },
     "stats": {
       "enjoyment": 53.35,
@@ -9142,12 +9150,12 @@
     "name": "Carp Minor",
     "creator": "fishbass",
     "tiers": {
-      "ncdl": 92
+      "ncdl": 93
     },
     "stats": {
-      "enjoyment": 69.22,
+      "enjoyment": 69.33,
       "length": "1:17",
-      "victors": 157,
+      "victors": 158,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -9299,21 +9307,21 @@
     "name": "Super Mario Wave",
     "creator": "Toma36",
     "tiers": {
-      "ncdl": 93
+      "ncdl": 94
     },
     "stats": {
-      "enjoyment": 68.76,
+      "enjoyment": 68.57,
       "length": "2:04",
-      "victors": 172,
+      "victors": 173,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 97
     },
-    "verifier": null,
+    "verifier": "Toma36",
     "extra": false,
-    "description": null,
+    "description": "[?] An absolute joke remake of Sonic Wave [?][#] With different gameplay & theme [#][?] Mama Mia [?][#][#]",
     "packs": [
       "Sonic Wave Pack"
     ],
@@ -9405,21 +9413,21 @@
     "name": "Sine Wavs",
     "creator": "Dorami",
     "tiers": {
-      "ncdl": 94
+      "ncdl": 95
     },
     "stats": {
-      "enjoyment": 66.71,
+      "enjoyment": 67.04,
       "length": "1:03",
-      "victors": 232,
+      "victors": 234,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "1.9/2.1",
       "worst_fail": 91
     },
-    "verifier": null,
+    "verifier": "Dorami",
     "extra": false,
-    "description": null,
+    "description": "2022 Update (Pls i'm 100% sure it's way better than before)",
     "packs": [],
     "ncdl_id": 70,
     "added": "2026-01-30",
@@ -9558,12 +9566,12 @@
     "name": "Terraphobia",
     "creator": "Jakalope",
     "tiers": {
-      "ncdl": 95
+      "ncdl": 96
     },
     "stats": {
-      "enjoyment": 73.02,
+      "enjoyment": 73.18,
       "length": "1:02",
-      "victors": 237,
+      "victors": 239,
       "coins": 1,
       "rating": "Rated",
       "difficulty": "Insane Demon",
@@ -9714,7 +9722,7 @@
     "name": "The RealistiK",
     "creator": "SeveranceD (Hacked)",
     "tiers": {
-      "ncdl": 96
+      "ncdl": 97
     },
     "stats": {
       "enjoyment": 56.32,
@@ -9869,7 +9877,7 @@
     "name": "Fishbass",
     "creator": "fishbass",
     "tiers": {
-      "ncdl": 97
+      "ncdl": 98
     },
     "stats": {
       "enjoyment": 71.96,
@@ -9878,12 +9886,12 @@
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Insane Demon",
-      "game_version": null,
+      "game_version": "2.1",
       "worst_fail": 75
     },
-    "verifier": null,
+    "verifier": "IcyTerra",
     "extra": false,
-    "description": null,
+    "description": "you hear about fishbass? (use ldm if using nong)",
     "packs": [
       "Lyric Pack I",
       "Bass Pack",
@@ -10027,7 +10035,7 @@
     "name": "Crying Souls",
     "creator": "Knobbelboy",
     "tiers": {
-      "ncdl": 98
+      "ncdl": 99
     },
     "stats": {
       "enjoyment": 59.18,
@@ -10183,12 +10191,12 @@
     "name": "Poltergeist",
     "creator": "Andromeda GMD",
     "tiers": {
-      "ncdl": 99
+      "ncdl": 100
     },
     "stats": {
       "enjoyment": 60.53,
       "length": "0:59",
-      "victors": 679,
+      "victors": 681,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -10338,7 +10346,7 @@
     "name": "classic",
     "creator": "VERSU5",
     "tiers": {
-      "ncdl": 100
+      "ncdl": 101
     },
     "stats": {
       "enjoyment": 60.02,
@@ -10494,7 +10502,7 @@
     "name": "SuperNova",
     "creator": "Motu",
     "tiers": {
-      "ncdl": 101
+      "ncdl": 102
     },
     "stats": {
       "enjoyment": 62.52,
@@ -10651,12 +10659,12 @@
     "name": "Sonic Wave Universe",
     "creator": "HuyChoiGeoDat & more",
     "tiers": {
-      "ncdl": 102
+      "ncdl": 103
     },
     "stats": {
-      "enjoyment": 73.8,
+      "enjoyment": 74,
       "length": "2:13",
-      "victors": 307,
+      "victors": 309,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -10807,12 +10815,12 @@
     "name": "Sharp Minor",
     "creator": "Giron & ASonicMen",
     "tiers": {
-      "ncdl": 103
+      "ncdl": 104
     },
     "stats": {
-      "enjoyment": 67.35,
+      "enjoyment": 67.44,
       "length": "1:08",
-      "victors": 272,
+      "victors": 273,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -10960,7 +10968,7 @@
     "name": "Classical",
     "creator": "RayOriens",
     "tiers": {
-      "ncdl": 104
+      "ncdl": 105
     },
     "stats": {
       "enjoyment": 39,
@@ -11115,7 +11123,7 @@
     "name": "sharp",
     "creator": "kaval",
     "tiers": {
-      "ncdl": 105
+      "ncdl": 106
     },
     "stats": {
       "enjoyment": 46.96,
@@ -11270,7 +11278,7 @@
     "name": "tipo B",
     "creator": "classic10",
     "tiers": {
-      "ncdl": 106
+      "ncdl": 107
     },
     "stats": {
       "enjoyment": 44.12,
@@ -11425,21 +11433,21 @@
     "name": "Infernity",
     "creator": "Jo2000",
     "tiers": {
-      "ncdl": 107
+      "ncdl": 108
     },
     "stats": {
-      "enjoyment": 54.6,
+      "enjoyment": 54.55,
       "length": "1:20",
-      "victors": 150,
+      "victors": 151,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
-      "game_version": null,
+      "game_version": "2.0/2.2",
       "worst_fail": 74
     },
-    "verifier": null,
+    "verifier": "Jo2000",
     "extra": false,
-    "description": null,
+    "description": "41800 Objects. GL HF to all of you! Thanks to illuminati6, Frotzn and Xaro! Low Detail activator in the first cube!",
     "packs": [
       "Hot Pack"
     ],
@@ -11580,7 +11588,7 @@
     "name": "Ultra Circles",
     "creator": "iIiRulasiIi",
     "tiers": {
-      "ncdl": 108
+      "ncdl": 109
     },
     "stats": {
       "enjoyment": 38.18,
@@ -11735,7 +11743,7 @@
     "name": "Haywire",
     "creator": "Mega0of",
     "tiers": {
-      "ncdl": 109
+      "ncdl": 110
     },
     "stats": {
       "enjoyment": 71.19,
@@ -11891,7 +11899,7 @@
     "name": "Broken Circles",
     "creator": "Stutes & Abyssinia",
     "tiers": {
-      "ncdl": 110
+      "ncdl": 111
     },
     "stats": {
       "enjoyment": 66.1,
@@ -12044,7 +12052,7 @@
     "name": "Ring Trick",
     "creator": "Zoroa",
     "tiers": {
-      "ncdl": 111
+      "ncdl": 112
     },
     "stats": {
       "enjoyment": 70.56,
@@ -12207,7 +12215,7 @@
     "name": "will ferrell",
     "creator": "Elisione",
     "tiers": {
-      "ncdl": 112
+      "ncdl": 113
     },
     "stats": {
       "enjoyment": 69.79,
@@ -12269,7 +12277,7 @@
     "name": "Sweet Dreams",
     "creator": "TrueAspiral",
     "tiers": {
-      "ncdl": 113
+      "ncdl": 114
     },
     "stats": {
       "enjoyment": 50,
@@ -12422,12 +12430,12 @@
     "name": "Silhouette",
     "creator": "Havok",
     "tiers": {
-      "ncdl": 114
+      "ncdl": 115
     },
     "stats": {
-      "enjoyment": 56.72,
+      "enjoyment": 56.64,
       "length": "1:11",
-      "victors": 295,
+      "victors": 296,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -12578,7 +12586,7 @@
     "name": "Sparkling Hope",
     "creator": "Vadi",
     "tiers": {
-      "ncdl": 115
+      "ncdl": 116
     },
     "stats": {
       "enjoyment": 80.87,
@@ -12733,7 +12741,7 @@
     "name": "Astronaut 13",
     "creator": "Minesap",
     "tiers": {
-      "ncdl": 116
+      "ncdl": 117
     },
     "stats": {
       "enjoyment": 65.53,
@@ -12890,12 +12898,12 @@
     "name": "Windy Circles",
     "creator": "KeiAs",
     "tiers": {
-      "ncdl": 117
+      "ncdl": 118
     },
     "stats": {
-      "enjoyment": 68.36,
+      "enjoyment": 68.44,
       "length": "0:57",
-      "victors": 220,
+      "victors": 221,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -13059,7 +13067,7 @@
     "name": "Forward",
     "creator": "joarZ & MaxiS9",
     "tiers": {
-      "ncdl": 118
+      "ncdl": 119
     },
     "stats": {
       "enjoyment": 48.41,
@@ -13120,7 +13128,7 @@
     "name": "Fairydust",
     "creator": "mkComic",
     "tiers": {
-      "ncdl": 119
+      "ncdl": 120
     },
     "stats": {
       "enjoyment": 62.37,
@@ -13297,7 +13305,7 @@
     "name": "Fnafbass",
     "creator": "ThatKai & Farting",
     "tiers": {
-      "ncdl": 120
+      "ncdl": 121
     },
     "stats": {
       "enjoyment": 72.69,
@@ -13467,7 +13475,7 @@
     "name": "Quasar",
     "creator": "Allan",
     "tiers": {
-      "ncdl": 121
+      "ncdl": 122
     },
     "stats": {
       "enjoyment": 69.54,
@@ -13636,7 +13644,7 @@
     "name": "Astronaut 14",
     "creator": "SirZaiss & Alfian10",
     "tiers": {
-      "ncdl": 122
+      "ncdl": 123
     },
     "stats": {
       "enjoyment": 62.98,
@@ -13807,12 +13815,12 @@
     "name": "Paracosm XII",
     "creator": "RheaSilvia",
     "tiers": {
-      "ncdl": 123
+      "ncdl": 124
     },
     "stats": {
-      "enjoyment": 29.59,
+      "enjoyment": 29.77,
       "length": "0:59",
-      "victors": 169,
+      "victors": 170,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -13976,12 +13984,12 @@
     "name": "Flashback",
     "creator": "JustJohn",
     "tiers": {
-      "ncdl": 124
+      "ncdl": 125
     },
     "stats": {
-      "enjoyment": 67.52,
+      "enjoyment": 67.51,
       "length": "1:16",
-      "victors": 72,
+      "victors": 73,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -14010,7 +14018,7 @@
     "name": "Destroyed Circles",
     "creator": "drigonic & more",
     "tiers": {
-      "ncdl": 125
+      "ncdl": 126
     },
     "stats": {
       "enjoyment": 60.3,
@@ -14193,7 +14201,7 @@
     "name": "Mehdi",
     "creator": "Carminius",
     "tiers": {
-      "ncdl": 126
+      "ncdl": 127
     },
     "stats": {
       "enjoyment": 67.63,
@@ -14362,7 +14370,7 @@
     "name": "Trancerounds",
     "creator": "STIKquestion",
     "tiers": {
-      "ncdl": 127
+      "ncdl": 128
     },
     "stats": {
       "enjoyment": 59.67,
@@ -14402,7 +14410,7 @@
     "name": "Starr Circles",
     "creator": "Jakalope & PurplePopcorn",
     "tiers": {
-      "ncdl": 128
+      "ncdl": 129
     },
     "stats": {
       "enjoyment": 60.69,
@@ -14605,7 +14613,7 @@
     "name": "End of the Circles",
     "creator": "Serponge",
     "tiers": {
-      "ncdl": 129
+      "ncdl": 130
     },
     "stats": {
       "enjoyment": 43.96,
@@ -14730,7 +14738,7 @@
     "name": "Headrush",
     "creator": "Toxic GD",
     "tiers": {
-      "ncdl": 130
+      "ncdl": 131
     },
     "stats": {
       "enjoyment": 62.11,
@@ -14900,12 +14908,12 @@
     "name": "Despacito Circles",
     "creator": "Terron, Darwin & Kips",
     "tiers": {
-      "ncdl": 131
+      "ncdl": 132
     },
     "stats": {
       "enjoyment": 63.35,
       "length": "1:01",
-      "victors": 224,
+      "victors": 225,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15069,7 +15077,7 @@
     "name": "Azure",
     "creator": "eddydo",
     "tiers": {
-      "ncdl": 132
+      "ncdl": 133
     },
     "stats": {
       "enjoyment": 72.93,
@@ -15258,12 +15266,12 @@
     "name": "Nine Circles",
     "creator": "Zobros",
     "tiers": {
-      "ncdl": 133
+      "ncdl": 134
     },
     "stats": {
-      "enjoyment": 71.45,
+      "enjoyment": 71.48,
       "length": "1:31",
-      "victors": 909,
+      "victors": 916,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15430,12 +15438,12 @@
     "name": "Jawbreaker",
     "creator": "ZenthicAlpha",
     "tiers": {
-      "ncdl": 134
+      "ncdl": 135
     },
     "stats": {
-      "enjoyment": 72.28,
+      "enjoyment": 72.31,
       "length": "1:02",
-      "victors": 760,
+      "victors": 763,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15600,7 +15608,7 @@
     "name": "Golden Hope",
     "creator": "Terron",
     "tiers": {
-      "ncdl": 135
+      "ncdl": 136
     },
     "stats": {
       "enjoyment": 68.69,
@@ -15769,7 +15777,7 @@
     "name": "Classical",
     "creator": "Hakkou",
     "tiers": {
-      "ncdl": 136
+      "ncdl": 137
     },
     "stats": {
       "enjoyment": 60.27,
@@ -15936,7 +15944,7 @@
     "name": "Dark Angels",
     "creator": "GDTheTactiq",
     "tiers": {
-      "ncdl": 137
+      "ncdl": 138
     },
     "stats": {
       "enjoyment": 59.84,
@@ -15970,7 +15978,7 @@
     "name": "Nomostros Cosmos",
     "creator": "GamerKnight750",
     "tiers": {
-      "ncdl": 138
+      "ncdl": 139
     },
     "stats": {
       "enjoyment": 73.25,
@@ -16148,7 +16156,7 @@
     "name": "SlideTackleCirclesHi",
     "creator": "pocke",
     "tiers": {
-      "ncdl": 139
+      "ncdl": 140
     },
     "stats": {
       "enjoyment": 53.12,
@@ -16188,7 +16196,7 @@
     "name": "Astronaut 13",
     "creator": "Dzeser & VERSU5",
     "tiers": {
-      "ncdl": 140
+      "ncdl": 141
     },
     "stats": {
       "enjoyment": 49.69,
@@ -16365,7 +16373,7 @@
     "name": "Circulatum",
     "creator": "Avelinz & Xaverious",
     "tiers": {
-      "ncdl": 141
+      "ncdl": 142
     },
     "stats": {
       "enjoyment": 59.43,
@@ -16539,7 +16547,7 @@
     "name": "Bass City",
     "creator": "Sillow",
     "tiers": {
-      "ncdl": 142
+      "ncdl": 143
     },
     "stats": {
       "enjoyment": 61.3,
@@ -16575,7 +16583,7 @@
     "name": "ACCELERATOR",
     "creator": "rustere",
     "tiers": {
-      "ncdl": 143
+      "ncdl": 144
     },
     "stats": {
       "enjoyment": 57.95,
@@ -16753,7 +16761,7 @@
     "name": "Broken Reality",
     "creator": "Zerenity",
     "tiers": {
-      "ncdl": 144
+      "ncdl": 145
     },
     "stats": {
       "enjoyment": 64.35,
@@ -16927,7 +16935,7 @@
     "name": "Blacklight",
     "creator": "Pan",
     "tiers": {
-      "ncdl": 145
+      "ncdl": 146
     },
     "stats": {
       "enjoyment": 61.64,
@@ -17101,7 +17109,7 @@
     "name": "Bakuretsu",
     "creator": "Fairfax & RehanZ",
     "tiers": {
-      "ncdl": 146
+      "ncdl": 147
     },
     "stats": {
       "enjoyment": 54.27,
@@ -17289,12 +17297,12 @@
     "name": "Evil",
     "creator": "IiDeaychawooiI",
     "tiers": {
-      "ncdl": 147
+      "ncdl": 148
     },
     "stats": {
-      "enjoyment": 57.8,
+      "enjoyment": 57.88,
       "length": "1:11",
-      "victors": 244,
+      "victors": 245,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -17477,7 +17485,7 @@
     "name": "Tengu Wind",
     "creator": "Shemo",
     "tiers": {
-      "ncdl": 148
+      "ncdl": 149
     },
     "stats": {
       "enjoyment": 69.64,
@@ -17672,7 +17680,7 @@
     "name": "Sharp Reflex",
     "creator": "FandaIsAFK",
     "tiers": {
-      "ncdl": 149
+      "ncdl": 150
     },
     "stats": {
       "enjoyment": 61.18,
@@ -17706,7 +17714,7 @@
     "name": "The Realistic",
     "creator": "softable",
     "tiers": {
-      "ncdl": 150
+      "ncdl": 151
     },
     "stats": {
       "enjoyment": 62.14,
@@ -17897,7 +17905,7 @@
     "name": "Psycho Burst",
     "creator": "qiomiin",
     "tiers": {
-      "ncdl": 151
+      "ncdl": 152
     },
     "stats": {
       "enjoyment": 64.4,
@@ -17931,7 +17939,7 @@
     "name": "Meteoric Debris",
     "creator": "Shemo",
     "tiers": {
-      "ncdl": 152
+      "ncdl": 153
     },
     "stats": {
       "enjoyment": 64.25,
@@ -18144,7 +18152,7 @@
     "name": "Figures",
     "creator": "Glittershroom",
     "tiers": {
-      "ncdl": 153
+      "ncdl": 154
     },
     "stats": {
       "enjoyment": 56.71,
@@ -18356,12 +18364,12 @@
     "name": "Stella Circulos",
     "creator": "BranSilver",
     "tiers": {
-      "ncdl": 154
+      "ncdl": 155
     },
     "stats": {
       "enjoyment": 77.34,
       "length": "1:10",
-      "victors": 224,
+      "victors": 225,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -18483,7 +18491,7 @@
     "name": "Fear Me",
     "creator": "CrisPy Dash",
     "tiers": {
-      "ncdl": 155
+      "ncdl": 156
     },
     "stats": {
       "enjoyment": 66.03,
@@ -18690,7 +18698,7 @@
     "name": "Ultra Fairydust",
     "creator": "iIiRulasiIi",
     "tiers": {
-      "ncdl": 156
+      "ncdl": 157
     },
     "stats": {
       "enjoyment": 59.43,
@@ -18894,7 +18902,7 @@
     "name": "AnotherCircles",
     "creator": "Zyzyx",
     "tiers": {
-      "ncdl": 157
+      "ncdl": 158
     },
     "stats": {
       "enjoyment": 59.12,
@@ -19096,12 +19104,12 @@
     "name": "Paracosm Circles",
     "creator": "N1XO",
     "tiers": {
-      "ncdl": 158
+      "ncdl": 159
     },
     "stats": {
-      "enjoyment": 64.09,
+      "enjoyment": 64.07,
       "length": "0:59",
-      "victors": 500,
+      "victors": 501,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -19300,12 +19308,12 @@
     "name": "fractured circles",
     "creator": "artimiel",
     "tiers": {
-      "ncdl": 159
+      "ncdl": 160
     },
     "stats": {
-      "enjoyment": 61.45,
+      "enjoyment": 61.37,
       "length": "0:55",
-      "victors": 387,
+      "victors": 388,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -19504,12 +19512,12 @@
     "name": "Solar Circles",
     "creator": "D4rkGryf",
     "tiers": {
-      "ncdl": 160
+      "ncdl": 161
     },
     "stats": {
-      "enjoyment": 77.58,
+      "enjoyment": 77.61,
       "length": "1:04",
-      "victors": 555,
+      "victors": 557,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -19710,7 +19718,7 @@
     "name": "flea",
     "creator": "Subwoofer",
     "tiers": {
-      "ncdl": 161
+      "ncdl": 162
     },
     "stats": {
       "enjoyment": 56.51,
@@ -19916,7 +19924,7 @@
     "name": "SemiCircles",
     "creator": "Abyssinia",
     "tiers": {
-      "ncdl": 162
+      "ncdl": 163
     },
     "stats": {
       "enjoyment": 70.95,
@@ -20134,12 +20142,12 @@
     "name": "Neuf Cercles",
     "creator": "Gepsoni4",
     "tiers": {
-      "ncdl": 163
+      "ncdl": 164
     },
     "stats": {
       "enjoyment": 73.59,
       "length": "1:15",
-      "victors": 375,
+      "victors": 376,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -20338,7 +20346,7 @@
     "name": "Nine Circles XII",
     "creator": "Rustam",
     "tiers": {
-      "ncdl": 164
+      "ncdl": 165
     },
     "stats": {
       "enjoyment": 60.98,
@@ -20544,7 +20552,7 @@
     "name": "ZXCircleS",
     "creator": "Wintter",
     "tiers": {
-      "ncdl": 165
+      "ncdl": 166
     },
     "stats": {
       "enjoyment": 82.01,
@@ -20748,12 +20756,12 @@
     "name": "Invisible Light",
     "creator": "Nacho21",
     "tiers": {
-      "ncdl": 166
+      "ncdl": 167
     },
     "stats": {
-      "enjoyment": 63.17,
+      "enjoyment": 63.08,
       "length": "1:07",
-      "victors": 439,
+      "victors": 441,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -20952,7 +20960,7 @@
     "name": "HamDuck Vortex",
     "creator": "kr1j & more",
     "tiers": {
-      "ncdl": 167
+      "ncdl": 168
     },
     "stats": {
       "enjoyment": 63.18,
@@ -21158,7 +21166,7 @@
     "name": "Ten Circles",
     "creator": "NormDanchik & DeniPol",
     "tiers": {
-      "ncdl": 168
+      "ncdl": 169
     },
     "stats": {
       "enjoyment": 62.51,
@@ -21364,7 +21372,7 @@
     "name": "it really circles",
     "creator": "EnenzoGD",
     "tiers": {
-      "ncdl": 169
+      "ncdl": 170
     },
     "stats": {
       "enjoyment": 58.52,
@@ -21569,7 +21577,7 @@
     "name": "Foz",
     "creator": "Hychie",
     "tiers": {
-      "ncdl": 170
+      "ncdl": 171
     },
     "stats": {
       "enjoyment": 66.89,
@@ -21778,12 +21786,12 @@
     "name": "Freminet",
     "creator": "AgSilver",
     "tiers": {
-      "ncdl": 171
+      "ncdl": 172
     },
     "stats": {
-      "enjoyment": 54.38,
+      "enjoyment": 54.5,
       "length": "1:18",
-      "victors": 335,
+      "victors": 336,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22001,12 +22009,12 @@
     "name": "Star Chaser",
     "creator": "disp",
     "tiers": {
-      "ncdl": 172
+      "ncdl": 173
     },
     "stats": {
-      "enjoyment": 55.08,
+      "enjoyment": 55.23,
       "length": "0:46",
-      "victors": 248,
+      "victors": 252,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22035,12 +22043,12 @@
     "name": "OVERDRIVE",
     "creator": "Po22",
     "tiers": {
-      "ncdl": 173
+      "ncdl": 174
     },
     "stats": {
-      "enjoyment": 69.94,
+      "enjoyment": 69.4,
       "length": "1:10",
-      "victors": 189,
+      "victors": 192,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22069,12 +22077,12 @@
     "name": "Ultimate Circles",
     "creator": "SUOMI",
     "tiers": {
-      "ncdl": 174
+      "ncdl": 175
     },
     "stats": {
-      "enjoyment": 58.29,
+      "enjoyment": 58.39,
       "length": "1:12",
-      "victors": 483,
+      "victors": 484,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22294,12 +22302,12 @@
     "name": "Retro Circles",
     "creator": "Nacho21",
     "tiers": {
-      "ncdl": 175
+      "ncdl": 176
     },
     "stats": {
       "enjoyment": 63.46,
       "length": "1:25",
-      "victors": 725,
+      "victors": 728,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22517,12 +22525,12 @@
     "name": "Trump Circles",
     "creator": "Rlol & more",
     "tiers": {
-      "ncdl": 176
+      "ncdl": 177
     },
     "stats": {
-      "enjoyment": 54.9,
+      "enjoyment": 54.89,
       "length": "1:06",
-      "victors": 595,
+      "victors": 596,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -22757,12 +22765,12 @@
     "name": "Problematic",
     "creator": "Dhafin",
     "tiers": {
-      "ncdl": 177
+      "ncdl": 178
     },
     "stats": {
-      "enjoyment": 72.78,
+      "enjoyment": 72.9,
       "length": "0:59",
-      "victors": 877,
+      "victors": 882,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22982,12 +22990,12 @@
     "name": "Spacetime Error",
     "creator": "MAYEROSA",
     "tiers": {
-      "ncdl": 178
+      "ncdl": 179
     },
     "stats": {
-      "enjoyment": 61.79,
+      "enjoyment": 61.78,
       "length": "1:48",
-      "victors": 447,
+      "victors": 448,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23209,12 +23217,12 @@
     "name": "Acceleration Station",
     "creator": "Blamery",
     "tiers": {
-      "ncdl": 179
+      "ncdl": 180
     },
     "stats": {
-      "enjoyment": 76.34,
+      "enjoyment": 76.35,
       "length": "1:05",
-      "victors": 465,
+      "victors": 468,
       "coins": 2,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23446,12 +23454,12 @@
     "name": "Butterfly Effect",
     "creator": "Linco",
     "tiers": {
-      "ncdl": 180
+      "ncdl": 181
     },
     "stats": {
-      "enjoyment": 69.53,
+      "enjoyment": 69.59,
       "length": "1:07",
-      "victors": 587,
+      "victors": 591,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23672,12 +23680,12 @@
     "name": "Hue Effect",
     "creator": "Zoroa",
     "tiers": {
-      "ncdl": 181
+      "ncdl": 182
     },
     "stats": {
-      "enjoyment": 74.75,
+      "enjoyment": 74.78,
       "length": "1:25",
-      "victors": 574,
+      "victors": 577,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23897,21 +23905,21 @@
     "name": "Space Circles",
     "creator": "SUOMI",
     "tiers": {
-      "ncdl": 182
+      "ncdl": 183
     },
     "stats": {
-      "enjoyment": 60.16,
+      "enjoyment": 60.05,
       "length": "0:59",
-      "victors": 711,
+      "victors": 715,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
-      "game_version": null,
+      "game_version": "1.9/2.0",
       "worst_fail": 69
     },
-    "verifier": null,
+    "verifier": "SUOMI",
     "extra": false,
-    "description": null,
+    "description": "Updated Version - Video & Password on My YouTube channel: Geometry Dash Suomi",
     "packs": [
       "Space Pack V1"
     ],
@@ -24122,12 +24130,12 @@
     "name": "End Line",
     "creator": "dongchi",
     "tiers": {
-      "ncdl": 183
+      "ncdl": 184
     },
     "stats": {
-      "enjoyment": 59.3,
+      "enjoyment": 59.31,
       "length": "1:26",
-      "victors": 654,
+      "victors": 656,
       "coins": 2,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -24347,12 +24355,12 @@
     "name": "Ratio Circles",
     "creator": "ch4rlie03",
     "tiers": {
-      "ncdl": 184
+      "ncdl": 185
     },
     "stats": {
-      "enjoyment": 77.06,
+      "enjoyment": 77.07,
       "length": "0:48",
-      "victors": 769,
+      "victors": 773,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -24572,12 +24580,12 @@
     "name": "infinite circles",
     "creator": "startor",
     "tiers": {
-      "ncdl": 185
+      "ncdl": 186
     },
     "stats": {
-      "enjoyment": 51.13,
+      "enjoyment": 51.22,
       "length": "1:09",
-      "victors": 835,
+      "victors": 838,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -24798,12 +24806,12 @@
     "name": "Ultra Paracosm",
     "creator": "iIiRulasiIi",
     "tiers": {
-      "ncdl": 186
+      "ncdl": 187
     },
     "stats": {
-      "enjoyment": 68.81,
+      "enjoyment": 68.82,
       "length": "1:10",
-      "victors": 1005,
+      "victors": 1008,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -25024,21 +25032,21 @@
     "name": "Inferiorem Modum",
     "creator": "iITechnoDashIi",
     "tiers": {
-      "ncdl": 187
+      "ncdl": 188
     },
     "stats": {
       "enjoyment": 68.59,
-      "length": "1:27",
-      "victors": 833,
+      "length": "1:00",
+      "victors": 836,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
-      "game_version": null,
+      "game_version": "2.2",
       "worst_fail": 99
     },
-    "verifier": null,
+    "verifier": "iITechnoDashIi",
     "extra": false,
-    "description": null,
+    "description": "WARNING: Disable \"No custom particles\" mod setting if you have one enabled, otherwise you will not see a damn thing in the level. Btw you can slide on the ground in wave parts",
     "packs": [
       "CMYK Pack V1"
     ],

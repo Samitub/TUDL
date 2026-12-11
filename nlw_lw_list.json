@@ -1125,7 +1125,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 71,
+      "enjoyment": 69,
       "length": "1:35"
     },
     "notes": "Yet another Hinds based extreme demon. Balancing is noticeably loaded towards the end, and it also randomly got a listworthy sequel."
@@ -1190,7 +1190,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": null,
+      "enjoyment": 70,
       "length": "1:39"
     },
     "notes": "Yeah it's Deadlocked but there's dragons and a funny dual at the end. Former IDL mainstay before we greedily stole it because we're ontologically evil"
@@ -1567,7 +1567,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 61,
       "length": "4:04"
     },
     "notes": "Unpolished but highly charming XXL passion project that can admittedly be a bit janky. Each part is themed after one of over 190 different countries, making it quite a World Tour."
@@ -1898,6 +1898,19 @@
     "notes": "Lebi06's hardest map, featuring a variety of electricity themed parts to the tune of Electroman Adventures v2. it's still fucking chokepoints carried, even after the huge nerf"
   },
   {
+    "id": 117061407,
+    "name": "Jumping Demons",
+    "creator": "Smarted",
+    "tiers": {
+      "nlw_lw": "Beginner"
+    },
+    "stats": {
+      "enjoyment": 74,
+      "length": "1:07"
+    },
+    "notes": "Cementing Smarted as a gd cryptid, this level is chock-full of creative dual usage alongside very expressive demon art. No Ice Climbers in sight!"
+  },
+  {
     "id": 60257058,
     "name": "Just DANCE",
     "creator": "Texic & more",
@@ -1996,7 +2009,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 81,
+      "enjoyment": 80,
       "length": "9:02"
     },
     "notes": "Former longest extreme demon. Has a yellow color scheme and simple but effective design choices. Easy gameplay, but it has some chokepoint timings and memory bits"
@@ -2555,7 +2568,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 57,
+      "enjoyment": 58,
       "length": "1:15"
     },
     "notes": "Very average nine circles map, with a long click-sync predrop and waves full of gravity portal checks and blue orbs. The name is literally just \"Nine Circles\" in Italian"
@@ -6039,7 +6052,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 70,
       "length": "1:10"
     },
     "notes": "A solo made and verified extreme demon that focuses exclusively on 2.2 upside down and dual ship physics with the last third ramping up in difficulty. Beware of the trollface."
@@ -6208,7 +6221,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 52,
+      "enjoyment": 51,
       "length": "0:58"
     },
     "notes": "First half-heavy to the point of absurdity. Features lots of waves with spikes slathered all over the walls"
@@ -8340,7 +8353,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 71,
+      "enjoyment": 72,
       "length": "1:48"
     },
     "notes": "Pretty sky-themed level that's very high energy. Has a lot of similarities to cloudscape in the gameplay, just more well-received"
@@ -10316,7 +10329,7 @@
       "nlw_lw": "Very Hard"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 73,
       "length": "0:42"
     },
     "notes": "Fairly gray-and-orange short skillbased level made by Slendy, and since it's a Slendy level you know the opinion sheet is A Clusterfuck"
@@ -10901,7 +10914,7 @@
       "nlw_lw": "Very Hard"
     },
     "stats": {
-      "enjoyment": 51,
+      "enjoyment": 50,
       "length": "2:11"
     },
     "notes": "Former top demon with absurd and unbalanced gameplay accompanied by inconsistent decoration. Who would win in a twerkoff between Phobos Ball and The Line 🤔"
@@ -13228,7 +13241,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 76,
+      "enjoyment": 75,
       "length": "1:24"
     },
     "notes": "Orange sequel to Crowd Control. Notable for being a very odd spike in difficulty for the Time Gauntlet"
