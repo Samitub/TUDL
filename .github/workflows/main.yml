@@ -1,4 +1,4 @@
-name: Daily update of data
+name: Daily update of levels data
 
 on:
   workflow_dispatch:
