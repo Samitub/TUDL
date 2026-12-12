@@ -2,10 +2,11 @@ name: Denni aktualizace dat
 
 on:
   schedule:
-    - cron: '*/4 * * * *'
-    - cron: '0 13 * * *'    # 14:00 u nás
-    - cron: '0 19 * * *'    # 20:00 u nás
-    - cron: '0 1 * * *'     # 2:00 u nás
+    - cron: '*/5 * * * *'
+    - cron: '0 14 * * *'    
+    - cron: '0 20 * * *'    
+    - cron: '0 2 * * *'     
+      timezone: 'Europe/Prague'
   workflow_dispatch:       # tlačítko "Run workflow" pro ruční spuštění
 
 permissions:
