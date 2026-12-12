@@ -86,7 +86,7 @@ function toLevel(level) {
   };
 }
 
-// /packs: každý pack obsahuje své levely, podle ID levelu ve hře je přiřadíme k levelům
+/*// /packs: každý pack obsahuje své levely, podle ID levelu ve hře je přiřadíme k levelům
 function attachPacks(levels, packs) {
   const byGdId = new Map(levels.filter(l => l.id !== null).map(l => [String(l.id), l]));
   let unknown = 0;
@@ -98,7 +98,7 @@ function attachPacks(levels, packs) {
     }
   }
   return unknown;
-}
+}*/
 
 // Zjistí, jestli endpointy /level/{x} berou vnitřní ID NCDL, nebo ID levelu ze hry
 async function detectKey(level) {
