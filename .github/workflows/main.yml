@@ -3,11 +3,15 @@ name: Denni aktualizace dat
 on:
   schedule:
     - cron: '*/5 * * * *'
-    - cron: '0 14 * * *'    
-    - cron: '0 20 * * *'    
-    - cron: '0 2 * * *'     
+    - cron: '0 8 * * *'
       timezone: 'Europe/Prague'
-  workflow_dispatch:       # tlačítko "Run workflow" pro ruční spuštění
+    - cron: '0 14 * * *'
+      timezone: 'Europe/Prague'
+    - cron: '0 20 * * *'
+      timezone: 'Europe/Prague'
+    - cron: '0 2 * * *'
+      timezone: 'Europe/Prague'
+  workflow_dispatch:
 
 permissions:
   contents: write          # workflow smí commitnout změněné JSONy
