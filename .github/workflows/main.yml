@@ -1,15 +1,6 @@
 name: Denni aktualizace dat
 
 on:
-  schedule:
-    - cron: '10 8 * * *'
-      timezone: 'Europe/Prague'
-    - cron: '10 14 * * *'
-      timezone: 'Europe/Prague'
-    - cron: '10 20 * * *'
-      timezone: 'Europe/Prague'
-    - cron: '10 2 * * *'
-      timezone: 'Europe/Prague'
   workflow_dispatch:
 
 permissions:
