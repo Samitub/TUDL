@@ -1,4 +1,4 @@
-name: Denni aktualizace dat
+name: Daily update of data
 
 on:
   workflow_dispatch:
