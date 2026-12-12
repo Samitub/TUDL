@@ -2,7 +2,7 @@ name: Denni aktualizace dat
 
 on:
   schedule:
-    - cron: '10 7 * * *'    # 8:10 u nás
+    - cron: '20 7 * * *'    # 8:10 u nás
     - cron: '0 13 * * *'    # 14:00 u nás
     - cron: '0 19 * * *'    # 20:00 u nás
     - cron: '0 1 * * *'     # 2:00 u nás
