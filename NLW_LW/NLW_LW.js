@@ -1,6 +1,5 @@
 const fs = require('fs');
 
-// 1. Povolené tiery pro NLW část
 const allowedNLWTiers = [
   "Fuck", "Beginner", "Easy", "Medium", "Hard",
   "Very Hard", "Insane", "Extreme", "Remorseless",
@@ -8,7 +7,6 @@ const allowedNLWTiers = [
   "Inexorable", "Excruciating", "Merciless"
 ];
 
-// 2. Povolené tiery pro LW část
 const allowedLWTiers = [
   "Merciless", "Monstrous", "Apocalyptic", "Demonic",
   "Menacing", "Unreal", "Nightmare", "Unfathomable"
@@ -51,7 +49,7 @@ function parseCSV(text) {
 // NLW tabulka - odtud se berou přesné délky, API je neposílá
 const nlwSheetUrl = 'https://docs.google.com/spreadsheets/d/1YxUE2kkvhT2E6AjnkvTf-o8iu_shSLbuFkEFcZOvieA/export?format=csv&gid=0';
 
-// Přejmenování levelů na jejich správné jméno převzaté
+// Přejmenování levelů na jejich správné jméno
 const fruityLevels = {
   'Zur🅱️': 'Zurb',
   'Violently X𝕏': 'Violently X',
@@ -247,7 +245,7 @@ async function buildNLWLWMaster() {
     checkLw(finalMasterList, aredl);
     for (const level of finalMasterList) level.name = cleanName(level.name);
 
-    // Uložení finálního Master JSONu
+    // Uložení finálního společného JSONu
     fs.writeFileSync('nlw_lw_list.json', JSON.stringify(finalMasterList, null, 2), 'utf-8');
     console.log(`\nHOTOVO! Master JSON úspěšně vytvořen. Obsahuje celkem ${finalMasterList.length} unikátních levelů.`);
 
