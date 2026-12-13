@@ -1,3 +1,3 @@
 A project centered around the game "Geometry Dash". Gathers information through popular community resources. 
 
-poznámka pro učitele: najděte sekci "Actions" na horní liště v GitHub a klikněte na ní. Tam uvidíte historii všech minulých runů ("Daily update of levels data") i s popisem jejich procesu.
+poznámka pro učitele: najděte sekci "Actions" na horní liště v GitHub a klikněte na ní. Přihlašte se svým učtem na GitHub (bez účtu to nejde), zobrazí se vám pak historie všech minulých runů ("Daily update of levels data") i s popisem jejich procesu.
