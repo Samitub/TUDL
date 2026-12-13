@@ -9,15 +9,13 @@ const cleanName = text => {
   .trim() || original;
 };
 
-// Povolené tiery IDS
 const allowedIDSTiers = [
   "Fuck", "Beginner", "Easy", "Medium",
   "Hard", "Very Hard", "Insane", "Extreme"
 ];
 
-// type=regular jsou klasické levely (bez platformerů)
+// regular jsou klasické levely
 const apiUrl = 'https://nlw.oat.zone/ids?type=regular';
-// IDS tabulka, gid klasických levelů převzatý z ListManager.cpp
 const sheetUrl = 'https://docs.google.com/spreadsheets/d/15ehtAIpCR8s04qIb8zij9sTpUdGJbmAE_LDcfVA3tcU/export?format=csv&gid=1309758655';
 
 // Jednoduchý CSV parser (zvládá čárky, uvozovky i nové řádky uvnitř buňky)
@@ -48,7 +46,7 @@ async function loadSheet() {
   if (!res.ok) throw new Error(`IDS Sheet chyba: ${res.status}`);
   const rows = parseCSV(await res.text());
 
-  // sloupec hledáme podle nadpisu
+  // sloupec se hledá podle nadpisu
   const isLength = cell => /^length$/i.test(cell.trim());
   const header = rows.find(row => row.some(isLength)) ?? [];
   const lengthCol = header.findIndex(isLength);
@@ -56,7 +54,7 @@ async function loadSheet() {
   return { rows, lengthCol };
 }
 
-// sjednotí mezery a velikost písmen, ignoruje dodatky v závorkách jako "(Real)"
+// sjednotí mezery a velikost písmen, závorkách
 function normalizeName(text) {
   const clean = String(text ?? '').replace(/\s+/g, ' ').trim().toLowerCase();
   return clean.replace(/\([^)]*\)/g, '').trim() || clean;
@@ -188,7 +186,7 @@ async function buildIDSList() {
     const allLevels = await res.json();
     const sheet = await loadSheet();
 
-    // duplicity ID se řeší až v master JSON
+    // duplicity ID se řeší až v master JSON (merge)
     const list = [];
     for (const level of allLevels) {
       if (!level.id || !allowedIDSTiers.includes(level.tier)) continue;
@@ -196,7 +194,7 @@ async function buildIDSList() {
       list.push({
         id: level.id,
         name: level.name,
-        creator: level.creator.trim(),
+        creator: String(level.creator ?? '').trim() || null,
         tiers: {
           ids: level.tier.replace(/\s+/g, ' ').trim()
         },
@@ -207,7 +205,7 @@ async function buildIDSList() {
       });
     }
 
-    // rorriM má v tabulce údaje schválně pozpátku, otočíme je zpět
+    // rorriM má v tabulce údaje schválně pozpátku
     const reverse = text => text && [...text].reverse().join('');
     const mirror = list.find(level => level.id === 80983470);
     if (mirror) {
@@ -215,10 +213,7 @@ async function buildIDSList() {
       mirror.creator = reverse(mirror.creator);           // → "Shocksidian and more"
       mirror.notes = reverse(mirror.notes);
     }
-
-    // VYŘAZENO (ověřování přes hru), až po otočení rorriM, aby seděl autor:
-    // const list = await deduplicate(all);   // pak by se "const list = []" výše vrátilo na "const all = []"
-
+    
     if (list.length === 0) throw new Error('Z IDS se nenačetl žádný level.');
     console.log(`Opakující se ID: ${list.length - new Set(list.map(level => level.id)).size}`);
     console.log(`Bez délky: ${list.filter(level => !level.stats.length).length} z ${list.length}`);
