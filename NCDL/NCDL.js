@@ -5,15 +5,17 @@ const BASE_URL = 'https://api.ninecirclesdemonlist.com';
 const OUTPUT_FILE = 'ncdl_list.json';
 const CACHE_FILE = 'ncdl_details_cache.json'; // výsledky detailů, aby se při opakovaném běhu nestahovaly znovu
 
-// Detaily po jednotlivých levelech (worst_fail, historie pozic, kopie levelu): 3 požadavky na level.
-// Když je nechceš, přepni na false, stáhne se jen /list a /packs.
+// details = worst_fail, historie pozic, kopie levelu: 3 požadavky na level.
 const FETCH_DETAILS = true;
 const DELAY_MS = 300;
 
 // smaže závorky i s obsahem a speciální znaky
 const cleanName = text => {
   const original = String(text ?? '');
-  return original.replace(/\([^)]*\)/g, '').replace(/[^A-Za-z0-9 ]/g, '').replace(/\s+/g, ' ').trim() || original;
+  return original
+    .replace(/\s*\([^)]*\)/g, '')
+    .replace(/[^A-Za-z0-9 ]/g, '')
+    .trim() || original;
 };
 
 // Převod čísel na GD pojmy
@@ -86,7 +88,7 @@ function toLevel(level) {
   };
 }
 
-/*// /packs: každý pack obsahuje své levely, podle ID levelu ve hře je přiřadíme k levelům
+// /packs: každý pack obsahuje několik levelů
 function attachPacks(levels, packs) {
   const byGdId = new Map(levels.filter(l => l.id !== null).map(l => [String(l.id), l]));
   let unknown = 0;
@@ -98,7 +100,7 @@ function attachPacks(levels, packs) {
     }
   }
   return unknown;
-}*/
+}
 
 // Zjistí, jestli endpointy /level/{x} berou vnitřní ID NCDL, nebo ID levelu ze hry
 async function detectKey(level) {
@@ -130,7 +132,7 @@ async function fetchDetails(levels) {
     if (!cache[ref]) {
       try {
         const detail = await getJson(`/level/${ref}`);
-        // 404 = level nemá žádný záznam (např. úplně nový level), bereme jako prázdný seznam
+        // 404 = level nemá žádný záznam (např. úplně nový level) => prázdný seznam
         const changelog = await getJson(`/changelog/${ref}`).catch(emptyOn404);
         const copies = await getJson(`/approved_copies/${ref}`).catch(emptyOn404);
         cache[ref] = {
