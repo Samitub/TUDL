@@ -9,17 +9,14 @@ const cleanName = text => {
   .trim() || original;
 };
 
-// Hard Demon Spreadsheet
-// SEM DOPLŇ gid záložky "THE List" (číslo za gid= v adrese, se kterým ti skript fungoval)
 const SHEET_GID = '173926925';
 const sheetUrl = `https://docs.google.com/spreadsheets/d/1M7C58CG_5cLGsJEXTLQBtO6nzbpA-1zxCb8ZV8ux3zg/export?format=csv&gid=${SHEET_GID}`;
 
-// Levely, které do seznamu nechceme (název|tvůrce). Podle ID ne, to sdílí i správný level.
+/*// Levely, které do seznamu nechceme (název|tvůrce). Podle ID ne, to sdílí i správný level.
 const EXCLUDED = [
   'Hydrarion|Boosh72 and more' // není rated
-];
+];*/
 
-// Od tohoto nadpisu dál jsou vyřazené levely, ty nebereme
 const stopAtSection = 'Graveyard';
 
 // Jednoduchý CSV parser (zvládá čárky, uvozovky i nové řádky uvnitř buňky)
@@ -326,13 +323,13 @@ async function fixWrongIds(levels, wrong) {
 */
 
 // ---------- Ruční opravy ID (hds_id_fixes.json) ----------
-const FIX_FILE = 'hds_id_fixes.json'; // "název|tvůrce": správné ID, stejný soubor čte i merge
+const FIX_FILE = 'hds_id_fixes.json'; // "název|tvůrce": správné ID, stejný soubor čte i merge.js
 const readJson = (file, fallback) => fs.existsSync(file) ? JSON.parse(fs.readFileSync(file, 'utf-8')) : fallback;
 const norm = text => cleanName(text).toLowerCase();
 const squash = text => String(text ?? '').replace(/\s/g, '').toLowerCase();
 const listKey = level => `${norm(level.name)}|${squash(level.creator)}`;
 
-// Přepíše ID levelů podle hds_id_fixes.json, platí i pro levely, kterým ID chybí
+// Přepíše ID levelů podle hds_id_fixes.json i kterým ID chybí
 function applyManualFixes(levels) {
   const manual = new Map(Object.entries(readJson(FIX_FILE, {})).map(([key, id]) => {
     const [name, ...creator] = key.split('|');
