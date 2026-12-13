@@ -92,7 +92,7 @@ const cleanName = text => {
   .replace(/[^A-Za-z0-9 ]/g, '') //A-Z, čísla, mezeru
   .trim() || original;
 };
-const lowerCase = text => cleanName(text).toLowerCase();
+const lowerCase = text => cleanName(text).replace(/\s+/g, ' ').toLowerCase();
 
 function groupBy(items, getKey) {
   const groups = new Map();
@@ -149,7 +149,7 @@ async function buildNLWLWMaster() {
       .map(level => ({
         id: level.id,
         name: level.name,
-        creator: level.creator.trim(),
+        creator: String(level.creator ?? '').trim() || null,
         tiers: {
           nlw_lw: level.tier.replace(/\s+/g, ' ').trim(),
         },
