@@ -527,7 +527,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 86,
+      "enjoyment": 87,
       "length": null
     },
     "notes": null
@@ -553,7 +553,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 81,
+      "enjoyment": 82,
       "length": "2:47"
     },
     "notes": "A level entirely themed around Spamton from Deltarune. Features standard learny gameplay, a few gimmicks, and a bossfight."
@@ -683,7 +683,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 68,
       "length": "1:03"
     },
     "notes": null
@@ -722,7 +722,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 70,
+      "enjoyment": 69,
       "length": "2:23"
     },
     "notes": null
@@ -1216,7 +1216,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 72,
       "length": "2:21"
     },
     "notes": null
@@ -1755,14 +1755,14 @@
     "notes": null
   },
   {
-    "id": 81026757,
+    "id": 131943181,
     "name": "Lightspeed",
     "creator": "Cheesy5350",
     "tiers": {
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": null,
+      "enjoyment": 73,
       "length": "2:57"
     },
     "notes": null
@@ -1814,7 +1814,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 70,
       "length": null
     },
     "notes": null
@@ -2087,7 +2087,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 73,
+      "enjoyment": 72,
       "length": "1:00"
     },
     "notes": null
@@ -2295,7 +2295,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 77,
+      "enjoyment": 75,
       "length": null
     },
     "notes": null
@@ -2425,7 +2425,7 @@
       "hds": "Demote"
     },
     "stats": {
-      "enjoyment": 57,
+      "enjoyment": 56,
       "length": "1:15"
     },
     "notes": "MaJackO's first full level, and also his first rated level. An absolute pain in the ass to figure out what to do."
@@ -3231,7 +3231,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 68,
       "length": "1:23"
     },
     "notes": "Wave challenge level with some transition gameplay in the middle, has a random memory part at 70 for some reason. Good therapist, tells you good job two different times."
@@ -3452,7 +3452,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 72,
+      "enjoyment": 71,
       "length": "1:06"
     },
     "notes": "Elon Musk please promote my Coin. I xeet all day and xeet all night for you, please my lord grant me this (batshit crazy early 2.1 level that is doing entirely too much. Watch out for the green part in the middle its much harder than the rest)."
@@ -3491,7 +3491,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 64,
+      "enjoyment": 63,
       "length": "1:07"
     },
     "notes": "Peculiar design level (as is the standard for Button Levels), with some awkward and difficult waves."
@@ -3751,7 +3751,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 80,
+      "enjoyment": 81,
       "length": "1:39"
     },
     "notes": null
@@ -3803,7 +3803,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 55,
+      "enjoyment": 54,
       "length": "1:07"
     },
     "notes": "Strange 1.8 level with 2 really hard jumps at 54%, being invisible spike quintuple spikes. The ending dual is also very weird to play and the level is overall an odd experience."
@@ -3920,7 +3920,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 60,
+      "enjoyment": 59,
       "length": "1:16"
     },
     "notes": "This is deadass just a buffed version of R3kedge's \"TheoryStep\". The UFO at 65% is definitely something that's for sure."
@@ -4466,7 +4466,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 75,
       "length": "1:48"
     },
     "notes": null
@@ -4544,7 +4544,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 81,
+      "enjoyment": 80,
       "length": null
     },
     "notes": null
@@ -4635,7 +4635,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 67,
+      "enjoyment": 66,
       "length": "1:03"
     },
     "notes": "One of the less clinically insane Rob Buck levels, but still obviously Rob Buck, built in the hilariously dated 1.9-started 2.0-finished era."
@@ -4674,7 +4674,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 72,
+      "enjoyment": 73,
       "length": "2:05"
     },
     "notes": null
@@ -4778,7 +4778,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 78,
+      "enjoyment": 79,
       "length": "1:01"
     },
     "notes": null
@@ -5051,7 +5051,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 57,
+      "enjoyment": 55,
       "length": "0:54"
     },
     "notes": "Short 1.8 level that has very ahead of it's time design decoration and gameplay."
@@ -5246,7 +5246,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 84,
+      "enjoyment": 83,
       "length": "1:10"
     },
     "notes": null
@@ -5389,7 +5389,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 75,
+      "enjoyment": 76,
       "length": "1:53"
     },
     "notes": null
@@ -6143,7 +6143,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 45,
+      "enjoyment": 46,
       "length": "1:53"
     },
     "notes": null
@@ -6169,7 +6169,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 71,
+      "enjoyment": 72,
       "length": "1:30"
     },
     "notes": "1.8 memory-based Hard Demon created by a well-known Super Mario Maker terrorist course maker, Bearware. has creative memory throughout and is overall a solid level for its time."
@@ -6182,7 +6182,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 80,
+      "enjoyment": 79,
       "length": null
     },
     "notes": null
@@ -6702,7 +6702,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 75,
       "length": "1:52"
     },
     "notes": "Spacey rainbow themed level that has a large amount of its difficulty centered around its duals, specifically a dual ship that feels heavier than it is."
@@ -6884,7 +6884,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 73,
       "length": "1:13"
     },
     "notes": "Every Wave-Carried player's nightmare. A Swing only level with three parts. A claustrophobic slow first section, a dual lower-gravity middle section, and a chaotic high-speed finale with many orb timings."
@@ -7495,7 +7495,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 79,
+      "enjoyment": 80,
       "length": null
     },
     "notes": "Fast paced city themed level that was made in 1 day as part of the GDAN event. Only uses cube gamemode"
@@ -7586,7 +7586,7 @@
       "hds": "Easy"
     },
     "stats": {
-      "enjoyment": 71,
+      "enjoyment": 72,
       "length": "1:07"
     },
     "notes": null
@@ -8184,7 +8184,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 79,
+      "enjoyment": 78,
       "length": "2:00"
     },
     "notes": "Super fucking awesome 2.0/early 2.1 styled level somehow released in the latter half of 2.1 with a very sharp learning curve, lots of fake orbs, and a lot of satisfying fast paced gameplay."
@@ -8743,7 +8743,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 75,
       "length": "1:53"
     },
     "notes": "Generally well liked 2.0 solo which features unique design choices that are still looking very good even for today standards. Notable for taking more than 4 years to finally receive rate."
@@ -9783,7 +9783,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 78,
+      "enjoyment": 79,
       "length": "1:24"
     },
     "notes": null
@@ -9887,7 +9887,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 81,
+      "enjoyment": 83,
       "length": "1:16"
     },
     "notes": null
@@ -10004,7 +10004,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 78,
+      "enjoyment": 77,
       "length": "1:01"
     },
     "notes": null
@@ -10030,7 +10030,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 65,
+      "enjoyment": 60,
       "length": null
     },
     "notes": null
@@ -10316,7 +10316,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 79,
+      "enjoyment": 80,
       "length": null
     },
     "notes": null
@@ -10563,7 +10563,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 53,
+      "enjoyment": 54,
       "length": "1:15"
     },
     "notes": "Very early 1.9 pioneer of effects that partly inspired Cataclysm along with Teatherd soul. Very janky and unfair in some parts."
@@ -10628,7 +10628,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 80,
+      "enjoyment": 81,
       "length": "1:38"
     },
     "notes": "A sequel type level to Hexagon Force. Most of the difficulty in this level comes from its dual parts. Definitely a good level to get a feel for Hard Demon difficulty duals."
@@ -11161,7 +11161,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 70,
+      "enjoyment": 71,
       "length": "1:21"
     },
     "notes": "The end of the SIMG Factorial series. An overall nice albeit a bit outdated-looking 1.8 demon that has some clever fakes but is overall way less memory based than its 9 predecessors."
@@ -12214,7 +12214,7 @@
       "hds": "Medium"
     },
     "stats": {
-      "enjoyment": 75,
+      "enjoyment": 74,
       "length": null
     },
     "notes": null
@@ -12422,7 +12422,7 @@
       "hds": "Hard"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 64,
       "length": "2:02"
     },
     "notes": "Very blue slow-paced 1.9GDPS collab. The sudden bursts of speed and occasional tight jumps can make this an awkward experience."
@@ -13046,7 +13046,7 @@
       "hds": "Hard"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 73,
       "length": "1:30"
     },
     "notes": null
@@ -13241,7 +13241,7 @@
       "hds": "Hard"
     },
     "stats": {
-      "enjoyment": 81,
+      "enjoyment": 82,
       "length": "2:03"
     },
     "notes": null
@@ -13332,7 +13332,7 @@
       "hds": "Hard"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 69,
       "length": "1:20"
     },
     "notes": "The 2nd and last official doomsday level, has a lot of memory and was one of the first well-known levels to use the mini-block mini-cube memory you see in like every single memory level."
@@ -13722,7 +13722,7 @@
       "hds": "Hard"
     },
     "stats": {
-      "enjoyment": 55,
+      "enjoyment": 52,
       "length": null
     },
     "notes": null
@@ -14333,7 +14333,7 @@
       "hds": "Hard"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 68,
       "length": "1:38"
     },
     "notes": "Very polished Deadlocked remake where ML500 shows off a little. Features an extremely hard quote before the cave section."
@@ -16036,7 +16036,7 @@
       "hds": "Very Hard"
     },
     "stats": {
-      "enjoyment": 65,
+      "enjoyment": 66,
       "length": null
     },
     "notes": null
@@ -16296,7 +16296,7 @@
       "hds": "Very Hard"
     },
     "stats": {
-      "enjoyment": 80,
+      "enjoyment": 81,
       "length": null
     },
     "notes": null
@@ -17687,7 +17687,7 @@
       "hds": "Very Hard"
     },
     "stats": {
-      "enjoyment": 65,
+      "enjoyment": 66,
       "length": null
     },
     "notes": null
@@ -20209,7 +20209,7 @@
       "hds": "Insane"
     },
     "stats": {
-      "enjoyment": 56,
+      "enjoyment": 55,
       "length": "1:08"
     },
     "notes": "Another joke level that starts at Speed Racer difficulty for the first 39% until you are thrown into a tight straight fly. Everything after that point is designed to be absolutely horrible."
@@ -20885,7 +20885,7 @@
       "hds": "Extreme"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 62,
       "length": "1:08"
     },
     "notes": "Purple collab hosted by Eridani. Received a random buffdate which added an invisible block at 64% (which is gone now) and uh... the last click. That's something."
@@ -20904,14 +20904,14 @@
     "notes": "Insane even by RyanAB standards, as this checks all the boxes for the early 2.0 stereotype and then some that you didn't know even existed. Most of the difficulty is concentrated in a predrop with many difficult timings."
   },
   {
-    "id": null,
+    "id": 26004907,
     "name": "Azure Paralyzer",
     "creator": "ZenthicAlpha",
     "tiers": {
       "hds": "Extreme"
     },
     "stats": {
-      "enjoyment": null,
+      "enjoyment": 58,
       "length": "1:09"
     },
     "notes": "Blade of Justice themed level that people either hate for being frustrating to play or excruciatingly boring, or find enjoyable for reasons not even the lucky few can explain."
@@ -21067,7 +21067,7 @@
       "hds": "Extreme"
     },
     "stats": {
-      "enjoyment": 58,
+      "enjoyment": 57,
       "length": "1:06"
     },
     "notes": "Looks like a standard 1.9 stage, but a closer look reveal that none of this shit works lmao. Straight up, why is this ship dual built like so?"
@@ -21873,7 +21873,7 @@
       "hds": "Extreme"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 75,
       "length": "1:01"
     },
     "notes": "Downright bizarre remake of Bionic Button by TheRealDarnoc that was made for the Crystal Gauntlet depsite not containing any crystals. Uses very mindbending gameplay choices and a very difficult ending."
@@ -22653,7 +22653,7 @@
       "hds": "Extreme"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 64,
       "length": "1:19"
     },
     "notes": "Claustrophobic memory level that uses a buttload of teleportals and mirror portals to make for some difficult but fair transitions."
@@ -22809,7 +22809,7 @@
       "hds": "Extreme"
     },
     "stats": {
-      "enjoyment": 54,
+      "enjoyment": 52,
       "length": "1:14"
     },
     "notes": "Purple level with an extremely funky UFO part in the first quarter."
