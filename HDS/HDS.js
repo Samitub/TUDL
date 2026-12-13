@@ -12,10 +12,10 @@ const cleanName = text => {
 const SHEET_GID = '173926925';
 const sheetUrl = `https://docs.google.com/spreadsheets/d/1M7C58CG_5cLGsJEXTLQBtO6nzbpA-1zxCb8ZV8ux3zg/export?format=csv&gid=${SHEET_GID}`;
 
-/*// Levely, které do seznamu nechceme (název|tvůrce). Podle ID ne, to sdílí i správný level.
+// Levely, které do seznamu nechceme (název|tvůrce). Podle ID ne, to sdílí i správný level.
 const EXCLUDED = [
   'Hydrarion|Boosh72 and more' // není rated
-];*/
+];
 
 const stopAtSection = 'Graveyard';
 
