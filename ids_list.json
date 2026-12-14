@@ -1968,6 +1968,18 @@
     "notes": "Pretty cool level with reasonably janky timing/learning based gameplay; also the creator's first level"
   },
   {
+    "id": 130811305,
+    "name": "GRIEFER",
+    "creator": "vrdr",
+    "tiers": {
+      "ids": "Beginner"
+    },
+    "stats": {
+      "length": "1:09"
+    },
+    "notes": "If GRIEF was L1. Really hard coin at the end that is actually tighter than the original's ending"
+  },
+  {
     "id": 71210637,
     "name": "Has Been",
     "creator": "TheZinkYT and more",
