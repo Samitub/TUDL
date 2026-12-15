@@ -385,6 +385,7 @@
     "tags": [
       "41e31113-f4df-4947-8565-e4118c264da7",
       "568dec20-9ed6-4709-9017-c60aafde0069",
+      "79f98946-eaaa-4fd0-ba65-e73055007701",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
       "be260501-9f43-4c3c-89cc-f1564bd88472",
       "cb2c6069-1491-4560-acae-4af73a133683",
@@ -1734,13 +1735,40 @@
     "legacy": false
   },
   {
-    "id": 85133223,
-    "name": "poocubed",
+    "id": 136981369,
+    "name": "Calibrate",
     "tiers": {
       "aredl": 65
     },
     "stats": {
       "original_position": 65,
+      "gddl_tier": 37,
+      "nlw_tier": null,
+      "enjoyment": 78.07,
+      "length_category": null
+    },
+    "tags": [
+      "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+      "422128dd-9512-40ad-958c-3dd5a8582b3e",
+      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+      "cb2c6069-1491-4560-acae-4af73a133683",
+      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ],
+    "song_id": 878357,
+    "notes": null,
+    "legacy": false
+  },
+  {
+    "id": 85133223,
+    "name": "poocubed",
+    "tiers": {
+      "aredl": 66
+    },
+    "stats": {
+      "original_position": 66,
       "gddl_tier": 37,
       "nlw_tier": null,
       "enjoyment": 60.09,
@@ -1761,33 +1789,6 @@
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
     ],
     "song_id": 763176,
-    "notes": null,
-    "legacy": false
-  },
-  {
-    "id": 136981369,
-    "name": "Calibrate",
-    "tiers": {
-      "aredl": 66
-    },
-    "stats": {
-      "original_position": 66,
-      "gddl_tier": 37,
-      "nlw_tier": null,
-      "enjoyment": 78.07,
-      "length_category": null
-    },
-    "tags": [
-      "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-      "422128dd-9512-40ad-958c-3dd5a8582b3e",
-      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-      "cb2c6069-1491-4560-acae-4af73a133683",
-      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
-    ],
-    "song_id": 878357,
     "notes": null,
     "legacy": false
   },
@@ -1889,7 +1890,6 @@
     },
     "tags": [
       "1126a7d5-658a-4b03-91cb-698160156bbc",
-      "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "2f0b395c-56de-4adc-8fa5-4680e4782144",
       "52c89b81-c65a-4bfe-99ac-c45249dbb727",
       "7323b68e-e5c6-4ebc-a660-9241cc50df85",
@@ -5595,7 +5595,7 @@
       "original_position": 210,
       "gddl_tier": 33,
       "nlw_tier": "Excruciating",
-      "enjoyment": null,
+      "enjoyment": 91.22,
       "length_category": null
     },
     "tags": [
@@ -7357,7 +7357,7 @@
     },
     "stats": {
       "original_position": 276,
-      "gddl_tier": 32.08,
+      "gddl_tier": 32.07,
       "nlw_tier": "Catastrophic",
       "enjoyment": 72.43,
       "length_category": null
@@ -8293,7 +8293,7 @@
       "original_position": 311,
       "gddl_tier": 31.41,
       "nlw_tier": "Catastrophic",
-      "enjoyment": 58.77,
+      "enjoyment": 58.91,
       "length_category": null
     },
     "tags": [
@@ -9709,38 +9709,13 @@
     "legacy": false
   },
   {
-    "id": 77016475,
-    "name": "Beyond Hell",
+    "id": 79619086,
+    "name": "ConTroller",
     "tiers": {
       "aredl": 366
     },
     "stats": {
       "original_position": 366,
-      "gddl_tier": 30.63,
-      "nlw_tier": "Terrifying",
-      "enjoyment": 58.41,
-      "length_category": null
-    },
-    "tags": [
-      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-      "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-      "ea20e1e4-2954-4511-ad58-6082931302bf",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
-    ],
-    "song_id": 738337,
-    "notes": null,
-    "legacy": false
-  },
-  {
-    "id": 79619086,
-    "name": "ConTroller",
-    "tiers": {
-      "aredl": 367
-    },
-    "stats": {
-      "original_position": 367,
       "gddl_tier": 30.57,
       "nlw_tier": "Terrifying",
       "enjoyment": 85.31,
@@ -9760,10 +9735,10 @@
     "id": 107725613,
     "name": "SHIP",
     "tiers": {
-      "aredl": 368
+      "aredl": 367
     },
     "stats": {
-      "original_position": 368,
+      "original_position": 367,
       "gddl_tier": 31,
       "nlw_tier": "Terrifying",
       "enjoyment": 74.38,
@@ -9784,10 +9759,10 @@
     "id": 59706883,
     "name": "Omega",
     "tiers": {
-      "aredl": 369
+      "aredl": 368
     },
     "stats": {
-      "original_position": 369,
+      "original_position": 368,
       "gddl_tier": 30.89,
       "nlw_tier": "Terrifying",
       "enjoyment": 66,
@@ -9812,10 +9787,10 @@
     "id": 88421468,
     "name": "AKIRA",
     "tiers": {
-      "aredl": 370
+      "aredl": 369
     },
     "stats": {
-      "original_position": 370,
+      "original_position": 369,
       "gddl_tier": 30.45,
       "nlw_tier": "Terrifying",
       "enjoyment": 76.11,
@@ -9836,10 +9811,10 @@
     "id": 39832454,
     "name": "Gamma",
     "tiers": {
-      "aredl": 371
+      "aredl": 370
     },
     "stats": {
-      "original_position": 371,
+      "original_position": 370,
       "gddl_tier": 30.57,
       "nlw_tier": "Terrifying",
       "enjoyment": 74.49,
@@ -9862,10 +9837,10 @@
     "id": 89490128,
     "name": "Golden Club",
     "tiers": {
-      "aredl": 372
+      "aredl": 371
     },
     "stats": {
-      "original_position": 372,
+      "original_position": 371,
       "gddl_tier": 31,
       "nlw_tier": "Terrifying",
       "enjoyment": 65.23,
@@ -9888,10 +9863,10 @@
     "id": 90400834,
     "name": "network",
     "tiers": {
-      "aredl": 373
+      "aredl": 372
     },
     "stats": {
-      "original_position": 373,
+      "original_position": 372,
       "gddl_tier": 31,
       "nlw_tier": "Terrifying",
       "enjoyment": 83.64,
@@ -9912,10 +9887,10 @@
     "id": 96265352,
     "name": "Atmos",
     "tiers": {
-      "aredl": 374
+      "aredl": 373
     },
     "stats": {
-      "original_position": 374,
+      "original_position": 373,
       "gddl_tier": 29.8,
       "nlw_tier": "Terrifying",
       "enjoyment": 76.9,
@@ -9938,10 +9913,10 @@
     "id": 62138313,
     "name": "Molten Gear",
     "tiers": {
-      "aredl": 375
+      "aredl": 374
     },
     "stats": {
-      "original_position": 375,
+      "original_position": 374,
       "gddl_tier": 29.5,
       "nlw_tier": "Relentless",
       "enjoyment": 56.88,
@@ -9968,10 +9943,10 @@
     "id": 40292513,
     "name": "Spacial Rend",
     "tiers": {
-      "aredl": 376
+      "aredl": 375
     },
     "stats": {
-      "original_position": 376,
+      "original_position": 375,
       "gddl_tier": 30.89,
       "nlw_tier": "Terrifying",
       "enjoyment": 57.88,
@@ -9991,10 +9966,10 @@
     "id": 42117203,
     "name": "Hyper Paracosm",
     "tiers": {
-      "aredl": 377
+      "aredl": 376
     },
     "stats": {
-      "original_position": 377,
+      "original_position": 376,
       "gddl_tier": 30.55,
       "nlw_tier": "Terrifying",
       "enjoyment": 58.73,
@@ -10020,10 +9995,10 @@
     "id": 93122250,
     "name": "Collect All Pets",
     "tiers": {
-      "aredl": 378
+      "aredl": 377
     },
     "stats": {
-      "original_position": 378,
+      "original_position": 377,
       "gddl_tier": 29,
       "nlw_tier": "Terrifying",
       "enjoyment": 63.5,
@@ -10046,10 +10021,10 @@
     "id": 116730903,
     "name": "Time Extreme",
     "tiers": {
-      "aredl": 379
+      "aredl": 378
     },
     "stats": {
-      "original_position": 379,
+      "original_position": 378,
       "gddl_tier": 29,
       "nlw_tier": "Terrifying",
       "enjoyment": 42.92,
@@ -10073,10 +10048,10 @@
     "id": 64658786,
     "name": "Wasureta",
     "tiers": {
-      "aredl": 380
+      "aredl": 379
     },
     "stats": {
-      "original_position": 380,
+      "original_position": 379,
       "gddl_tier": 30.49,
       "nlw_tier": "Terrifying",
       "enjoyment": 67.51,
@@ -10101,10 +10076,10 @@
     "id": 87565954,
     "name": "Ryft",
     "tiers": {
-      "aredl": 381
+      "aredl": 380
     },
     "stats": {
-      "original_position": 381,
+      "original_position": 380,
       "gddl_tier": 30,
       "nlw_tier": "Terrifying",
       "enjoyment": 58.79,
@@ -10124,10 +10099,10 @@
     "id": 56782662,
     "name": "Macabre",
     "tiers": {
-      "aredl": 382
+      "aredl": 381
     },
     "stats": {
-      "original_position": 382,
+      "original_position": 381,
       "gddl_tier": 30.71,
       "nlw_tier": "Terrifying",
       "enjoyment": 68.82,
@@ -10149,10 +10124,10 @@
     "id": 104027821,
     "name": "OVERKILL",
     "tiers": {
-      "aredl": 383
+      "aredl": 382
     },
     "stats": {
-      "original_position": 383,
+      "original_position": 382,
       "gddl_tier": 28.75,
       "nlw_tier": "Relentless",
       "enjoyment": 56.26,
@@ -10178,10 +10153,10 @@
     "id": 66291197,
     "name": "Cybernetic Crescent",
     "tiers": {
-      "aredl": 384
+      "aredl": 383
     },
     "stats": {
-      "original_position": 384,
+      "original_position": 383,
       "gddl_tier": 30.21,
       "nlw_tier": "Terrifying",
       "enjoyment": 64.72,
@@ -10205,10 +10180,10 @@
     "id": 83914474,
     "name": "ELLIPSISM",
     "tiers": {
-      "aredl": 385
+      "aredl": 384
     },
     "stats": {
-      "original_position": 385,
+      "original_position": 384,
       "gddl_tier": 30.8,
       "nlw_tier": "Terrifying",
       "enjoyment": 59.48,
@@ -10229,10 +10204,10 @@
     "id": 81372788,
     "name": "reeses potentially",
     "tiers": {
-      "aredl": 386
+      "aredl": 385
     },
     "stats": {
-      "original_position": 386,
+      "original_position": 385,
       "gddl_tier": 30,
       "nlw_tier": "Terrifying",
       "enjoyment": 34.07,
@@ -10252,10 +10227,10 @@
     "id": 95564658,
     "name": "Sewers",
     "tiers": {
-      "aredl": 387
+      "aredl": 386
     },
     "stats": {
-      "original_position": 387,
+      "original_position": 386,
       "gddl_tier": 31,
       "nlw_tier": "Terrifying",
       "enjoyment": 78.75,
@@ -10279,10 +10254,10 @@
     "id": 77255632,
     "name": "Sink",
     "tiers": {
-      "aredl": 388
+      "aredl": 387
     },
     "stats": {
-      "original_position": 388,
+      "original_position": 387,
       "gddl_tier": 30.11,
       "nlw_tier": "Terrifying",
       "enjoyment": 62.82,
@@ -10306,10 +10281,10 @@
     "id": 104409280,
     "name": "the DEADLANDS",
     "tiers": {
-      "aredl": 389
+      "aredl": 388
     },
     "stats": {
-      "original_position": 389,
+      "original_position": 388,
       "gddl_tier": 29.75,
       "nlw_tier": "Relentless",
       "enjoyment": 44.56,
@@ -10332,10 +10307,10 @@
     "id": 90539291,
     "name": "FIFTY THREE",
     "tiers": {
-      "aredl": 390
+      "aredl": 389
     },
     "stats": {
-      "original_position": 390,
+      "original_position": 389,
       "gddl_tier": 30.57,
       "nlw_tier": "Terrifying",
       "enjoyment": 69.5,
@@ -10359,10 +10334,10 @@
     "id": 103035376,
     "name": "SisuSonic",
     "tiers": {
-      "aredl": 391
+      "aredl": 390
     },
     "stats": {
-      "original_position": 391,
+      "original_position": 390,
       "gddl_tier": 30,
       "nlw_tier": "Terrifying",
       "enjoyment": 64,
@@ -10383,10 +10358,10 @@
     "id": 86196054,
     "name": "ASHES",
     "tiers": {
-      "aredl": 392
+      "aredl": 391
     },
     "stats": {
-      "original_position": 392,
+      "original_position": 391,
       "gddl_tier": 29.6,
       "nlw_tier": "Relentless",
       "enjoyment": 73.16,
@@ -10410,10 +10385,10 @@
     "id": 53443974,
     "name": "Necromancer",
     "tiers": {
-      "aredl": 393
+      "aredl": 392
     },
     "stats": {
-      "original_position": 393,
+      "original_position": 392,
       "gddl_tier": 29.5,
       "nlw_tier": "Relentless",
       "enjoyment": 47.5,
@@ -10436,10 +10411,10 @@
     "id": 139946318,
     "name": "Honeycrisp",
     "tiers": {
-      "aredl": 394
+      "aredl": 393
     },
     "stats": {
-      "original_position": 394,
+      "original_position": 393,
       "gddl_tier": 30.25,
       "nlw_tier": "Terrifying",
       "enjoyment": 79.19,
@@ -10463,10 +10438,10 @@
     "id": 137507607,
     "name": "P a P a P",
     "tiers": {
-      "aredl": 395
+      "aredl": 394
     },
     "stats": {
-      "original_position": 395,
+      "original_position": 394,
       "gddl_tier": null,
       "nlw_tier": null,
       "enjoyment": 69,
@@ -10488,11 +10463,11 @@
     "id": 74840882,
     "name": "Cersia Difficult",
     "tiers": {
-      "aredl": 396
+      "aredl": 395
     },
     "stats": {
-      "original_position": 396,
-      "gddl_tier": 29.86,
+      "original_position": 395,
+      "gddl_tier": 29.87,
       "nlw_tier": "Relentless",
       "enjoyment": 64.7,
       "length_category": null
@@ -10514,10 +10489,10 @@
     "id": 127148097,
     "name": "Shirakami",
     "tiers": {
-      "aredl": 397
+      "aredl": 396
     },
     "stats": {
-      "original_position": 397,
+      "original_position": 396,
       "gddl_tier": 30.8,
       "nlw_tier": "Terrifying",
       "enjoyment": 76.82,
@@ -10541,10 +10516,10 @@
     "id": 53878361,
     "name": "Rage",
     "tiers": {
-      "aredl": 398
+      "aredl": 397
     },
     "stats": {
-      "original_position": 398,
+      "original_position": 397,
       "gddl_tier": 30,
       "nlw_tier": "Terrifying",
       "enjoyment": 75.24,
@@ -10567,10 +10542,10 @@
     "id": 97183213,
     "name": "ADOMANIA",
     "tiers": {
-      "aredl": 399
+      "aredl": 398
     },
     "stats": {
-      "original_position": 399,
+      "original_position": 398,
       "gddl_tier": 30.24,
       "nlw_tier": "Terrifying",
       "enjoyment": 86.37,
@@ -10595,10 +10570,10 @@
     "id": 96470224,
     "name": "Kjdf8314jlfssf",
     "tiers": {
-      "aredl": 400
+      "aredl": 399
     },
     "stats": {
-      "original_position": 400,
+      "original_position": 399,
       "gddl_tier": 29.63,
       "nlw_tier": "Relentless",
       "enjoyment": 75.69,
@@ -10622,10 +10597,10 @@
     "id": 91071815,
     "name": "Golden Flare",
     "tiers": {
-      "aredl": 401
+      "aredl": 400
     },
     "stats": {
-      "original_position": 401,
+      "original_position": 400,
       "gddl_tier": 30,
       "nlw_tier": "Terrifying",
       "enjoyment": 90.1,
@@ -10649,10 +10624,10 @@
     "id": 68688849,
     "name": "Sonic Wave Rebirth",
     "tiers": {
-      "aredl": 402
+      "aredl": 401
     },
     "stats": {
-      "original_position": 402,
+      "original_position": 401,
       "gddl_tier": 29.86,
       "nlw_tier": "Relentless",
       "enjoyment": 42.85,
@@ -10675,10 +10650,10 @@
     "id": 26681070,
     "name": "Sonic Wave",
     "tiers": {
-      "aredl": 403
+      "aredl": 402
     },
     "stats": {
-      "original_position": 403,
+      "original_position": 402,
       "gddl_tier": 29.84,
       "nlw_tier": "Relentless",
       "enjoyment": 44.25,
@@ -10701,10 +10676,10 @@
     "id": 75870303,
     "name": "IMMORTALITY",
     "tiers": {
-      "aredl": 404
+      "aredl": 403
     },
     "stats": {
-      "original_position": 404,
+      "original_position": 403,
       "gddl_tier": null,
       "nlw_tier": "Terrifying",
       "enjoyment": 55,
@@ -10724,10 +10699,10 @@
     "id": 89488413,
     "name": "LUMINA",
     "tiers": {
-      "aredl": 405
+      "aredl": 404
     },
     "stats": {
-      "original_position": 405,
+      "original_position": 404,
       "gddl_tier": 30.29,
       "nlw_tier": "Terrifying",
       "enjoyment": 65.17,
@@ -10750,10 +10725,10 @@
     "id": 116053545,
     "name": "In the Generator",
     "tiers": {
-      "aredl": 406
+      "aredl": 405
     },
     "stats": {
-      "original_position": 406,
+      "original_position": 405,
       "gddl_tier": 30.43,
       "nlw_tier": "Terrifying",
       "enjoyment": 71.78,
@@ -10776,10 +10751,10 @@
     "id": 111158134,
     "name": "Maniamatic",
     "tiers": {
-      "aredl": 407
+      "aredl": 406
     },
     "stats": {
-      "original_position": 407,
+      "original_position": 406,
       "gddl_tier": 30,
       "nlw_tier": "Relentless",
       "enjoyment": 74.82,
@@ -10801,10 +10776,10 @@
     "id": 60620063,
     "name": "Sephiroth",
     "tiers": {
-      "aredl": 408
+      "aredl": 407
     },
     "stats": {
-      "original_position": 408,
+      "original_position": 407,
       "gddl_tier": 30,
       "nlw_tier": "Relentless",
       "enjoyment": 69.18,
@@ -10824,10 +10799,10 @@
     "id": 85153230,
     "name": "BRKMGB8GJCZ",
     "tiers": {
-      "aredl": 409
+      "aredl": 408
     },
     "stats": {
-      "original_position": 409,
+      "original_position": 408,
       "gddl_tier": 30,
       "nlw_tier": "Relentless",
       "enjoyment": 75.46,
@@ -10848,10 +10823,10 @@
     "id": 28220417,
     "name": "Yatagarasu",
     "tiers": {
-      "aredl": 410
+      "aredl": 409
     },
     "stats": {
-      "original_position": 410,
+      "original_position": 409,
       "gddl_tier": 29.94,
       "nlw_tier": "Relentless",
       "enjoyment": 57.55,
@@ -10873,10 +10848,10 @@
     "id": 114867361,
     "name": "The Fog",
     "tiers": {
-      "aredl": 411
+      "aredl": 410
     },
     "stats": {
-      "original_position": 411,
+      "original_position": 410,
       "gddl_tier": 29,
       "nlw_tier": "Relentless",
       "enjoyment": 71.25,
@@ -10898,10 +10873,10 @@
     "id": 95831600,
     "name": "Cosmic Ray",
     "tiers": {
-      "aredl": 412
+      "aredl": 411
     },
     "stats": {
-      "original_position": 412,
+      "original_position": 411,
       "gddl_tier": 29,
       "nlw_tier": "Relentless",
       "enjoyment": 64.09,
@@ -10921,10 +10896,10 @@
     "id": 122060729,
     "name": "Cobalt hell",
     "tiers": {
-      "aredl": 413
+      "aredl": 412
     },
     "stats": {
-      "original_position": 413,
+      "original_position": 412,
       "gddl_tier": 30.5,
       "nlw_tier": "Terrifying",
       "enjoyment": 72.9,
@@ -10947,10 +10922,10 @@
     "id": 59331091,
     "name": "Infinite Iniquity",
     "tiers": {
-      "aredl": 414
+      "aredl": 413
     },
     "stats": {
-      "original_position": 414,
+      "original_position": 413,
       "gddl_tier": 30,
       "nlw_tier": "Relentless",
       "enjoyment": 79.63,
@@ -10973,11 +10948,11 @@
     "id": 81598025,
     "name": "Devotion",
     "tiers": {
-      "aredl": 415
+      "aredl": 414
     },
     "stats": {
-      "original_position": 415,
-      "gddl_tier": 30.36,
+      "original_position": 414,
+      "gddl_tier": 30.4,
       "nlw_tier": "Relentless",
       "enjoyment": 60.5,
       "length_category": null
@@ -11001,10 +10976,10 @@
     "id": 71216292,
     "name": "Kuzureta",
     "tiers": {
-      "aredl": 416
+      "aredl": 415
     },
     "stats": {
-      "original_position": 416,
+      "original_position": 415,
       "gddl_tier": 29.83,
       "nlw_tier": "Relentless",
       "enjoyment": 59.83,
@@ -11026,6 +11001,31 @@
       "fbd44034-9db7-46bf-b283-2daa384b6af0"
     ],
     "song_id": null,
+    "notes": null,
+    "legacy": false
+  },
+  {
+    "id": 77016475,
+    "name": "Beyond Hell",
+    "tiers": {
+      "aredl": 416
+    },
+    "stats": {
+      "original_position": 416,
+      "gddl_tier": 30.63,
+      "nlw_tier": "Terrifying",
+      "enjoyment": 58.41,
+      "length_category": null
+    },
+    "tags": [
+      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+      "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+      "ea20e1e4-2954-4511-ad58-6082931302bf",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ],
+    "song_id": 738337,
     "notes": null,
     "legacy": false
   },
@@ -11421,7 +11421,7 @@
     },
     "stats": {
       "original_position": 432,
-      "gddl_tier": 29.6,
+      "gddl_tier": 29.64,
       "nlw_tier": "Relentless",
       "enjoyment": 60.33,
       "length_category": null
@@ -12084,7 +12084,7 @@
       "original_position": 458,
       "gddl_tier": 28.89,
       "nlw_tier": "Relentless",
-      "enjoyment": 75.05,
+      "enjoyment": 75.24,
       "length_category": null
     },
     "tags": [
@@ -13561,7 +13561,7 @@
       "original_position": 517,
       "gddl_tier": 28.13,
       "nlw_tier": "Remorseless",
-      "enjoyment": 63.01,
+      "enjoyment": 62.95,
       "length_category": null
     },
     "tags": [
@@ -14287,7 +14287,7 @@
       "original_position": 546,
       "gddl_tier": 27.89,
       "nlw_tier": "Remorseless",
-      "enjoyment": 67.02,
+      "enjoyment": 67.27,
       "length_category": null
     },
     "tags": [
@@ -15609,7 +15609,7 @@
     },
     "stats": {
       "original_position": 597,
-      "gddl_tier": 27.67,
+      "gddl_tier": 27.68,
       "nlw_tier": "Extreme",
       "enjoyment": 71.88,
       "length_category": null
@@ -17003,7 +17003,7 @@
     },
     "stats": {
       "original_position": 652,
-      "gddl_tier": 26.88,
+      "gddl_tier": 26.86,
       "nlw_tier": "Extreme",
       "enjoyment": 56.17,
       "length_category": null
@@ -17758,7 +17758,7 @@
       "original_position": 682,
       "gddl_tier": 26.07,
       "nlw_tier": "Insane",
-      "enjoyment": 72.16,
+      "enjoyment": 72.4,
       "length_category": null
     },
     "tags": [
@@ -17808,7 +17808,7 @@
     },
     "stats": {
       "original_position": 684,
-      "gddl_tier": 26,
+      "gddl_tier": 25.75,
       "nlw_tier": "Extreme",
       "enjoyment": 92.54,
       "length_category": null
@@ -18218,7 +18218,7 @@
       "original_position": 700,
       "gddl_tier": 26.61,
       "nlw_tier": "Insane",
-      "enjoyment": 51.75,
+      "enjoyment": 51.81,
       "length_category": null
     },
     "tags": [
@@ -20176,7 +20176,7 @@
       "original_position": 778,
       "gddl_tier": 25.42,
       "nlw_tier": "Insane",
-      "enjoyment": 62,
+      "enjoyment": 61.67,
       "length_category": null
     },
     "tags": [
@@ -21424,7 +21424,7 @@
     },
     "stats": {
       "original_position": 827,
-      "gddl_tier": 24.61,
+      "gddl_tier": 24.63,
       "nlw_tier": "Very Hard",
       "enjoyment": 66.37,
       "length_category": null
@@ -22669,7 +22669,7 @@
     },
     "stats": {
       "original_position": 876,
-      "gddl_tier": 24.44,
+      "gddl_tier": 24.53,
       "nlw_tier": "Hard",
       "enjoyment": 87.9,
       "length_category": null
@@ -23881,7 +23881,7 @@
       "original_position": 925,
       "gddl_tier": 23.55,
       "nlw_tier": "Hard",
-      "enjoyment": 60.79,
+      "enjoyment": 60.35,
       "length_category": null
     },
     "tags": [
@@ -24184,7 +24184,7 @@
     },
     "stats": {
       "original_position": 937,
-      "gddl_tier": 23.2,
+      "gddl_tier": 23.19,
       "nlw_tier": "Hard",
       "enjoyment": 68.93,
       "length_category": null
@@ -26704,7 +26704,7 @@
     },
     "stats": {
       "original_position": 1038,
-      "gddl_tier": 23.71,
+      "gddl_tier": 23.88,
       "nlw_tier": "Medium",
       "enjoyment": 55.31,
       "length_category": null
@@ -26888,7 +26888,7 @@
     },
     "stats": {
       "original_position": 1045,
-      "gddl_tier": 23.17,
+      "gddl_tier": 23.16,
       "nlw_tier": "Medium",
       "enjoyment": 73.12,
       "length_category": null
@@ -27194,7 +27194,7 @@
     },
     "stats": {
       "original_position": 1058,
-      "gddl_tier": 23,
+      "gddl_tier": 23.25,
       "nlw_tier": null,
       "enjoyment": 75,
       "length_category": null
@@ -27436,7 +27436,7 @@
     },
     "stats": {
       "original_position": 1068,
-      "gddl_tier": 22.9,
+      "gddl_tier": 22.94,
       "nlw_tier": "Medium",
       "enjoyment": 44.34,
       "length_category": null
@@ -27633,7 +27633,7 @@
       "original_position": 1076,
       "gddl_tier": 22.9,
       "nlw_tier": "Medium",
-      "enjoyment": 72.48,
+      "enjoyment": 72.54,
       "length_category": null
     },
     "tags": [
@@ -28239,7 +28239,7 @@
     },
     "stats": {
       "original_position": 1101,
-      "gddl_tier": 22.69,
+      "gddl_tier": 22.71,
       "nlw_tier": "Medium",
       "enjoyment": 64.48,
       "length_category": null
@@ -29263,7 +29263,7 @@
     },
     "stats": {
       "original_position": 1142,
-      "gddl_tier": 22.43,
+      "gddl_tier": 22.44,
       "nlw_tier": "Medium",
       "enjoyment": 76.09,
       "length_category": null
@@ -29340,7 +29340,7 @@
     },
     "stats": {
       "original_position": 1145,
-      "gddl_tier": 22,
+      "gddl_tier": 22.03,
       "nlw_tier": "Easy",
       "enjoyment": 67.74,
       "length_category": null
@@ -30303,9 +30303,9 @@
     },
     "stats": {
       "original_position": 1188,
-      "gddl_tier": 22.48,
+      "gddl_tier": 22.47,
       "nlw_tier": "Easy",
-      "enjoyment": 63.36,
+      "enjoyment": 63.72,
       "length_category": null
     },
     "tags": [
@@ -30477,7 +30477,7 @@
     },
     "stats": {
       "original_position": 1195,
-      "gddl_tier": 21.99,
+      "gddl_tier": 21.97,
       "nlw_tier": "Easy",
       "enjoyment": 70.61,
       "length_category": null
@@ -30869,7 +30869,7 @@
     },
     "stats": {
       "original_position": 1211,
-      "gddl_tier": 22.59,
+      "gddl_tier": 22.57,
       "nlw_tier": "Easy",
       "enjoyment": 78.12,
       "length_category": null
@@ -31393,7 +31393,7 @@
     },
     "stats": {
       "original_position": 1232,
-      "gddl_tier": 21.77,
+      "gddl_tier": 21.79,
       "nlw_tier": "Easy",
       "enjoyment": 59.67,
       "length_category": null
@@ -31769,7 +31769,7 @@
     },
     "stats": {
       "original_position": 1247,
-      "gddl_tier": 21.79,
+      "gddl_tier": 21.78,
       "nlw_tier": "Easy",
       "enjoyment": 81.49,
       "length_category": null
@@ -33141,7 +33141,7 @@
     },
     "stats": {
       "original_position": 1302,
-      "gddl_tier": 21.39,
+      "gddl_tier": 21.38,
       "nlw_tier": "Easy",
       "enjoyment": 42.82,
       "length_category": null
@@ -33516,7 +33516,7 @@
     },
     "stats": {
       "original_position": 1317,
-      "gddl_tier": 21.81,
+      "gddl_tier": 21.8,
       "nlw_tier": "Easy",
       "enjoyment": 74.1,
       "length_category": null
@@ -33643,7 +33643,7 @@
     },
     "stats": {
       "original_position": 1322,
-      "gddl_tier": 21.65,
+      "gddl_tier": 21.66,
       "nlw_tier": "Easy",
       "enjoyment": 73.73,
       "length_category": null
@@ -33743,7 +33743,7 @@
     },
     "stats": {
       "original_position": 1326,
-      "gddl_tier": 21.53,
+      "gddl_tier": 21.5,
       "nlw_tier": "Beginner",
       "enjoyment": 86.71,
       "length_category": null
@@ -36178,7 +36178,7 @@
       "original_position": 1422,
       "gddl_tier": 21.2,
       "nlw_tier": "Beginner",
-      "enjoyment": 82.42,
+      "enjoyment": 82.47,
       "length_category": null
     },
     "tags": [
@@ -37412,7 +37412,7 @@
       "original_position": 1472,
       "gddl_tier": 21.23,
       "nlw_tier": "Beginner",
-      "enjoyment": 59.83,
+      "enjoyment": 59.84,
       "length_category": null
     },
     "tags": [
@@ -37731,7 +37731,7 @@
     },
     "stats": {
       "original_position": 1485,
-      "gddl_tier": 21.21,
+      "gddl_tier": 21.22,
       "nlw_tier": "Beginner",
       "enjoyment": 50.94,
       "length_category": null
@@ -38001,7 +38001,7 @@
     },
     "stats": {
       "original_position": 1496,
-      "gddl_tier": 20.88,
+      "gddl_tier": 21,
       "nlw_tier": "Beginner",
       "enjoyment": 52.89,
       "length_category": null
@@ -38126,7 +38126,7 @@
     },
     "stats": {
       "original_position": 1501,
-      "gddl_tier": 21.1,
+      "gddl_tier": 21.09,
       "nlw_tier": "Beginner",
       "enjoyment": 71.51,
       "length_category": null
@@ -38360,7 +38360,7 @@
     },
     "stats": {
       "original_position": 1510,
-      "gddl_tier": 20.9,
+      "gddl_tier": 20.89,
       "nlw_tier": "Beginner",
       "enjoyment": 61.07,
       "length_category": null
@@ -39009,7 +39009,7 @@
     },
     "stats": {
       "original_position": 1536,
-      "gddl_tier": 20.89,
+      "gddl_tier": 20.9,
       "nlw_tier": "Beginner",
       "enjoyment": 85.43,
       "length_category": null
@@ -39080,7 +39080,7 @@
     },
     "stats": {
       "original_position": 1539,
-      "gddl_tier": 20.92,
+      "gddl_tier": 20.91,
       "nlw_tier": "Beginner",
       "enjoyment": 48.98,
       "length_category": null
@@ -39134,7 +39134,7 @@
       "original_position": 1541,
       "gddl_tier": 20.88,
       "nlw_tier": "Beginner",
-      "enjoyment": 57.21,
+      "enjoyment": 56.98,
       "length_category": null
     },
     "tags": [
@@ -39159,7 +39159,7 @@
     },
     "stats": {
       "original_position": 1542,
-      "gddl_tier": 20.84,
+      "gddl_tier": 20.86,
       "nlw_tier": "Beginner",
       "enjoyment": 71.04,
       "length_category": null
@@ -39871,7 +39871,7 @@
     },
     "stats": {
       "original_position": 1570,
-      "gddl_tier": 20.41,
+      "gddl_tier": 20.39,
       "nlw_tier": "Beginner",
       "enjoyment": 78.21,
       "length_category": null
@@ -40002,7 +40002,7 @@
       "original_position": 1575,
       "gddl_tier": 20.75,
       "nlw_tier": "Beginner",
-      "enjoyment": 76.43,
+      "enjoyment": 76.3,
       "length_category": null
     },
     "tags": [
@@ -40507,7 +40507,7 @@
       "original_position": 1595,
       "gddl_tier": 20.58,
       "nlw_tier": "Beginner",
-      "enjoyment": 67.08,
+      "enjoyment": 67.28,
       "length_category": null
     },
     "tags": [
@@ -40863,7 +40863,7 @@
       "original_position": 1609,
       "gddl_tier": 20.19,
       "nlw_tier": "Beginner",
-      "enjoyment": 77.96,
+      "enjoyment": 77.46,
       "length_category": null
     },
     "tags": [
@@ -40938,7 +40938,7 @@
       "original_position": 1612,
       "gddl_tier": 20.89,
       "nlw_tier": "Beginner",
-      "enjoyment": 72.89,
+      "enjoyment": 73.19,
       "length_category": null
     },
     "tags": [
@@ -41263,7 +41263,7 @@
     },
     "stats": {
       "original_position": 1625,
-      "gddl_tier": 20.17,
+      "gddl_tier": 20.16,
       "nlw_tier": "Beginner",
       "enjoyment": 70.67,
       "length_category": null
@@ -41285,7 +41285,7 @@
     },
     "stats": {
       "original_position": 1626,
-      "gddl_tier": 20.81,
+      "gddl_tier": 20.82,
       "nlw_tier": "Beginner",
       "enjoyment": 75.08,
       "length_category": null
@@ -41494,7 +41494,7 @@
     },
     "stats": {
       "original_position": 1634,
-      "gddl_tier": 20.17,
+      "gddl_tier": 20.33,
       "nlw_tier": "Beginner",
       "enjoyment": 72.78,
       "length_category": null
@@ -42229,7 +42229,7 @@
     },
     "stats": {
       "original_position": 1666,
-      "gddl_tier": 19.9,
+      "gddl_tier": 19.89,
       "nlw_tier": "Beginner",
       "enjoyment": 47.6,
       "length_category": null
