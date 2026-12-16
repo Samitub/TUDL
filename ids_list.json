@@ -4788,6 +4788,18 @@
     "notes": "Old megacollab hosted on TouchArcade. Very flashy deco and weird gameplay"
   },
   {
+    "id": 150836689,
+    "name": "Auroral Peaks",
+    "creator": "ADLgamer",
+    "tiers": {
+      "ids": "Easy"
+    },
+    "stats": {
+      "length": "3:37"
+    },
+    "notes": "Snowy mountain-themed XL art level using the full length of its Creo song"
+  },
+  {
     "id": 56089152,
     "name": "AVATAR",
     "creator": "staticsnow and more",
@@ -5314,6 +5326,18 @@
       "length": "1:19"
     },
     "notes": "Hinds style level that has a large jump in difficulty towards the end and a ridiculous last click"
+  },
+  {
+    "id": 146411211,
+    "name": "Etherastros",
+    "creator": "MerequetengueP",
+    "tiers": {
+      "ids": "Easy"
+    },
+    "stats": {
+      "length": "1:33"
+    },
+    "notes": "Colorful ethereal level with lots of shaders and slightly awkward learny gameplay"
   },
   {
     "id": 57429286,
@@ -7461,7 +7485,7 @@
     "stats": {
       "length": "1:03"
     },
-    "notes": "Blue and purple flow lebel which just kinda exists ya know. Also has a weird obsession with UFO portal chains."
+    "notes": "Blue and purple flow lebel which just kinda exists ya know. Also has a weird obsession with UFO portal chains"
   },
   {
     "id": 20374388,

@@ -688,14 +688,14 @@
       "ncdl": 13
     },
     "stats": {
-      "enjoyment": 31.25,
+      "enjoyment": 40,
       "length": "2:02",
-      "victors": 6,
+      "victors": 5,
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
       "game_version": "2.2",
-      "worst_fail": 96
+      "worst_fail": 88
     },
     "verifier": "BigThunder556",
     "extra": true,
