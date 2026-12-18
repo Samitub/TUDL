@@ -16188,6 +16188,18 @@
     "notes": "An obscure, early-ish 2.1 level with extreme inconsistencies that can feel very unfair sometimes"
   },
   {
+    "id": 20142657,
+    "name": "Pentakill",
+    "creator": "WOOGI1411, Xaro",
+    "tiers": {
+      "ids": "Extreme"
+    },
+    "stats": {
+      "length": "1:00"
+    },
+    "notes": "Quite difficult and relatively unbalanced duo collab with Xaro that took a very long time to get rated"
+  },
+  {
     "id": 19709171,
     "name": "Photovoltaic",
     "creator": "Mazl and more",
