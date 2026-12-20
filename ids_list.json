@@ -2316,18 +2316,6 @@
     "notes": "Clean glowy design level with some rough ship skill checks"
   },
   {
-    "id": 137521326,
-    "name": "into pieces",
-    "creator": "esqe",
-    "tiers": {
-      "ids": "Beginner"
-    },
-    "stats": {
-      "length": "1:05"
-    },
-    "notes": "Simple effect level reminiscent of Quazery's works, has a learny dual in the middle"
-  },
-  {
     "id": 41123779,
     "name": "Jammer",
     "creator": "TokkiGD",

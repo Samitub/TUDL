@@ -2262,19 +2262,6 @@
     "notes": "Super Dorami verification map meant to resemble a lot of classics. Very first half heavy and has lots of blind transitions throughout. Do Not Research Host"
   },
   {
-    "id": 78873287,
-    "name": "Mind Machine",
-    "creator": "Aimbotter",
-    "tiers": {
-      "nlw_lw": "Beginner"
-    },
-    "stats": {
-      "enjoyment": null,
-      "length": "1:36"
-    },
-    "notes": "Basically just one long cube maze of various designs. Hides some tricky timings to keep you on your toes"
-  },
-  {
     "id": 83801688,
     "name": "Miscellaneous Memory",
     "creator": "Enfur",
@@ -4167,7 +4154,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 70,
+      "enjoyment": 71,
       "length": "1:16"
     },
     "notes": "Trippy extension of the wave challenge of the same name. Features a high as hell clubstep monster and also Somebody That I Used To Know"
@@ -12253,7 +12240,7 @@
       "nlw_lw": "Insane"
     },
     "stats": {
-      "enjoyment": 75,
+      "enjoyment": 76,
       "length": "1:19"
     },
     "notes": "SCREAMING IN PUBLIC RESTROOMS PRANK 👀"
