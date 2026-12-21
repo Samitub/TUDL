@@ -1053,6 +1053,19 @@
     "notes": "Old megacollab with a lot of scrapped parts and very awkward balancing. Features a 10-second cutscene at the start so you can easily slam your desk between attempts"
   },
   {
+    "id": 141665163,
+    "name": "Daytona",
+    "creator": "DumCube",
+    "tiers": {
+      "nlw_lw": "Beginner"
+    },
+    "stats": {
+      "enjoyment": null,
+      "length": "0:58"
+    },
+    "notes": "Colorful level with lots of unique gameplay ideas and a well-synced wave part near the end"
+  },
+  {
     "id": 107539734,
     "name": "DEAD OF NIGHT",
     "creator": "Split72",
@@ -2529,7 +2542,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 73,
+      "enjoyment": 71,
       "length": "0:59"
     },
     "notes": "1.9 level with a really hard wave at the dr- wait that's not right... checks notes Polish almost flow collab with some awkward chokepoints and a memory ending."
@@ -2633,7 +2646,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 59,
       "length": "1:13"
     },
     "notes": "Very calm level primarily set in an outdoors scene with deceptively hard timings and a SHMW-esque wave near the middle. Takes like 15 seconds to actually play due to the very slow start"
@@ -3660,7 +3673,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 47,
+      "enjoyment": 48,
       "length": "1:05"
     },
     "notes": "Colourful level with an underscores song and a really boring first cube"
@@ -8171,7 +8184,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 75,
+      "enjoyment": 74,
       "length": "1:32"
     },
     "notes": "Weird little fossil rate that uses an Earl Sweatshirt song, has Timings Gameplay, and has a lot of really interesting effects. Cool Beans!"
@@ -8890,6 +8903,19 @@
       "length": "1:00"
     },
     "notes": "The finale of the Barbaros trilogy (yes there are three). Notable for the anti-everyone gameplay, formerly horrible but now passable optimization and LEGENDARY boss"
+  },
+  {
+    "id": 151321917,
+    "name": "Bl1odb9th",
+    "creator": "Netenwaboo & more",
+    "tiers": {
+      "nlw_lw": "Hard"
+    },
+    "stats": {
+      "enjoyment": null,
+      "length": "1:53"
+    },
+    "notes": "\"1.9 remake of Bloodbath\" with a space theme made to make fun of 1.9 demakes of popular levels. Features similar gameplay with random twists in certain parts, including a memory ball"
   },
   {
     "id": 91396136,
@@ -17375,7 +17401,7 @@
       "nlw_lw": "Inexorable"
     },
     "stats": {
-      "enjoyment": 60,
+      "enjoyment": 59,
       "length": "2:49"
     },
     "notes": "Legendary former top 1 remake of Bloodbath. Adds a slow ship at the beginning that's like being under anaesthesia but also an extremely nerve-racking extension. Easier than PPF"
@@ -17804,7 +17830,7 @@
       "nlw_lw": "Inexorable"
     },
     "stats": {
-      "enjoyment": 56,
+      "enjoyment": 55,
       "length": "1:18"
     },
     "notes": "Entirely robot level that loves corner jumps and funky orb timings. Only really has two parts, the predrop and drop, but both of them are pretty cool with lots of atmosphere"
@@ -18239,19 +18265,6 @@
     "notes": "Generally beloved memory megacollab with some inventive gimmicks, a diabolical ending, and solid progression. Livyoshi's wife"
   },
   {
-    "id": 75813671,
-    "name": "Lotus Flower",
-    "creator": "StarkyTheSalad & zzzgecko",
-    "tiers": {
-      "nlw_lw": "Excruciating"
-    },
-    "stats": {
-      "enjoyment": 89,
-      "length": "1:33"
-    },
-    "notes": "Unique level famed for its asymmetrical ship duals. Was a pioneer for Radiohead Extremes. Certified Trapper could make OK Computer but Radiohead couldnt make I'm Certified"
-  },
-  {
     "id": 88822041,
     "name": "Neon Skyline",
     "creator": "reshiria",
@@ -18642,6 +18655,19 @@
     "notes": "Sakupen Hell remake that remains iconic in many ways, despite its age and how dated it is. Beware the waves, knowing the level this is based on. 🔍 best gd reactions compilation"
   },
   {
+    "id": 75813671,
+    "name": "Lotus Flower",
+    "creator": "StarkyTheSalad & zzzgecko",
+    "tiers": {
+      "nlw_lw": "Merciless"
+    },
+    "stats": {
+      "enjoyment": 89,
+      "length": "1:33"
+    },
+    "notes": "Unique level famed for its asymmetrical ship duals. Was a pioneer for Radiohead Extremes. Certified Trapper could make OK Computer but Radiohead couldnt make I'm Certified"
+  },
+  {
     "id": 88611404,
     "name": "NEUTRA",
     "creator": "Jenkins, Ilrell, Marwec",
@@ -18705,6 +18731,19 @@
       "length": "1:38"
     },
     "notes": "A level fully designed around the 2.2 Swing gamemode, designed as a way to teach higher end players about the gamemode and its many quirks"
+  },
+  {
+    "id": 87071894,
+    "name": "The Paroxysm of Rage",
+    "creator": "Zacanaii & Evil Buds",
+    "tiers": {
+      "nlw_lw": "Merciless"
+    },
+    "stats": {
+      "enjoyment": 60,
+      "length": "1:33"
+    },
+    "notes": "Remake of Paroxysm that upgrades the level both visually and in the difficulty department, and also extends it a little. A dream come true!"
   },
   {
     "id": 97705490,
@@ -18913,19 +18952,6 @@
       "length": "2:05"
     },
     "notes": "Extremely interesting level with alot of progression, getting harder throughout its runtime and going very well with the song, be afraid of the dual"
-  },
-  {
-    "id": 87071894,
-    "name": "The Paroxysm of Rage",
-    "creator": "Zacanaii & Evil Buds",
-    "tiers": {
-      "nlw_lw": "Merciless"
-    },
-    "stats": {
-      "enjoyment": 60,
-      "length": "1:33"
-    },
-    "notes": "Remake of Paroxysm that upgrades the level both visually and in the difficulty department. RG is a pretty big fan of this one"
   },
   {
     "id": 87130877,

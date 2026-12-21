@@ -1156,7 +1156,7 @@
     "stats": {
       "enjoyment": 60.17,
       "length": "1:00",
-      "victors": 105,
+      "victors": 106,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -1595,9 +1595,9 @@
       "ncdl": 23
     },
     "stats": {
-      "enjoyment": 51.32,
+      "enjoyment": 50.6,
       "length": "2:07",
-      "victors": 75,
+      "victors": 76,
       "coins": 3,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
@@ -1688,9 +1688,9 @@
       "ncdl": 24
     },
     "stats": {
-      "enjoyment": 55.11,
+      "enjoyment": 55.46,
       "length": "2:02",
-      "victors": 156,
+      "victors": 157,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -4481,9 +4481,9 @@
       "ncdl": 56
     },
     "stats": {
-      "enjoyment": 69.18,
+      "enjoyment": 68.93,
       "length": "1:12",
-      "victors": 111,
+      "victors": 112,
       "coins": 0,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
@@ -7936,9 +7936,9 @@
       "ncdl": 84
     },
     "stats": {
-      "enjoyment": 69.82,
+      "enjoyment": 69.63,
       "length": "2:09",
-      "victors": 214,
+      "victors": 215,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -10044,9 +10044,9 @@
       "ncdl": 99
     },
     "stats": {
-      "enjoyment": 59.48,
+      "enjoyment": 59.76,
       "length": "1:23",
-      "victors": 141,
+      "victors": 142,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -10200,9 +10200,9 @@
       "ncdl": 100
     },
     "stats": {
-      "enjoyment": 60.67,
+      "enjoyment": 60.72,
       "length": "0:59",
-      "victors": 692,
+      "victors": 693,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -13076,9 +13076,9 @@
       "ncdl": 119
     },
     "stats": {
-      "enjoyment": 48.85,
+      "enjoyment": 49.09,
       "length": "1:24",
-      "victors": 110,
+      "victors": 111,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -14224,9 +14224,9 @@
       "ncdl": 127
     },
     "stats": {
-      "enjoyment": 67.8,
+      "enjoyment": 67.88,
       "length": "1:24",
-      "victors": 219,
+      "victors": 220,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -14393,9 +14393,9 @@
       "ncdl": 128
     },
     "stats": {
-      "enjoyment": 59.67,
+      "enjoyment": 60.08,
       "length": "10:50",
-      "victors": 58,
+      "victors": 59,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14433,9 +14433,9 @@
       "ncdl": 129
     },
     "stats": {
-      "enjoyment": 60.69,
+      "enjoyment": 60.92,
       "length": "1:19",
-      "victors": 156,
+      "victors": 157,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14636,9 +14636,9 @@
       "ncdl": 130
     },
     "stats": {
-      "enjoyment": 43.51,
+      "enjoyment": 43.53,
       "length": "1:07",
-      "victors": 113,
+      "victors": 115,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15800,9 +15800,9 @@
       "ncdl": 137
     },
     "stats": {
-      "enjoyment": 60.4,
+      "enjoyment": 60.48,
       "length": "1:05",
-      "victors": 292,
+      "victors": 293,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -17132,9 +17132,9 @@
       "ncdl": 147
     },
     "stats": {
-      "enjoyment": 54.24,
+      "enjoyment": 54.21,
       "length": "1:31",
-      "victors": 228,
+      "victors": 229,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -18380,138 +18380,11 @@
     "copies": []
   },
   {
-    "id": 94604704,
-    "name": "Stella Circulos",
-    "creator": "BranSilver",
-    "tiers": {
-      "ncdl": 155
-    },
-    "stats": {
-      "enjoyment": 77.33,
-      "length": "1:10",
-      "victors": 226,
-      "coins": 0,
-      "rating": "Featured",
-      "difficulty": "Medium Demon",
-      "game_version": "2.1",
-      "worst_fail": 96
-    },
-    "verifier": "BranSilver",
-    "extra": true,
-    "description": "Novem Circulos est in horto, for Icarus CC2 (fixed start bug)",
-    "packs": [
-      "Icarus CC2"
-    ],
-    "ncdl_id": 163,
-    "added": "2026-01-30",
-    "history": [
-      {
-        "from": null,
-        "to": 133,
-        "type": "CREATE",
-        "reason": "First placement",
-        "date": "2026-01-30"
-      },
-      {
-        "from": 133,
-        "to": 134,
-        "type": "SHIFT",
-        "reason": "Convulsing Light placed",
-        "date": "2026-02-19"
-      },
-      {
-        "from": 134,
-        "to": 135,
-        "type": "SHIFT",
-        "reason": "Time Lapse promoted to #52",
-        "date": "2026-03-09"
-      },
-      {
-        "from": 135,
-        "to": 136,
-        "type": "SHIFT",
-        "reason": "Ringy Paracosm promoted to #9",
-        "date": "2026-03-16"
-      },
-      {
-        "from": 136,
-        "to": 137,
-        "type": "SHIFT",
-        "reason": "The Nautical moved to #8",
-        "date": "2026-04-01"
-      },
-      {
-        "from": 137,
-        "to": 138,
-        "type": "SHIFT",
-        "reason": "Golden Paracosm moved to #12",
-        "date": "2026-04-01"
-      },
-      {
-        "from": 138,
-        "to": 167,
-        "type": "SHIFT",
-        "reason": "Renumber after deletion cleanup",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 167,
-        "to": 138,
-        "type": "MOVE",
-        "reason": "Stella Circulos moved to #138",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 138,
-        "to": 136,
-        "type": "MOVE",
-        "reason": "Stella Circulos moved to #136",
-        "date": "2026-04-07"
-      },
-      {
-        "from": 136,
-        "to": 137,
-        "type": "SHIFT",
-        "reason": "Fracture promoted to #6",
-        "date": "2026-04-30"
-      },
-      {
-        "from": 137,
-        "to": 138,
-        "type": "SHIFT",
-        "reason": "Heritage promoted to #78",
-        "date": "2026-04-30"
-      },
-      {
-        "from": 138,
-        "to": 139,
-        "type": "SHIFT",
-        "reason": "Will Ferrell promoted to #107",
-        "date": "2026-04-30"
-      },
-      {
-        "from": 139,
-        "to": 140,
-        "type": "SHIFT",
-        "reason": "omegasm promoted to #132",
-        "date": "2026-04-30"
-      },
-      {
-        "from": 140,
-        "to": 141,
-        "type": "SHIFT",
-        "reason": "Warhead promoted to #138",
-        "date": "2026-04-30"
-      }
-    ],
-    "copies": []
-  },
-  {
     "id": 7705437,
     "name": "Fear Me",
     "creator": "CrisPy Dash",
     "tiers": {
-      "ncdl": 156
+      "ncdl": 155
     },
     "stats": {
       "enjoyment": 65.85,
@@ -18718,7 +18591,7 @@
     "name": "Ultra Fairydust",
     "creator": "iIiRulasiIi",
     "tiers": {
-      "ncdl": 157
+      "ncdl": 156
     },
     "stats": {
       "enjoyment": 59.39,
@@ -18913,6 +18786,147 @@
         "type": "SHIFT",
         "reason": "Warhead promoted to #138",
         "date": "2026-04-30"
+      }
+    ],
+    "copies": []
+  },
+  {
+    "id": 94604704,
+    "name": "Stella Circulos",
+    "creator": "BranSilver",
+    "tiers": {
+      "ncdl": 157
+    },
+    "stats": {
+      "enjoyment": 77.33,
+      "length": "1:10",
+      "victors": 226,
+      "coins": 0,
+      "rating": "Featured",
+      "difficulty": "Medium Demon",
+      "game_version": "2.1",
+      "worst_fail": 96
+    },
+    "verifier": "BranSilver",
+    "extra": true,
+    "description": "Novem Circulos est in horto, for Icarus CC2 (fixed start bug)",
+    "packs": [
+      "Icarus CC2"
+    ],
+    "ncdl_id": 163,
+    "added": "2026-01-30",
+    "history": [
+      {
+        "from": null,
+        "to": 133,
+        "type": "CREATE",
+        "reason": "First placement",
+        "date": "2026-01-30"
+      },
+      {
+        "from": 133,
+        "to": 134,
+        "type": "SHIFT",
+        "reason": "Convulsing Light placed",
+        "date": "2026-02-19"
+      },
+      {
+        "from": 134,
+        "to": 135,
+        "type": "SHIFT",
+        "reason": "Time Lapse promoted to #52",
+        "date": "2026-03-09"
+      },
+      {
+        "from": 135,
+        "to": 136,
+        "type": "SHIFT",
+        "reason": "Ringy Paracosm promoted to #9",
+        "date": "2026-03-16"
+      },
+      {
+        "from": 136,
+        "to": 137,
+        "type": "SHIFT",
+        "reason": "The Nautical moved to #8",
+        "date": "2026-04-01"
+      },
+      {
+        "from": 137,
+        "to": 138,
+        "type": "SHIFT",
+        "reason": "Golden Paracosm moved to #12",
+        "date": "2026-04-01"
+      },
+      {
+        "from": 138,
+        "to": 167,
+        "type": "SHIFT",
+        "reason": "Renumber after deletion cleanup",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 167,
+        "to": 138,
+        "type": "MOVE",
+        "reason": "Stella Circulos moved to #138",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 138,
+        "to": 136,
+        "type": "MOVE",
+        "reason": "Stella Circulos moved to #136",
+        "date": "2026-04-07"
+      },
+      {
+        "from": 136,
+        "to": 137,
+        "type": "SHIFT",
+        "reason": "Fracture promoted to #6",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 137,
+        "to": 138,
+        "type": "SHIFT",
+        "reason": "Heritage promoted to #78",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 138,
+        "to": 139,
+        "type": "SHIFT",
+        "reason": "Will Ferrell promoted to #107",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 139,
+        "to": 140,
+        "type": "SHIFT",
+        "reason": "omegasm promoted to #132",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 140,
+        "to": 141,
+        "type": "SHIFT",
+        "reason": "Warhead promoted to #138",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 155,
+        "to": 157,
+        "type": "SHIFT",
+        "reason": "Below Fear Me\nAbove AnotherCircles",
+        "date": "2026-12-21"
+      },
+      {
+        "from": 155,
+        "to": 157,
+        "type": "SHIFT",
+        "reason": "Below Ultra Fairydust\nAbove AnotherCircles",
+        "date": "2026-12-21"
       }
     ],
     "copies": []
@@ -20575,9 +20589,9 @@
       "ncdl": 166
     },
     "stats": {
-      "enjoyment": 82.15,
+      "enjoyment": 82.19,
       "length": "1:02",
-      "victors": 527,
+      "victors": 528,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -21189,9 +21203,9 @@
       "ncdl": 169
     },
     "stats": {
-      "enjoyment": 62.52,
+      "enjoyment": 62.27,
       "length": "1:34",
-      "victors": 352,
+      "victors": 353,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -25055,9 +25069,9 @@
       "ncdl": 188
     },
     "stats": {
-      "enjoyment": 68.71,
+      "enjoyment": 68.72,
       "length": "1:00",
-      "victors": 849,
+      "victors": 851,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
