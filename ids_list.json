@@ -1749,7 +1749,7 @@
     "stats": {
       "length": "1:21"
     },
-    "notes": "Is mostly pretty chill except for the blackout part at the end which has an immense learning curve and some pretty mean timings"
+    "notes": "Clean glow design level that's mostly pretty chill except for the blackout part at the end which has an immense learning curve and some pretty mean timings"
   },
   {
     "id": 86565813,
@@ -1941,7 +1941,7 @@
     "stats": {
       "length": "1:26"
     },
-    "notes": null
+    "notes": "Memory-ish oldschool design level loosely themed around the Roblox game Dandy's World"
   },
   {
     "id": 37207257,
@@ -3022,6 +3022,18 @@
       "length": "1:02"
     },
     "notes": "Grayscale design level with a mix of skill-based and memory gameplay"
+  },
+  {
+    "id": 139611420,
+    "name": "peace",
+    "creator": "Ziemniaczeq",
+    "tiers": {
+      "ids": "Beginner"
+    },
+    "stats": {
+      "length": "1:12"
+    },
+    "notes": "Slow-paced black and white level with gameplay mainly consisting of awkward timings"
   },
   {
     "id": 113018329,
@@ -11304,6 +11316,18 @@
     "notes": "Chilled out slow paced memory level, centred around an extremely clever and unique moving object gimmick that's hard to get your head around"
   },
   {
+    "id": 90879353,
+    "name": "Sinking Feeling",
+    "creator": "sendoxx",
+    "tiers": {
+      "ids": "Hard"
+    },
+    "stats": {
+      "length": "9:25"
+    },
+    "notes": "The ultimate test of nerve control (and patience), as it uses the entirety of its Waterflame song. On top of its length it also apparently gets harder as it goes on, with even a rough (for being 5+ minutes into a level) dual"
+  },
+  {
     "id": 55360380,
     "name": "Skrillex Theory",
     "creator": "LLZestLL and more",
@@ -12672,18 +12696,6 @@
     "notes": "Very bizarre level overall, with colorful but messy visuals and a funny endscreen. Has some difficult UFOs and ships but is overall skewed towards the first half"
   },
   {
-    "id": 132734280,
-    "name": "Landing Softly",
-    "creator": "ivyteal, MaxxoRMeN",
-    "tiers": {
-      "ids": "Very Hard"
-    },
-    "stats": {
-      "length": "2:42"
-    },
-    "notes": "Oriental themed art/design level utilizing a \"fall damage\" gimmick, killing you if you fall over three blocks. Highly memory-based as a result"
-  },
-  {
     "id": 72605157,
     "name": "layers",
     "creator": "LavonAffair",
@@ -13114,18 +13126,6 @@
       "length": "1:00"
     },
     "notes": "Orange/Red NC level where the extremely in-your-face shaders essentially make the level a mandatory LDM completion. Outside of that the gameplay is somewhat chokepointy and the last jump is really hard"
-  },
-  {
-    "id": 90879353,
-    "name": "Sinking Feeling",
-    "creator": "sendoxx",
-    "tiers": {
-      "ids": "Very Hard"
-    },
-    "stats": {
-      "length": "9:25"
-    },
-    "notes": "The ultimate test of nerve control (and patience), as it uses the entirety of the Waterflame song. On top of its length it also apparently gets harder as it goes on, with even a rough (for being 5+ minutes into a level) dual"
   },
   {
     "id": 40299716,
@@ -14350,6 +14350,18 @@
       "length": "2:19"
     },
     "notes": "Visually excellent XL heaven themed megacollab with slightly inconsistent difficulty and a nerve racking bossfight at the very end"
+  },
+  {
+    "id": 132734280,
+    "name": "Landing Softly",
+    "creator": "ivyteal, MaxxoRMeN",
+    "tiers": {
+      "ids": "Insane"
+    },
+    "stats": {
+      "length": "2:42"
+    },
+    "notes": "Oriental themed art/design level utilizing a \"fall damage\" gimmick, killing you if you fall over three blocks. Highly memory-based as a result"
   },
   {
     "id": 123576520,
