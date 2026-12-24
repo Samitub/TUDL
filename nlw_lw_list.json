@@ -1060,7 +1060,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": null,
+      "enjoyment": 79,
       "length": "0:58"
     },
     "notes": "Colorful level with lots of unique gameplay ideas and a well-synced wave part near the end"
@@ -2178,7 +2178,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 53,
+      "enjoyment": 52,
       "length": "1:10"
     },
     "notes": "Oceanic demon with a lot of jellyfish and even more timings. Is the second deepest extreme demon on record (after 3ABNCNMOCT6)"
@@ -2646,7 +2646,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 61,
+      "enjoyment": 53,
       "length": "1:13"
     },
     "notes": "Very calm level primarily set in an outdoors scene with deceptively hard timings and a SHMW-esque wave near the middle. Takes like 15 seconds to actually play due to the very slow start"
@@ -2776,7 +2776,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 59,
+      "enjoyment": 54,
       "length": "0:49"
     },
     "notes": "Computer themed level made in spite of people who hate 2.2 ship. Most of the difficulty is the first ship part, with some other weird ship-based chokepoints following"
@@ -3530,7 +3530,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 65,
       "length": "0:53"
     },
     "notes": "Very fast and colorful 2-player level featuring a lot of wave/ship shenanigans and a brief offset dual. Was the creator's first rate after 95 sends across all of their levels (W System)"
@@ -3595,7 +3595,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 53,
+      "enjoyment": 54,
       "length": "1:02"
     },
     "notes": "Pretty cool little level that's mostly 1.9, but has some brief lil 1.0 intermissions. And a wacky dual at the drop!"
@@ -4154,7 +4154,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 59,
+      "enjoyment": 60,
       "length": "1:12"
     },
     "notes": "Another Acropolis remake, but with a fiery twist (the twist is that the last wave is stupid hard). Got a nerfdate, then took an entire year to get lowered, got another and took 4 months"
@@ -5441,7 +5441,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 64,
       "length": "1:05"
     },
     "notes": "Intense design level that is a contender for most unbalanced extreme demon in the game, if not one of the most unbalanced demons"
@@ -7261,7 +7261,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 62,
       "length": "1:48"
     },
     "notes": "Basically Plasma Pulse Finale on a diet (or alternatively, basically Cyber Chaos on steroids since it's supposed to be a remake of that)"
@@ -7430,7 +7430,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 61,
+      "enjoyment": 60,
       "length": "1:22"
     },
     "notes": "The only notable thing about this level is the click sync and the awkwardly difficult wave. That's two things"
@@ -8899,7 +8899,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": null,
+      "enjoyment": 0,
       "length": "1:53"
     },
     "notes": "\"1.9 remake of Bloodbath\" with a space theme made to make fun of 1.9 demakes of popular levels. Features similar gameplay with random twists in certain parts, including a memory ball"
@@ -13514,7 +13514,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 92,
+      "enjoyment": 90,
       "length": "6:56"
     },
     "notes": "7 minute long masterpiece with very gimmicky gameplay that feels like piecing together a puzzle. Develops its atmosphere really well and ends off with a bone-chilling ship section"
@@ -13553,7 +13553,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 67,
+      "enjoyment": 66,
       "length": "2:15"
     },
     "notes": "4-person collab with unorthodox but enjoyable gameplay. Currently in season for the annual Christmas update"
@@ -13644,7 +13644,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 51,
+      "enjoyment": 47,
       "length": "1:31"
     },
     "notes": "Also known as Mario Renevant. Contains a lot of skill based gameplay with Boos spooking up the place"
@@ -13956,7 +13956,7 @@
       "nlw_lw": "Remorseless"
     },
     "stats": {
-      "enjoyment": 57,
+      "enjoyment": 58,
       "length": "1:11"
     },
     "notes": "Official Fear Me sequel that was probably listworthy but never made DL Pending. Pretty typical modern NC otherwise, complete with awful balancing. #ThePurgatorySupremacy"
@@ -14203,7 +14203,7 @@
       "nlw_lw": "Remorseless"
     },
     "stats": {
-      "enjoyment": 67,
+      "enjoyment": 66,
       "length": "2:16"
     },
     "notes": "Despite being a Sillow Nine Circles level, the gameplay is surprisingly varied, having duals in the wave and a very long pre-drop. Thing at 56%"
@@ -16582,7 +16582,7 @@
       "nlw_lw": "Catastrophic"
     },
     "stats": {
-      "enjoyment": 53,
+      "enjoyment": 52,
       "length": "1:07"
     },
     "notes": "Ocean themed Nine Circles level with lots of black space that obstructs your vision. Inspired heaps of unrated extremes"
@@ -18759,6 +18759,19 @@
     "notes": "Very timingy sync-based level that took shockingly long to get rated. Not much else to say, but it's fairly respectable"
   },
   {
+    "id": 71434979,
+    "name": "Trueffet",
+    "creator": "SyQual & Rainstorm",
+    "tiers": {
+      "nlw_lw": "Merciless"
+    },
+    "stats": {
+      "enjoyment": 60,
+      "length": "1:11"
+    },
+    "notes": "Dark former top 3 themed after (and named for) a MapleStory location, with absurdly tight gaps at every corner and a notoriously difficult predrop"
+  },
+  {
     "id": 100990392,
     "name": "VOID",
     "creator": "nikoberry",
@@ -18939,19 +18952,6 @@
       "length": "2:05"
     },
     "notes": "Extremely interesting level with alot of progression, getting harder throughout its runtime and going very well with the song, be afraid of the dual"
-  },
-  {
-    "id": 71434979,
-    "name": "Trueffet",
-    "creator": "SyQual & Rainstorm",
-    "tiers": {
-      "nlw_lw": "Merciless"
-    },
-    "stats": {
-      "enjoyment": 60,
-      "length": "1:12"
-    },
-    "notes": "EXTREMELY tight and very clicky level with a LOT of parts that almost count as straight-up spam. Thankfully not nearly as reliant on fixed hitboxes as its sister Subterminal Point"
   },
   {
     "id": 87130877,

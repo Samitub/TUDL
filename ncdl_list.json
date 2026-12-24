@@ -7,14 +7,14 @@
       "ncdl": 0
     },
     "stats": {
-      "enjoyment": 60,
+      "enjoyment": 76.33,
       "length": "1:24",
-      "victors": 1,
+      "victors": 6,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
       "game_version": "2.2",
-      "worst_fail": 55
+      "worst_fail": 67
     },
     "verifier": "Xepheron & Rzedd",
     "extra": true,
@@ -642,14 +642,14 @@
       "ncdl": 12
     },
     "stats": {
-      "enjoyment": 67.07,
+      "enjoyment": 68.6,
       "length": "1:17",
-      "victors": 15,
+      "victors": 16,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
       "game_version": "2.1",
-      "worst_fail": 91
+      "worst_fail": 96
     },
     "verifier": "SpeedyMuffin",
     "extra": false,
@@ -1083,13 +1083,7 @@
         "date": "2026-04-30"
       }
     ],
-    "copies": [
-      {
-        "id": 87546720,
-        "title": "Cosmic Cyclone LDM by DoSh7t",
-        "notes": null
-      }
-    ]
+    "copies": []
   },
   {
     "id": 96383663,
@@ -2454,7 +2448,7 @@
     "stats": {
       "enjoyment": 74,
       "length": "1:09",
-      "victors": 81,
+      "victors": 82,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -2935,9 +2929,9 @@
       "ncdl": 38
     },
     "stats": {
-      "enjoyment": 58.44,
+      "enjoyment": 58.91,
       "length": "2:03",
-      "victors": 50,
+      "victors": 51,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -3373,9 +3367,9 @@
       "ncdl": 43
     },
     "stats": {
-      "enjoyment": 61.98,
+      "enjoyment": 62.09,
       "length": "1:01",
-      "victors": 61,
+      "victors": 62,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -6199,9 +6193,9 @@
       "ncdl": 72
     },
     "stats": {
-      "enjoyment": 56.83,
+      "enjoyment": 55.67,
       "length": "1:02",
-      "victors": 86,
+      "victors": 87,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -6626,9 +6620,9 @@
       "ncdl": 75
     },
     "stats": {
-      "enjoyment": 68.14,
+      "enjoyment": 68.58,
       "length": "1:16",
-      "victors": 111,
+      "victors": 112,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -8112,9 +8106,9 @@
       "ncdl": 85
     },
     "stats": {
-      "enjoyment": 50.99,
+      "enjoyment": 50.78,
       "length": "1:27",
-      "victors": 125,
+      "victors": 127,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -9038,9 +9032,9 @@
       "ncdl": 92
     },
     "stats": {
-      "enjoyment": 53.37,
+      "enjoyment": 53.2,
       "length": "1:03",
-      "victors": 163,
+      "victors": 164,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Insane Demon",
@@ -9348,9 +9342,9 @@
       "ncdl": 94
     },
     "stats": {
-      "enjoyment": 68.94,
+      "enjoyment": 69.19,
       "length": "2:04",
-      "victors": 175,
+      "victors": 176,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -9454,9 +9448,9 @@
       "ncdl": 95
     },
     "stats": {
-      "enjoyment": 67.18,
+      "enjoyment": 67.19,
       "length": "1:03",
-      "victors": 236,
+      "victors": 237,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -10232,9 +10226,9 @@
       "ncdl": 100
     },
     "stats": {
-      "enjoyment": 60.8,
+      "enjoyment": 60.82,
       "length": "0:59",
-      "victors": 696,
+      "victors": 697,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Insane Demon",
@@ -11629,9 +11623,9 @@
       "ncdl": 109
     },
     "stats": {
-      "enjoyment": 38.18,
+      "enjoyment": 38.43,
       "length": "1:19",
-      "victors": 151,
+      "victors": 152,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -11784,7 +11778,7 @@
       "ncdl": 110
     },
     "stats": {
-      "enjoyment": 71.19,
+      "enjoyment": 72.15,
       "length": "1:08",
       "victors": 152,
       "coins": 0,
@@ -12093,9 +12087,9 @@
       "ncdl": 112
     },
     "stats": {
-      "enjoyment": 70.56,
+      "enjoyment": 71.66,
       "length": "2:02",
-      "victors": 143,
+      "victors": 144,
       "coins": 3,
       "rating": "Epic",
       "difficulty": "Hard Demon",
@@ -12471,9 +12465,9 @@
       "ncdl": 115
     },
     "stats": {
-      "enjoyment": 56.83,
+      "enjoyment": 56.95,
       "length": "1:11",
-      "victors": 298,
+      "victors": 301,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -12782,9 +12776,9 @@
       "ncdl": 117
     },
     "stats": {
-      "enjoyment": 65.53,
+      "enjoyment": 65.55,
       "length": "1:15",
-      "victors": 249,
+      "victors": 251,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -13169,9 +13163,9 @@
       "ncdl": 120
     },
     "stats": {
-      "enjoyment": 62.14,
+      "enjoyment": 62.15,
       "length": "1:00",
-      "victors": 518,
+      "victors": 520,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -13516,7 +13510,7 @@
       "ncdl": 122
     },
     "stats": {
-      "enjoyment": 62.98,
+      "enjoyment": 63.87,
       "length": "1:18",
       "victors": 158,
       "coins": 0,
@@ -13856,9 +13850,9 @@
       "ncdl": 124
     },
     "stats": {
-      "enjoyment": 69.55,
+      "enjoyment": 68.91,
       "length": "1:18",
-      "victors": 170,
+      "victors": 171,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14256,9 +14250,9 @@
       "ncdl": 127
     },
     "stats": {
-      "enjoyment": 67.88,
+      "enjoyment": 67.89,
       "length": "1:24",
-      "victors": 220,
+      "victors": 221,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -14425,9 +14419,9 @@
       "ncdl": 128
     },
     "stats": {
-      "enjoyment": 60.28,
+      "enjoyment": 60.45,
       "length": "10:50",
-      "victors": 60,
+      "victors": 61,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14465,9 +14459,9 @@
       "ncdl": 129
     },
     "stats": {
-      "enjoyment": 60.99,
+      "enjoyment": 60.71,
       "length": "1:19",
-      "victors": 158,
+      "victors": 159,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14795,7 +14789,7 @@
     "stats": {
       "enjoyment": 62.45,
       "length": "1:15",
-      "victors": 225,
+      "victors": 226,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14965,7 +14959,7 @@
     "stats": {
       "enjoyment": 63.99,
       "length": "1:01",
-      "victors": 233,
+      "victors": 234,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15321,9 +15315,9 @@
       "ncdl": 134
     },
     "stats": {
-      "enjoyment": 71.68,
+      "enjoyment": 71.75,
       "length": "1:31",
-      "victors": 932,
+      "victors": 935,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15493,9 +15487,9 @@
       "ncdl": 135
     },
     "stats": {
-      "enjoyment": 72.07,
+      "enjoyment": 72.12,
       "length": "1:02",
-      "victors": 781,
+      "victors": 784,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15663,7 +15657,7 @@
       "ncdl": 136
     },
     "stats": {
-      "enjoyment": 68.67,
+      "enjoyment": 69.15,
       "length": "1:12",
       "victors": 265,
       "coins": 3,
@@ -15834,7 +15828,7 @@
     "stats": {
       "enjoyment": 60.48,
       "length": "1:05",
-      "victors": 293,
+      "victors": 294,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -16001,7 +15995,7 @@
     "stats": {
       "enjoyment": 60.05,
       "length": "1:03",
-      "victors": 123,
+      "victors": 124,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -16035,7 +16029,7 @@
     "stats": {
       "enjoyment": 73.25,
       "length": "2:03",
-      "victors": 177,
+      "victors": 178,
       "coins": 1,
       "rating": "Epic",
       "difficulty": "Hard Demon",
@@ -17974,9 +17968,9 @@
       "ncdl": 152
     },
     "stats": {
-      "enjoyment": 63.95,
+      "enjoyment": 63.42,
       "length": "1:00",
-      "victors": 119,
+      "victors": 120,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -18008,9 +18002,9 @@
       "ncdl": 153
     },
     "stats": {
-      "enjoyment": 64.11,
+      "enjoyment": 64.03,
       "length": "1:10",
-      "victors": 252,
+      "victors": 254,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -18221,9 +18215,9 @@
       "ncdl": 154
     },
     "stats": {
-      "enjoyment": 55.83,
+      "enjoyment": 55.77,
       "length": "0:50",
-      "victors": 388,
+      "victors": 389,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -18844,9 +18838,9 @@
       "ncdl": 157
     },
     "stats": {
-      "enjoyment": 77.2,
+      "enjoyment": 77.1,
       "length": "1:10",
-      "victors": 229,
+      "victors": 230,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -20225,7 +20219,7 @@
       "ncdl": 164
     },
     "stats": {
-      "enjoyment": 73.64,
+      "enjoyment": 73.98,
       "length": "1:15",
       "victors": 381,
       "coins": 3,
@@ -21045,7 +21039,7 @@
     "stats": {
       "enjoyment": 63.05,
       "length": "1:00",
-      "victors": 381,
+      "victors": 382,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -21249,7 +21243,7 @@
       "ncdl": 169
     },
     "stats": {
-      "enjoyment": 62.26,
+      "enjoyment": 62.64,
       "length": "1:34",
       "victors": 355,
       "coins": 1,
@@ -22385,9 +22379,9 @@
       "ncdl": 176
     },
     "stats": {
-      "enjoyment": 63.48,
+      "enjoyment": 63.51,
       "length": "1:25",
-      "victors": 738,
+      "victors": 740,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22848,9 +22842,9 @@
       "ncdl": 178
     },
     "stats": {
-      "enjoyment": 72.94,
+      "enjoyment": 72.93,
       "length": "0:59",
-      "victors": 894,
+      "victors": 895,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23300,9 +23294,9 @@
       "ncdl": 180
     },
     "stats": {
-      "enjoyment": 76.3,
+      "enjoyment": 76.33,
       "length": "1:05",
-      "victors": 472,
+      "victors": 473,
       "coins": 2,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23763,9 +23757,9 @@
       "ncdl": 182
     },
     "stats": {
-      "enjoyment": 74.66,
+      "enjoyment": 74.71,
       "length": "1:25",
-      "victors": 584,
+      "victors": 585,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -23988,9 +23982,9 @@
       "ncdl": 183
     },
     "stats": {
-      "enjoyment": 60.21,
+      "enjoyment": 60.22,
       "length": "0:59",
-      "victors": 724,
+      "victors": 726,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -24215,7 +24209,7 @@
     "stats": {
       "enjoyment": 59.25,
       "length": "1:26",
-      "victors": 662,
+      "victors": 664,
       "coins": 2,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -24438,9 +24432,9 @@
       "ncdl": 185
     },
     "stats": {
-      "enjoyment": 77.11,
+      "enjoyment": 77.09,
       "length": "0:48",
-      "victors": 784,
+      "victors": 786,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -24663,9 +24657,9 @@
       "ncdl": 186
     },
     "stats": {
-      "enjoyment": 51.23,
+      "enjoyment": 51.08,
       "length": "1:09",
-      "victors": 850,
+      "victors": 853,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -24891,7 +24885,7 @@
     "stats": {
       "enjoyment": 68.83,
       "length": "1:10",
-      "victors": 1026,
+      "victors": 1028,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Easy Demon",
