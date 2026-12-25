@@ -888,18 +888,6 @@
     "notes": "Strange joke level with a strange joke song and decent gameplay (pretty nuts for a medium length)"
   },
   {
-    "id": 136107488,
-    "name": "Cherubi",
-    "creator": "Carnitine",
-    "tiers": {
-      "ids": "Beginner"
-    },
-    "stats": {
-      "length": "0:57"
-    },
-    "notes": "Slow pink timing based level with light memory gameplay and some rough chokepoints"
-  },
-  {
     "id": 93470943,
     "name": "Chiroptera Venenata",
     "creator": "Polarbeahr",
@@ -15430,18 +15418,6 @@
       "length": "1:22"
     },
     "notes": "Faithful raw 2.0-styled level complete with a goofy dubstep song and thankfully minus the awful gameplay"
-  },
-  {
-    "id": 113550212,
-    "name": "December",
-    "creator": "Duque01",
-    "tiers": {
-      "ids": "Extreme"
-    },
-    "stats": {
-      "length": "1:00"
-    },
-    "notes": "Very cute snowy level that is unfortunately not very well-balanced. The best example is the wave at the end with stupid hitboxes"
   },
   {
     "id": 88746841,

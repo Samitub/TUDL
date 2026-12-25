@@ -7,9 +7,9 @@
       "ncdl": 0
     },
     "stats": {
-      "enjoyment": 76.33,
+      "enjoyment": 78,
       "length": "1:24",
-      "victors": 6,
+      "victors": 7,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -913,14 +913,14 @@
       "ncdl": 15
     },
     "stats": {
-      "enjoyment": 79.22,
+      "enjoyment": 78.74,
       "length": "1:13",
-      "victors": 21,
+      "victors": 22,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
       "game_version": "2.2",
-      "worst_fail": 74
+      "worst_fail": 86
     },
     "verifier": "Inverse",
     "extra": false,
@@ -1180,9 +1180,9 @@
       "ncdl": 18
     },
     "stats": {
-      "enjoyment": 60.17,
+      "enjoyment": 59.76,
       "length": "1:00",
-      "victors": 106,
+      "victors": 108,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -1273,9 +1273,9 @@
       "ncdl": 19
     },
     "stats": {
-      "enjoyment": 69.87,
+      "enjoyment": 69.1,
       "length": "1:09",
-      "victors": 48,
+      "victors": 49,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -1714,9 +1714,9 @@
       "ncdl": 24
     },
     "stats": {
-      "enjoyment": 55.46,
+      "enjoyment": 55.62,
       "length": "2:02",
-      "victors": 157,
+      "victors": 159,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -1891,9 +1891,9 @@
       "ncdl": 26
     },
     "stats": {
-      "enjoyment": 52.93,
+      "enjoyment": 54.07,
       "length": "2:02",
-      "victors": 45,
+      "victors": 46,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -1985,9 +1985,9 @@
       "ncdl": 27
     },
     "stats": {
-      "enjoyment": 72.26,
+      "enjoyment": 72.63,
       "length": "1:00",
-      "victors": 70,
+      "victors": 71,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -1998,9 +1998,9 @@
     "extra": false,
     "description": "And next friday night, we'll do it all again. Dedicated to Slithium, Declan, Tuggy, GrenadeofTacos, and SaRy... SONG IS ON MY YOUTUBE",
     "packs": [
+      "1.9 GDPS Pack V2",
       "Lyric Pack II",
-      "Vortex Pack",
-      "1.9 GDPS Pack"
+      "Vortex Pack"
     ],
     "ncdl_id": 19,
     "added": "2026-01-30",
@@ -2657,6 +2657,7 @@
     "extra": false,
     "description": "Earth Circles 01",
     "packs": [
+      "1.9 GDPS Pack V2",
       "Memory Pack V2"
     ],
     "ncdl_id": 175,
@@ -2687,9 +2688,9 @@
       "ncdl": 35
     },
     "stats": {
-      "enjoyment": 68.25,
+      "enjoyment": 68.01,
       "length": "1:10",
-      "victors": 122,
+      "victors": 124,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -2817,9 +2818,9 @@
       "ncdl": 37
     },
     "stats": {
-      "enjoyment": 63.68,
+      "enjoyment": 63.62,
       "length": "2:03",
-      "victors": 180,
+      "victors": 182,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -3128,9 +3129,9 @@
       "ncdl": 40
     },
     "stats": {
-      "enjoyment": 68.48,
+      "enjoyment": 68.79,
       "length": "1:32",
-      "victors": 67,
+      "victors": 68,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -3339,7 +3340,9 @@
     "verifier": "Fawxu",
     "extra": false,
     "description": "Nine Circles collab between me and shmigels, birthed from one of its old level fragments from years ago.",
-    "packs": [],
+    "packs": [
+      "Fawxu Pack"
+    ],
     "ncdl_id": 205,
     "added": "2026-09-19",
     "history": [
@@ -3367,9 +3370,9 @@
       "ncdl": 43
     },
     "stats": {
-      "enjoyment": 62.09,
+      "enjoyment": 62.73,
       "length": "1:01",
-      "victors": 62,
+      "victors": 63,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -3480,10 +3483,10 @@
     "extra": false,
     "description": "Made entirely on the 1.9 GDPS! Featuring Royen & Valentine. Verified by me, added coin in 2.1!",
     "packs": [
+      "1.9 GDPS Pack V2",
       "Space Pack V3",
       "Scary Pack",
-      "Fear Me Pack",
-      "1.9 GDPS Pack"
+      "Fear Me Pack"
     ],
     "ncdl_id": 33,
     "added": "2026-01-30",
@@ -3657,9 +3660,9 @@
       "ncdl": 46
     },
     "stats": {
-      "enjoyment": 66.16,
+      "enjoyment": 65.67,
       "length": "1:06",
-      "victors": 85,
+      "victors": 86,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -3670,8 +3673,7 @@
     "extra": false,
     "description": "Je taime, tu es genial! Merci davoir joue! Je remercie particulierement samu.",
     "packs": [
-      "Remake V2 Pack",
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V2"
     ],
     "ncdl_id": 35,
     "added": "2026-01-30",
@@ -3750,9 +3752,9 @@
       "ncdl": 47
     },
     "stats": {
-      "enjoyment": 58.91,
+      "enjoyment": 58.6,
       "length": "1:11",
-      "victors": 190,
+      "victors": 191,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -3844,9 +3846,9 @@
       "ncdl": 48
     },
     "stats": {
-      "enjoyment": 63.8,
+      "enjoyment": 64.01,
       "length": "0:59",
-      "victors": 200,
+      "victors": 205,
       "coins": 2,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -3937,9 +3939,9 @@
       "ncdl": 49
     },
     "stats": {
-      "enjoyment": 70.07,
+      "enjoyment": 70.06,
       "length": "0:59",
-      "victors": 96,
+      "victors": 99,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -4029,9 +4031,9 @@
       "ncdl": 50
     },
     "stats": {
-      "enjoyment": 74.4,
+      "enjoyment": 74.61,
       "length": "1:27",
-      "victors": 76,
+      "victors": 78,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -4473,9 +4475,9 @@
       "ncdl": 55
     },
     "stats": {
-      "enjoyment": 70.09,
+      "enjoyment": 71.33,
       "length": "1:12",
-      "victors": 25,
+      "victors": 26,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Extreme Demon",
@@ -4485,7 +4487,10 @@
     "verifier": "Fawxu",
     "extra": false,
     "description": "Started as a Sharp Minor pastiche, ended up more like a re-imagining of Flat Major or something. Hope you like it anyways :) #DemonTime",
-    "packs": [],
+    "packs": [
+      "ill Sharp Minor Pack",
+      "Fawxu Pack"
+    ],
     "ncdl_id": 207,
     "added": "2026-12-11",
     "history": [
@@ -4500,11 +4505,145 @@
     "copies": []
   },
   {
+    "id": 66851981,
+    "name": "Redemption",
+    "creator": "ZestWagon",
+    "tiers": {
+      "ncdl": 56
+    },
+    "stats": {
+      "enjoyment": 61.39,
+      "length": "2:07",
+      "victors": 137,
+      "coins": 0,
+      "rating": "Rated",
+      "difficulty": "Extreme Demon",
+      "game_version": "2.1/2.2",
+      "worst_fail": 95
+    },
+    "verifier": "ZestWagon",
+    "extra": false,
+    "description": "We all make mistakes. Not everyone will forgive you, but it's what you do to right the wrongs that will set you free from your burdens",
+    "packs": [
+      "Remake V2 Pack",
+      "Sonic Wave Pack"
+    ],
+    "ncdl_id": 42,
+    "added": "2026-01-30",
+    "history": [
+      {
+        "from": null,
+        "to": 46,
+        "type": "CREATE",
+        "reason": "First placement",
+        "date": "2026-01-30"
+      },
+      {
+        "from": 46,
+        "to": 47,
+        "type": "SHIFT",
+        "reason": "Convulsing Light placed",
+        "date": "2026-02-19"
+      },
+      {
+        "from": 47,
+        "to": 48,
+        "type": "SHIFT",
+        "reason": "Ringy Paracosm promoted to #9",
+        "date": "2026-03-16"
+      },
+      {
+        "from": 48,
+        "to": 49,
+        "type": "SHIFT",
+        "reason": "The Nautical moved to #8",
+        "date": "2026-04-01"
+      },
+      {
+        "from": 49,
+        "to": 50,
+        "type": "SHIFT",
+        "reason": "Golden Paracosm moved to #12",
+        "date": "2026-04-01"
+      },
+      {
+        "from": 50,
+        "to": 44,
+        "type": "SHIFT",
+        "reason": "Renumber after deletion cleanup",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 44,
+        "to": 45,
+        "type": "SHIFT",
+        "reason": "Aerial Gleam moved to #7",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 45,
+        "to": 46,
+        "type": "SHIFT",
+        "reason": "Indivine moved to #11",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 46,
+        "to": 47,
+        "type": "SHIFT",
+        "reason": "Auditory Breaker moved to #33",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 47,
+        "to": 48,
+        "type": "SHIFT",
+        "reason": "Our Fountain moved to #46",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 48,
+        "to": 47,
+        "type": "MOVE",
+        "reason": "Redemption moved to #47",
+        "date": "2026-04-26"
+      },
+      {
+        "from": 47,
+        "to": 48,
+        "type": "SHIFT",
+        "reason": "Fracture promoted to #6",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 58,
+        "to": 56,
+        "type": "SHIFT",
+        "reason": "Below Bisharp Minor\nAbove Bangarang",
+        "date": "2026-12-24"
+      },
+      {
+        "from": 58,
+        "to": 56,
+        "type": "SHIFT",
+        "reason": "Below Bisharp Minor\nAbove Tung Tung Sahurcles",
+        "date": "2026-12-24"
+      }
+    ],
+    "copies": [
+      {
+        "id": 145142030,
+        "title": "Redemption StartPos by NCDLOfficial",
+        "notes": null
+      }
+    ]
+  },
+  {
     "id": 146066774,
     "name": "Tung Tung Sahurcles",
     "creator": "ArraegenGD",
     "tiers": {
-      "ncdl": 56
+      "ncdl": 57
     },
     "stats": {
       "enjoyment": 69.19,
@@ -4540,12 +4679,12 @@
     "name": "Bangarang",
     "creator": "LP44",
     "tiers": {
-      "ncdl": 57
+      "ncdl": 58
     },
     "stats": {
-      "enjoyment": 57.75,
+      "enjoyment": 57.92,
       "length": "1:30",
-      "victors": 96,
+      "victors": 97,
       "coins": 3,
       "rating": "Epic",
       "difficulty": "Extreme Demon",
@@ -4655,126 +4794,6 @@
     ]
   },
   {
-    "id": 66851981,
-    "name": "Redemption",
-    "creator": "ZestWagon",
-    "tiers": {
-      "ncdl": 58
-    },
-    "stats": {
-      "enjoyment": 61.39,
-      "length": "2:07",
-      "victors": 137,
-      "coins": 0,
-      "rating": "Rated",
-      "difficulty": "Extreme Demon",
-      "game_version": "2.1/2.2",
-      "worst_fail": 95
-    },
-    "verifier": "ZestWagon",
-    "extra": false,
-    "description": "We all make mistakes. Not everyone will forgive you, but it's what you do to right the wrongs that will set you free from your burdens",
-    "packs": [
-      "Remake V2 Pack",
-      "Sonic Wave Pack"
-    ],
-    "ncdl_id": 42,
-    "added": "2026-01-30",
-    "history": [
-      {
-        "from": null,
-        "to": 46,
-        "type": "CREATE",
-        "reason": "First placement",
-        "date": "2026-01-30"
-      },
-      {
-        "from": 46,
-        "to": 47,
-        "type": "SHIFT",
-        "reason": "Convulsing Light placed",
-        "date": "2026-02-19"
-      },
-      {
-        "from": 47,
-        "to": 48,
-        "type": "SHIFT",
-        "reason": "Ringy Paracosm promoted to #9",
-        "date": "2026-03-16"
-      },
-      {
-        "from": 48,
-        "to": 49,
-        "type": "SHIFT",
-        "reason": "The Nautical moved to #8",
-        "date": "2026-04-01"
-      },
-      {
-        "from": 49,
-        "to": 50,
-        "type": "SHIFT",
-        "reason": "Golden Paracosm moved to #12",
-        "date": "2026-04-01"
-      },
-      {
-        "from": 50,
-        "to": 44,
-        "type": "SHIFT",
-        "reason": "Renumber after deletion cleanup",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 44,
-        "to": 45,
-        "type": "SHIFT",
-        "reason": "Aerial Gleam moved to #7",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 45,
-        "to": 46,
-        "type": "SHIFT",
-        "reason": "Indivine moved to #11",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 46,
-        "to": 47,
-        "type": "SHIFT",
-        "reason": "Auditory Breaker moved to #33",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 47,
-        "to": 48,
-        "type": "SHIFT",
-        "reason": "Our Fountain moved to #46",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 48,
-        "to": 47,
-        "type": "MOVE",
-        "reason": "Redemption moved to #47",
-        "date": "2026-04-26"
-      },
-      {
-        "from": 47,
-        "to": 48,
-        "type": "SHIFT",
-        "reason": "Fracture promoted to #6",
-        "date": "2026-04-30"
-      }
-    ],
-    "copies": [
-      {
-        "id": 145142030,
-        "title": "Redemption StartPos by NCDLOfficial",
-        "notes": null
-      }
-    ]
-  },
-  {
     "id": 132458573,
     "name": "No Survivors",
     "creator": "Fawxu",
@@ -4782,9 +4801,9 @@
       "ncdl": 59
     },
     "stats": {
-      "enjoyment": 73.33,
+      "enjoyment": 73.42,
       "length": "1:17",
-      "victors": 134,
+      "victors": 139,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Extreme Demon",
@@ -4795,6 +4814,7 @@
     "extra": false,
     "description": "Will you be the first? My best level to date, I'm very proud of how this turned out. Enjoy :)",
     "packs": [
+      "Fawxu Pack",
       "CMYK Pack V5"
     ],
     "ncdl_id": 177,
@@ -4984,7 +5004,9 @@
     "verifier": "GrenadeofTacos",
     "extra": false,
     "description": "Earth Circles 02",
-    "packs": [],
+    "packs": [
+      "1.9 GDPS Pack V1"
+    ],
     "ncdl_id": 167,
     "added": null,
     "history": [
@@ -5463,7 +5485,7 @@
     "extra": false,
     "description": "The children yearn for The Mines :tm:",
     "packs": [
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V1"
     ],
     "ncdl_id": 48,
     "added": "2026-01-30",
@@ -5577,7 +5599,7 @@
     "description": "Created on the 1.9 GDPS, Hard/Insane NC Demon made by me, fixed some bugs",
     "packs": [
       "Metalface221 Pack",
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V1"
     ],
     "ncdl_id": 46,
     "added": "2026-01-30",
@@ -7088,6 +7110,7 @@
     "extra": false,
     "description": "Fixed some bugs lmfao, and changed somethings",
     "packs": [
+      "ill Sharp Minor Pack",
       "EndLevel Pack"
     ],
     "ncdl_id": 55,
@@ -9198,6 +9221,7 @@
     "extra": false,
     "description": "im a little fishy ;3 awa m so hap am takin estroutgen and m gonna be girlfish! OMG ;3; THEY CAUGHT ME A :( whyre they bringin me 2 th piano?\")",
     "packs": [
+      "ill Sharp Minor Pack",
       "CMYK Pack V4",
       "Animal Pack",
       "Remake V1 Pack"
@@ -9615,7 +9639,7 @@
     "description": "10 months of building resulting in a compendium of my best work. This is a solo 1.9 GDPS Nine Circles demon, and prequel to Astrophobia ;3;",
     "packs": [
       "Scary Pack",
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V1"
     ],
     "ncdl_id": 71,
     "added": "2026-01-30",
@@ -10862,7 +10886,9 @@
     "verifier": "Giron",
     "extra": false,
     "description": "Sharp minor aka Golden circles... Collab with ASonicMen... Demon?",
-    "packs": [],
+    "packs": [
+      "ill Sharp Minor Pack"
+    ],
     "ncdl_id": 81,
     "added": "2026-01-30",
     "history": [
@@ -11171,6 +11197,7 @@
     "extra": false,
     "description": "Very hard player color Nine Circles styled level, good luck :D // UPDATE: buff + coins",
     "packs": [
+      "ill Sharp Minor Pack",
       "lowercase pack"
     ],
     "ncdl_id": 82,
@@ -13353,6 +13380,7 @@
     "extra": false,
     "description": "Gameplay by Farting, Decoration by ThatKai, verified by me. Inside joke collab that went way too far.",
     "packs": [
+      "Fawxu Pack",
       "Bass Pack",
       "GDDP Pack"
     ],
@@ -13850,7 +13878,7 @@
       "ncdl": 124
     },
     "stats": {
-      "enjoyment": 68.91,
+      "enjoyment": 68.9,
       "length": "1:18",
       "victors": 171,
       "coins": 0,
@@ -14263,7 +14291,7 @@
     "extra": false,
     "description": "dedicated to qventiam. thank you royen for your previous verifications [1.9 GDPS nc level]",
     "packs": [
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V1"
     ],
     "ncdl_id": 99,
     "added": "2026-01-30",
@@ -14472,7 +14500,7 @@
     "extra": false,
     "description": "1.9 GDPS Nine Circles Demon // Created by PurplePopcorn // Upgraded & Verified by me! :steamhappy:",
     "packs": [
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V1"
     ],
     "ncdl_id": 100,
     "added": "2026-01-30",
@@ -16207,7 +16235,7 @@
     "stats": {
       "enjoyment": 49.48,
       "length": "1:06",
-      "victors": 242,
+      "victors": 243,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Medium Demon",
@@ -16436,9 +16464,9 @@
       "ncdl": 142
     },
     "stats": {
-      "enjoyment": 59.72,
+      "enjoyment": 59.59,
       "length": "1:21",
-      "victors": 229,
+      "victors": 230,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -17755,7 +17783,9 @@
     "verifier": "FandaIsAFK",
     "extra": false,
     "description": "My biggest project yet is done! 100k objects, 220 groups, maybe 40 hours in editor, Verified by me :)",
-    "packs": [],
+    "packs": [
+      "ill Sharp Minor Pack"
+    ],
     "ncdl_id": 206,
     "added": "2026-11-15",
     "history": [
@@ -18838,9 +18868,9 @@
       "ncdl": 157
     },
     "stats": {
-      "enjoyment": 77.1,
+      "enjoyment": 77.08,
       "length": "1:10",
-      "victors": 230,
+      "victors": 231,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -19589,9 +19619,9 @@
       "ncdl": 161
     },
     "stats": {
-      "enjoyment": 77.66,
+      "enjoyment": 77.71,
       "length": "1:04",
-      "victors": 562,
+      "victors": 563,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -20014,7 +20044,7 @@
     "extra": false,
     "description": "Any angle inscribed in a semicircle will always have a measure of 90 degrees. Made on the 1.9 GDPS!",
     "packs": [
-      "1.9 GDPS Pack"
+      "1.9 GDPS Pack V1"
     ],
     "ncdl_id": 129,
     "added": "2026-01-30",
@@ -22154,9 +22184,9 @@
       "ncdl": 175
     },
     "stats": {
-      "enjoyment": 58.45,
+      "enjoyment": 58.34,
       "length": "1:12",
-      "victors": 488,
+      "victors": 489,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",

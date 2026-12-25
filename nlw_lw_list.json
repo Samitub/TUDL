@@ -59,7 +59,7 @@
       "nlw_lw": "Fuck"
     },
     "stats": {
-      "enjoyment": 78,
+      "enjoyment": 79,
       "length": ":)"
     },
     "notes": "It's 55 minutes long. The last 10% being the hardest part doesn't help"
@@ -670,7 +670,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 71,
+      "enjoyment": 70,
       "length": "1:41"
     },
     "notes": "Slow paced and icy in the first half, until the drop where it becomes a storm with very fast gameplay. Not a Black Blizzard remake"
@@ -943,7 +943,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 67,
+      "enjoyment": 68,
       "length": "1:07"
     },
     "notes": "Solid 1.9 design map with very pleasant pulses and a heavy emphasis on long wave parts"
@@ -1090,6 +1090,19 @@
       "length": "1:34"
     },
     "notes": "Set entirely in 0.5x speed and completely devoid of spikes. Very smooth playing experience in spite of these limitations"
+  },
+  {
+    "id": 113550212,
+    "name": "December",
+    "creator": "Duque01",
+    "tiers": {
+      "nlw_lw": "Beginner"
+    },
+    "stats": {
+      "enjoyment": 38,
+      "length": "0:58"
+    },
+    "notes": "Very cute snowy level that is unfortunately not very well-balanced. The best example is the wave at the end with stupid hitboxes"
   },
   {
     "id": 34379100,
@@ -1294,7 +1307,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 49,
+      "enjoyment": 41,
       "length": "1:25"
     },
     "notes": "Basically like MadHouse but more annoying and hack-buffed, thus placing it at the bottom of the legacy list and permanently tricking people into thinking it's gonna be easy"
@@ -2178,7 +2191,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 52,
+      "enjoyment": 53,
       "length": "1:10"
     },
     "notes": "Oceanic demon with a lot of jellyfish and even more timings. Is the second deepest extreme demon on record (after 3ABNCNMOCT6)"
@@ -3374,7 +3387,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 56,
+      "enjoyment": 57,
       "length": "3:04"
     },
     "notes": "A Thrilling Adventure. A Subversive Masterpiece. Surprisingly decently put together for the first XXL extreme demon megacollab, but it still has some jank"
@@ -3790,7 +3803,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 67,
+      "enjoyment": 66,
       "length": "1:00"
     },
     "notes": "Vlacc reminiscent map and the finale of a trilogy consisting of the creator's name. Contains lots of very spikeful timings. Caveman go ooga booga"
@@ -4232,7 +4245,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 61,
+      "enjoyment": 60,
       "length": "1:18"
     },
     "notes": "Visually stunning, but somewhat annoying reimagining of Cataclysm with a randomized part"
@@ -4310,7 +4323,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 70,
       "length": "1:09"
     },
     "notes": "Nine Circles level using the colors of the titular Pokémon. The first part of the wave is extremely fast and difficult before cooling down in the second half #DemonTime"
@@ -4960,7 +4973,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 56,
+      "enjoyment": 55,
       "length": "1:01"
     },
     "notes": "Dorami verification that's mostly carried by some bad chokepoints in the first half, particularly with the insane wave section at the beginning of the drop. GET ON IT"
@@ -6676,7 +6689,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 69,
+      "enjoyment": 70,
       "length": "1:24"
     },
     "notes": "Megacollab with lots of colorful designs, flowy gameplay, and a serious case of predrop heaviness"
@@ -7261,7 +7274,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 62,
+      "enjoyment": 63,
       "length": "1:48"
     },
     "notes": "Basically Plasma Pulse Finale on a diet (or alternatively, basically Cyber Chaos on steroids since it's supposed to be a remake of that)"
@@ -8067,7 +8080,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 84,
+      "enjoyment": 83,
       "length": "1:14"
     },
     "notes": "Contains the usual xSlendy-esque fast paced skillbased gameplay but this time made by Apex (the level is named after his cat as well). Features an extremely evil coin at 98%"
@@ -8626,7 +8639,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 77,
+      "enjoyment": 78,
       "length": "2:36"
     },
     "notes": "Chill effect level that sort of acts as a successor to it back, keeping HangyKing's style but with more polish. Beware of the Double Trouble towards the end"
@@ -8899,7 +8912,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 0,
+      "enjoyment": 54,
       "length": "1:53"
     },
     "notes": "\"1.9 remake of Bloodbath\" with a space theme made to make fun of 1.9 demakes of popular levels. Features similar gameplay with random twists in certain parts, including a memory ball"
@@ -9146,7 +9159,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 64,
+      "enjoyment": 65,
       "length": "2:03"
     },
     "notes": "\"Echo\" of Acu (get it) that's nearly twice as long as the original. Stays pretty closely to its echo-sister by having a rough beginning and end alongside some funny waves"
@@ -9185,7 +9198,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 70,
+      "enjoyment": 69,
       "length": "1:15"
     },
     "notes": "The first non-platformer extreme demon to use 2.2 effects. Fast-paced glow/flow level with a lot of colors"
@@ -10641,7 +10654,7 @@
       "nlw_lw": "Very Hard"
     },
     "stats": {
-      "enjoyment": 64,
+      "enjoyment": 65,
       "length": "4:30"
     },
     "notes": "The result of a very long and complicated history with the original Fusion Z, now being an XXL 1.9 styled level"
@@ -11291,7 +11304,7 @@
       "nlw_lw": "Very Hard"
     },
     "stats": {
-      "enjoyment": 57,
+      "enjoyment": 55,
       "length": "1:10"
     },
     "notes": "Has a pretty low click rate overall, but makes up for it by making many of those clicks pretty brutal, especially the ships and waves"
@@ -11317,7 +11330,7 @@
       "nlw_lw": "Very Hard"
     },
     "stats": {
-      "enjoyment": 61,
+      "enjoyment": 60,
       "length": "1:39"
     },
     "notes": "The first levle in the TeamN2 trilogy. Old hell-themed megacollab (whoa really?) with more than a little influence from its contemporaries. Not actually a part of The Hell series"
@@ -11733,7 +11746,7 @@
       "nlw_lw": "Insane"
     },
     "stats": {
-      "enjoyment": 53,
+      "enjoyment": 52,
       "length": "1:00"
     },
     "notes": "Sakupen Hell but it's blue, rebalanced, and slightly extended. The decoration is extremely well made in spite of this description"
@@ -11882,19 +11895,6 @@
     "notes": "Incredibly bizarre megacollab made 4 years ago wait what do you MEAN this was made by one guy"
   },
   {
-    "id": 86233175,
-    "name": "Faded Dream",
-    "creator": "DreamTide",
-    "tiers": {
-      "nlw_lw": "Insane"
-    },
-    "stats": {
-      "enjoyment": 84,
-      "length": "1:39"
-    },
-    "notes": "The sequel to Endless Dream. Also well-recieved like its predecessor, sadly it garnered way less attention (and victors) due to never being on the list"
-  },
-  {
     "id": 120416900,
     "name": "fire emoji",
     "creator": "eggyburstmagic & wooftuah",
@@ -11993,7 +11993,7 @@
       "nlw_lw": "Insane"
     },
     "stats": {
-      "enjoyment": 59,
+      "enjoyment": 58,
       "length": "1:02"
     },
     "notes": "Old Cataclysm sequel that got partially overlooked due to the existence of Bloodbath and associates. Notorious for the UFO around 66%, among other gameplay oddities"
@@ -12708,7 +12708,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 48,
+      "enjoyment": 49,
       "length": "1:29"
     },
     "notes": "Used to be extremely laggy, but got a massive optimization update. Very refresh rate based. The only extreme demon to receive a cease and desist notice!"
@@ -12968,7 +12968,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 64,
+      "enjoyment": 63,
       "length": "1:03"
     },
     "notes": "1.9-ish styled level with some really tough waves and neon parts. Harder than Dolos"
@@ -13050,6 +13050,19 @@
       "length": "1:24"
     },
     "notes": "Classic design level inspired by woogi and alkali. Suffers from Renn syndrome where everything is unnecessarily difficult 💅"
+  },
+  {
+    "id": 86233175,
+    "name": "Faded Dream",
+    "creator": "DreamTide",
+    "tiers": {
+      "nlw_lw": "Extreme"
+    },
+    "stats": {
+      "enjoyment": 84,
+      "length": "1:39"
+    },
+    "notes": "The sequel to Endless Dream. Also well-recieved like its predecessor, sadly it garnered way less attention (and victors) due to never being on the list"
   },
   {
     "id": 93873140,
@@ -13540,7 +13553,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 52,
+      "enjoyment": 50,
       "length": "1:12"
     },
     "notes": "Remake of Rupture where effectively all of the difficulty comes from ridiculous ship and wave chokepoints"
@@ -13579,7 +13592,7 @@
       "nlw_lw": "Extreme"
     },
     "stats": {
-      "enjoyment": 52,
+      "enjoyment": 55,
       "length": "1:23"
     },
     "notes": "Can you survive this crazy dark world? Another horror themed flow level with absurdly difficult ships and lots of general inconsistencies. ZEBOBOBOBOBOBOBOBOBOBOBOBO"
@@ -14606,7 +14619,7 @@
       "nlw_lw": "Remorseless"
     },
     "stats": {
-      "enjoyment": 44,
+      "enjoyment": 42,
       "length": "1:24"
     },
     "notes": "Stereo Madness but superbuffed for a video that passed 10M views with fairly standard glow decoration thrown onto it. Verifier jumped to it from Stalemate. Stereo Remorselessness"
@@ -15828,7 +15841,7 @@
       "nlw_lw": "Relentless"
     },
     "stats": {
-      "enjoyment": 47,
+      "enjoyment": 46,
       "length": "2:32"
     },
     "notes": "Famous for its \"unique\" style and sync-based, top-heavy gameplay. Infamous for its blind and off-sync \"click sync\" sections. Don't ask him about Incipient"
@@ -15984,7 +15997,7 @@
       "nlw_lw": "Terrifying"
     },
     "stats": {
-      "enjoyment": 65,
+      "enjoyment": 64,
       "length": "1:49"
     },
     "notes": "The third and final levle of the Technology Trilogy. Most of the difficulty is stuffed into the middle parts, along with some awkward ships (tl;dr it's a Technical verification)"
@@ -17401,7 +17414,7 @@
       "nlw_lw": "Inexorable"
     },
     "stats": {
-      "enjoyment": 59,
+      "enjoyment": 60,
       "length": "2:49"
     },
     "notes": "Legendary former top 1 remake of Bloodbath. Adds a slow ship at the beginning that's like being under anaesthesia but also an extremely nerve-racking extension. Easier than PPF"
@@ -18792,7 +18805,7 @@
       "nlw_lw": "Merciless"
     },
     "stats": {
-      "enjoyment": 48,
+      "enjoyment": 49,
       "length": "3:13"
     },
     "notes": "Former Top 1, hack verified, over 7 years on the Demonlist, over 3 minutes of brutal gameplay, this level's got it all. The pinnacle of Technical verifications"
@@ -19299,7 +19312,7 @@
       "nlw_lw": "Monstrous"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": 75,
       "length": "1:24"
     },
     "notes": "Famous green level and former top 1, this level is renowned for its good gameplay and wave sections. had a battle for #1 with tartarus for which was harder back in 2020"
@@ -19689,7 +19702,7 @@
       "nlw_lw": "Apocalyptic"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 64,
       "length": "1:05"
     },
     "notes": "The hardest rated nine circles level that matters. Extremely pretty decoration paired with very unique structuring for a NC level"
@@ -20443,7 +20456,7 @@
       "nlw_lw": "Unreal"
     },
     "stats": {
-      "enjoyment": 76,
+      "enjoyment": 59,
       "length": "4:02"
     },
     "notes": "Old mega collab that was started in 2020, took over 6 years to be released. For how old this level is, lots of the parts are very well polished and look great too. Why did I write this description like ChatGPT wrote this"
