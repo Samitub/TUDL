@@ -2548,19 +2548,6 @@
     "notes": "Starts out very slow, but picks up in speed and intensity over time. The gameplay was made by some unique creators, so keep a lookout for unconventional stuff"
   },
   {
-    "id": 147596472,
-    "name": "Nine Circles",
-    "creator": "Texic, Vexowy & AxolotlCamellia",
-    "tiers": {
-      "nlw_lw": "Beginner"
-    },
-    "stats": {
-      "enjoyment": 68,
-      "length": "0:59"
-    },
-    "notes": "1.9 level with a really hard wave at the dr- wait that's not right... checks notes Polish almost flow collab with some awkward chokepoints and a memory ending."
-  },
-  {
     "id": 87425029,
     "name": "niwa",
     "creator": "Teno & more",
@@ -2659,7 +2646,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 53,
+      "enjoyment": 56,
       "length": "1:13"
     },
     "notes": "Very calm level primarily set in an outdoors scene with deceptively hard timings and a SHMW-esque wave near the middle. Takes like 15 seconds to actually play due to the very slow start"
@@ -3003,19 +2990,6 @@
     "notes": "Modern level bearing heavy resemblance to Daydream filled with lots of fast and consistent gameplay"
   },
   {
-    "id": 83948570,
-    "name": "pulsation",
-    "creator": "SpranktonGD & more",
-    "tiers": {
-      "nlw_lw": "Beginner"
-    },
-    "stats": {
-      "enjoyment": 48,
-      "length": "1:52"
-    },
-    "notes": "Heartbeat spinoff which chooses to differentiate itself from that by taking the executive decision to instead make the second half Nearly Zero CPS"
-  },
-  {
     "id": 57019271,
     "name": "Raindance",
     "creator": "Milos482 & more",
@@ -3302,19 +3276,6 @@
     "notes": "Slow-paced icy timing level with very frontloaded balancing. The Wise Mystical Tree Awaits"
   },
   {
-    "id": 116039153,
-    "name": "SORRYNOTSORRY",
-    "creator": "culobdj",
-    "tiers": {
-      "nlw_lw": "Beginner"
-    },
-    "stats": {
-      "enjoyment": 74,
-      "length": "1:23"
-    },
-    "notes": "Quirky party themed level with lots of personality that tests a variety of gamemodes, ending with a dual that takes some time getting used to"
-  },
-  {
     "id": 40693278,
     "name": "Spectrum Blaze",
     "creator": "lTemp",
@@ -3339,19 +3300,6 @@
       "length": "1:04"
     },
     "notes": "Very colorful level that has absolutely nothing to do with mice or bugs or shoes on the gym floor. Might make your mouse squeak from the high cps"
-  },
-  {
-    "id": 116820901,
-    "name": "squelch",
-    "creator": "whlt",
-    "tiers": {
-      "nlw_lw": "Beginner"
-    },
-    "stats": {
-      "enjoyment": 75,
-      "length": "1:10"
-    },
-    "notes": "Highly silly april fools demon with tons of in-jokes and a whole newscasting segment brought by the famed :emoji9:"
   },
   {
     "id": 108212471,
@@ -5837,6 +5785,19 @@
     "notes": "Former impossible levle made for the same creator contest as Erebus. Plays about as well as you'd expect from that description. Don't get chomped!"
   },
   {
+    "id": 83948570,
+    "name": "pulsation",
+    "creator": "SpranktonGD & more",
+    "tiers": {
+      "nlw_lw": "Easy"
+    },
+    "stats": {
+      "enjoyment": 48,
+      "length": "1:52"
+    },
+    "notes": "Heartbeat spinoff which chooses to differentiate itself from that by taking the executive decision to instead make the second half Nearly Zero CPS"
+  },
+  {
     "id": 48353992,
     "name": "Pumped Up Kicks",
     "creator": "Quiken & more",
@@ -6201,6 +6162,19 @@
     "notes": "\"Low cortisol Boobawamba\", as described by the verifier. Features relatively straightforward gameplay that gets foggier in line with the song degrading"
   },
   {
+    "id": 116039153,
+    "name": "SORRYNOTSORRY",
+    "creator": "culobdj",
+    "tiers": {
+      "nlw_lw": "Easy"
+    },
+    "stats": {
+      "enjoyment": 74,
+      "length": "1:23"
+    },
+    "notes": "Quirky party themed level with lots of personality that tests a variety of gamemodes, ending with a dual that takes some time getting used to"
+  },
+  {
     "id": 121257148,
     "name": "Soundwave",
     "creator": "Polarbeahr",
@@ -6225,6 +6199,19 @@
       "length": "2:20"
     },
     "notes": "Yet another SURREALIST MASTERPIECE from QuazeryIceCube. Filled to the brim with alternate paths and very awkward chokepoints, with a notable concentration in the beginning"
+  },
+  {
+    "id": 116820901,
+    "name": "squelch",
+    "creator": "whlt",
+    "tiers": {
+      "nlw_lw": "Easy"
+    },
+    "stats": {
+      "enjoyment": 75,
+      "length": "1:10"
+    },
+    "notes": "Highly silly april fools demon with tons of in-jokes and a whole newscasting segment brought by the famed :emoji9:"
   },
   {
     "id": 89437280,
@@ -7742,7 +7729,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 69,
       "length": "1:12"
     },
     "notes": "Old grayscale 2.0 level with some slightly unbalanced gameplay"
@@ -9644,6 +9631,19 @@
       "length": "1:32"
     },
     "notes": "Solo level with cool deco that has a few scattered chokepoints strewn about. White people music"
+  },
+  {
+    "id": 151592022,
+    "name": "Night Terrors EX",
+    "creator": "ItsHybrid",
+    "tiers": {
+      "nlw_lw": "Hard"
+    },
+    "stats": {
+      "enjoyment": 74,
+      "length": "1:30"
+    },
+    "notes": "A harder remake of Night Terrors by Hinds, so expect fast-paced skill-based ship and wave gameplay. Not to be confused with ItsHybrid's other level of the exact same description"
   },
   {
     "id": 80698918,
@@ -12266,7 +12266,7 @@
       "nlw_lw": "Insane"
     },
     "stats": {
-      "enjoyment": 76,
+      "enjoyment": 75,
       "length": "1:19"
     },
     "notes": "SCREAMING IN PUBLIC RESTROOMS PRANK 👀"
@@ -13608,7 +13608,7 @@
       "enjoyment": 56,
       "length": "1:25"
     },
-    "notes": "Harder remake of Night Terrors that adds a lot of ship and wave chokepoints. Knows how to crank 90s"
+    "notes": "Harder remake of Night Terrors that adds a lot of ship and wave chokepoints. Not to be confused with ItsHybrid's other level of the exact same description"
   },
   {
     "id": 79023478,
@@ -16868,7 +16868,7 @@
       "nlw_lw": "Catastrophic"
     },
     "stats": {
-      "enjoyment": 83,
+      "enjoyment": 82,
       "length": "1:13"
     },
     "notes": "Heavily resembles Edge of the World despite not being a direct remake, with much of the same flowy gameplay style and a similar (albeit much more consistent) space theme"
@@ -17037,7 +17037,7 @@
       "nlw_lw": "Catastrophic"
     },
     "stats": {
-      "enjoyment": 63,
+      "enjoyment": 62,
       "length": "0:49"
     },
     "notes": "Formerly the shortest extreme demon, comprised of messy, spike-filled decoration and claustrophobic gameplay with a 120fps frame perfect green orb as the first click"
@@ -20397,19 +20397,6 @@
     "notes": "Dark level with lots of cool spacey backgrounds that loves to flicker your icon (and everything else onscreen honestly), paired with a LOT of fast clicking"
   },
   {
-    "id": 120012581,
-    "name": "Defeated Circles",
-    "creator": "GXQ & more",
-    "tiers": {
-      "nlw_lw": "Unreal"
-    },
-    "stats": {
-      "enjoyment": 57,
-      "length": "1:00"
-    },
-    "notes": "The hardest rated Nine Circles level inspired by the impossible challenge \"you so defeated\". This level features some ridiculous wave gaps and Zoink claims this is Top 50."
-  },
-  {
     "id": 62912799,
     "name": "Ashley Wave Trials",
     "creator": "OddMod",
@@ -20434,6 +20421,19 @@
       "length": "1:18"
     },
     "notes": "Self-described \"antagonist\" to The Golden. Its gameplay follows a lot of similar tropes (mostly being really closed-in) but this time with a lava theme and even stupider hitboxes"
+  },
+  {
+    "id": 120012581,
+    "name": "Defeated Circles",
+    "creator": "GXQ & more",
+    "tiers": {
+      "nlw_lw": "Unreal"
+    },
+    "stats": {
+      "enjoyment": 57,
+      "length": "1:00"
+    },
+    "notes": "The hardest rated Nine Circles level inspired by the impossible challenge \"you so defeated\". This level features some ridiculous wave gaps and Zoink claims this is Top 50."
   },
   {
     "id": 116174063,

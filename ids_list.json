@@ -888,6 +888,18 @@
     "notes": "Strange joke level with a strange joke song and decent gameplay (pretty nuts for a medium length)"
   },
   {
+    "id": 9571582,
+    "name": "Chasing Light",
+    "creator": "stardust1971",
+    "tiers": {
+      "ids": "Beginner"
+    },
+    "stats": {
+      "length": "1:04"
+    },
+    "notes": "Fairly obscure 1.9 demon that tests pretty much every skillset roughly equally with a side of some strange oddities, including a fairly rough dual with a Beat The System style bug that sometimes randomly desyncs the icons"
+  },
+  {
     "id": 93470943,
     "name": "Chiroptera Venenata",
     "creator": "Polarbeahr",
@@ -1716,18 +1728,6 @@
     "notes": "Cherryteam glow flow level #26"
   },
   {
-    "id": 146215564,
-    "name": "fij 13",
-    "creator": "Fij8",
-    "tiers": {
-      "ids": "Beginner"
-    },
-    "stats": {
-      "length": "1:09"
-    },
-    "notes": "If Artemis 13 was L1"
-  },
-  {
     "id": 95948205,
     "name": "Final Theory",
     "creator": "InkTheCat",
@@ -1918,18 +1918,6 @@
       "length": "1:11"
     },
     "notes": "1.9 GDPS level that's known for having rather difficult ship parts"
-  },
-  {
-    "id": 149806178,
-    "name": "Gourdy",
-    "creator": "GDFlutter",
-    "tiers": {
-      "ids": "Beginner"
-    },
-    "stats": {
-      "length": "1:26"
-    },
-    "notes": "Memory-ish oldschool design level loosely themed around the Roblox game Dandy's World"
   },
   {
     "id": 37207257,
@@ -16102,6 +16090,18 @@
       "length": "1:17"
     },
     "notes": "Very well-liked level with unorthodox gameplay and trippy decoration"
+  },
+  {
+    "id": 147596472,
+    "name": "Nine Circles",
+    "creator": "Texic and more",
+    "tiers": {
+      "ids": "Extreme"
+    },
+    "stats": {
+      "length": "0:59"
+    },
+    "notes": "If Nine Circles was a Polish glow collab. Not actually a NC level, but rather a fast-paced timing level with condensed difficulty"
   },
   {
     "id": 111200553,
