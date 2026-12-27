@@ -5172,7 +5172,6 @@
     },
     "tags": [
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-      "27edddcc-6e12-4004-a11c-562d93a601da",
       "52c89b81-c65a-4bfe-99ac-c45249dbb727",
       "79f98946-eaaa-4fd0-ba65-e73055007701",
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
@@ -5386,7 +5385,7 @@
     },
     "stats": {
       "original_position": 202,
-      "gddl_tier": 33.45,
+      "gddl_tier": 33.46,
       "nlw_tier": "Excruciating",
       "enjoyment": 61.99,
       "length_category": null
@@ -6514,38 +6513,13 @@
     "legacy": false
   },
   {
-    "id": 104464785,
-    "name": "Ykds1479ymdppr",
+    "id": 81721025,
+    "name": "qoUEO",
     "tiers": {
       "aredl": 244
     },
     "stats": {
       "original_position": 244,
-      "gddl_tier": 32.5,
-      "nlw_tier": "Inexorable",
-      "enjoyment": 60.5,
-      "length_category": null
-    },
-    "tags": [
-      "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
-      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
-      "79f98946-eaaa-4fd0-ba65-e73055007701",
-      "cb2c6069-1491-4560-acae-4af73a133683",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
-    ],
-    "song_id": 1198003,
-    "notes": null,
-    "legacy": false
-  },
-  {
-    "id": 81721025,
-    "name": "qoUEO",
-    "tiers": {
-      "aredl": 245
-    },
-    "stats": {
-      "original_position": 245,
       "gddl_tier": 33.67,
       "nlw_tier": "Excruciating",
       "enjoyment": 65.16,
@@ -6568,10 +6542,10 @@
     "id": 93281587,
     "name": "me when machine gang",
     "tiers": {
-      "aredl": 246
+      "aredl": 245
     },
     "stats": {
-      "original_position": 246,
+      "original_position": 245,
       "gddl_tier": 32.4,
       "nlw_tier": "Fuck",
       "enjoyment": 69.5,
@@ -6597,10 +6571,10 @@
     "id": 80259838,
     "name": "wind",
     "tiers": {
-      "aredl": 247
+      "aredl": 246
     },
     "stats": {
-      "original_position": 247,
+      "original_position": 246,
       "gddl_tier": 32,
       "nlw_tier": null,
       "enjoyment": 85,
@@ -6623,10 +6597,10 @@
     "id": 92583725,
     "name": "Pandemonium",
     "tiers": {
-      "aredl": 248
+      "aredl": 247
     },
     "stats": {
-      "original_position": 248,
+      "original_position": 247,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 44.29,
@@ -6653,10 +6627,10 @@
     "id": 82606722,
     "name": "The Art of the Blade",
     "tiers": {
-      "aredl": 249
+      "aredl": 248
     },
     "stats": {
-      "original_position": 249,
+      "original_position": 248,
       "gddl_tier": 32.5,
       "nlw_tier": "Inexorable",
       "enjoyment": 59.61,
@@ -6680,10 +6654,10 @@
     "id": 77518059,
     "name": "Descent Into Exile",
     "tiers": {
-      "aredl": 250
+      "aredl": 249
     },
     "stats": {
-      "original_position": 250,
+      "original_position": 249,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 47.48,
@@ -6705,10 +6679,10 @@
     "id": 96383663,
     "name": "Deep Bass",
     "tiers": {
-      "aredl": 251
+      "aredl": 250
     },
     "stats": {
-      "original_position": 251,
+      "original_position": 250,
       "gddl_tier": 32.57,
       "nlw_tier": "Inexorable",
       "enjoyment": 61.17,
@@ -6734,10 +6708,10 @@
     "id": 95675702,
     "name": "Amalgam",
     "tiers": {
-      "aredl": 252
+      "aredl": 251
     },
     "stats": {
-      "original_position": 252,
+      "original_position": 251,
       "gddl_tier": 33,
       "nlw_tier": "Inexorable",
       "enjoyment": 50.1,
@@ -6761,10 +6735,10 @@
     "id": 57828784,
     "name": "The Rupture",
     "tiers": {
-      "aredl": 253
+      "aredl": 252
     },
     "stats": {
-      "original_position": 253,
+      "original_position": 252,
       "gddl_tier": 32.47,
       "nlw_tier": "Inexorable",
       "enjoyment": 66.85,
@@ -6788,10 +6762,10 @@
     "id": 92466083,
     "name": "Jupiter My Favourite",
     "tiers": {
-      "aredl": 254
+      "aredl": 253
     },
     "stats": {
-      "original_position": 254,
+      "original_position": 253,
       "gddl_tier": 31.8,
       "nlw_tier": "Inexorable",
       "enjoyment": 69.07,
@@ -6816,10 +6790,10 @@
     "id": 127092681,
     "name": "Secret",
     "tiers": {
-      "aredl": 255
+      "aredl": 254
     },
     "stats": {
-      "original_position": 255,
+      "original_position": 254,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 52.8,
@@ -6841,10 +6815,10 @@
     "id": 128549587,
     "name": "Magic",
     "tiers": {
-      "aredl": 256
+      "aredl": 255
     },
     "stats": {
-      "original_position": 256,
+      "original_position": 255,
       "gddl_tier": 33,
       "nlw_tier": "Inexorable",
       "enjoyment": 93.14,
@@ -6870,10 +6844,10 @@
     "id": 68600127,
     "name": "Silent Club",
     "tiers": {
-      "aredl": 257
+      "aredl": 256
     },
     "stats": {
-      "original_position": 257,
+      "original_position": 256,
       "gddl_tier": 31.67,
       "nlw_tier": "Fuck",
       "enjoyment": 45.71,
@@ -6900,10 +6874,10 @@
     "id": 59800588,
     "name": "Kappa",
     "tiers": {
-      "aredl": 258
+      "aredl": 257
     },
     "stats": {
-      "original_position": 258,
+      "original_position": 257,
       "gddl_tier": 32.8,
       "nlw_tier": "Inexorable",
       "enjoyment": 65.08,
@@ -6924,10 +6898,10 @@
     "id": 103373693,
     "name": "FARBIDI THEORY",
     "tiers": {
-      "aredl": 259
+      "aredl": 258
     },
     "stats": {
-      "original_position": 259,
+      "original_position": 258,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 57.46,
@@ -6952,10 +6926,10 @@
     "id": 124037637,
     "name": "Bloom",
     "tiers": {
-      "aredl": 260
+      "aredl": 259
     },
     "stats": {
-      "original_position": 260,
+      "original_position": 259,
       "gddl_tier": 32,
       "nlw_tier": "Catastrophic",
       "enjoyment": 90.7,
@@ -6979,10 +6953,10 @@
     "id": 113750365,
     "name": "BIRD MACHINE LANDS",
     "tiers": {
-      "aredl": 261
+      "aredl": 260
     },
     "stats": {
-      "original_position": 261,
+      "original_position": 260,
       "gddl_tier": 33,
       "nlw_tier": null,
       "enjoyment": 69,
@@ -7004,10 +6978,10 @@
     "id": 103947139,
     "name": "LD50",
     "tiers": {
-      "aredl": 262
+      "aredl": 261
     },
     "stats": {
-      "original_position": 262,
+      "original_position": 261,
       "gddl_tier": 32.14,
       "nlw_tier": "Inexorable",
       "enjoyment": 81.5,
@@ -7030,10 +7004,10 @@
     "id": 133286223,
     "name": "the ocean of fish",
     "tiers": {
-      "aredl": 263
+      "aredl": 262
     },
     "stats": {
-      "original_position": 263,
+      "original_position": 262,
       "gddl_tier": 32.67,
       "nlw_tier": "Inexorable",
       "enjoyment": 89,
@@ -7059,10 +7033,10 @@
     "id": 98284764,
     "name": "DsinK",
     "tiers": {
-      "aredl": 264
+      "aredl": 263
     },
     "stats": {
-      "original_position": 264,
+      "original_position": 263,
       "gddl_tier": 32.33,
       "nlw_tier": "Inexorable",
       "enjoyment": 87.78,
@@ -7087,10 +7061,10 @@
     "id": 110965084,
     "name": "Nabil Let Go",
     "tiers": {
-      "aredl": 265
+      "aredl": 264
     },
     "stats": {
-      "original_position": 265,
+      "original_position": 264,
       "gddl_tier": 32.67,
       "nlw_tier": "Inexorable",
       "enjoyment": 49.19,
@@ -7111,10 +7085,10 @@
     "id": 102712028,
     "name": "BarbarosFinaleFinale",
     "tiers": {
-      "aredl": 266
+      "aredl": 265
     },
     "stats": {
-      "original_position": 266,
+      "original_position": 265,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 63.46,
@@ -7137,10 +7111,10 @@
     "id": 112351854,
     "name": "Sank",
     "tiers": {
-      "aredl": 267
+      "aredl": 266
     },
     "stats": {
-      "original_position": 267,
+      "original_position": 266,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 67.17,
@@ -7163,10 +7137,10 @@
     "id": 60870688,
     "name": "Asterios",
     "tiers": {
-      "aredl": 268
+      "aredl": 267
     },
     "stats": {
-      "original_position": 268,
+      "original_position": 267,
       "gddl_tier": 32,
       "nlw_tier": "Inexorable",
       "enjoyment": 73.91,
@@ -7190,10 +7164,10 @@
     "id": 42584142,
     "name": "Bloodlust",
     "tiers": {
-      "aredl": 269
+      "aredl": 268
     },
     "stats": {
-      "original_position": 269,
+      "original_position": 268,
       "gddl_tier": 31.99,
       "nlw_tier": "Inexorable",
       "enjoyment": 59.52,
@@ -7216,10 +7190,10 @@
     "id": 90420966,
     "name": "Escape Room",
     "tiers": {
-      "aredl": 270
+      "aredl": 269
     },
     "stats": {
-      "original_position": 270,
+      "original_position": 269,
       "gddl_tier": 32.64,
       "nlw_tier": "Inexorable",
       "enjoyment": 63.06,
@@ -7234,6 +7208,31 @@
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
     ],
     "song_id": 1051395,
+    "notes": null,
+    "legacy": false
+  },
+  {
+    "id": 104464785,
+    "name": "Ykds1479ymdppr",
+    "tiers": {
+      "aredl": 270
+    },
+    "stats": {
+      "original_position": 270,
+      "gddl_tier": 32.5,
+      "nlw_tier": "Inexorable",
+      "enjoyment": 60.5,
+      "length_category": null
+    },
+    "tags": [
+      "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
+      "79f98946-eaaa-4fd0-ba65-e73055007701",
+      "cb2c6069-1491-4560-acae-4af73a133683",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ],
+    "song_id": 1198003,
     "notes": null,
     "legacy": false
   },
@@ -8688,7 +8687,7 @@
     },
     "stats": {
       "original_position": 326,
-      "gddl_tier": 31.25,
+      "gddl_tier": 31.29,
       "nlw_tier": "Catastrophic",
       "enjoyment": 60.46,
       "length_category": null
@@ -10741,7 +10740,7 @@
     },
     "stats": {
       "original_position": 405,
-      "gddl_tier": 30.2,
+      "gddl_tier": 30.25,
       "nlw_tier": "Terrifying",
       "enjoyment": 65.17,
       "length_category": null
@@ -12945,7 +12944,7 @@
     },
     "stats": {
       "original_position": 492,
-      "gddl_tier": 27.94,
+      "gddl_tier": 27.97,
       "nlw_tier": "Remorseless",
       "enjoyment": 80.52,
       "length_category": null
@@ -13777,7 +13776,8 @@
       "52c89b81-c65a-4bfe-99ac-c45249dbb727",
       "7323b68e-e5c6-4ebc-a660-9241cc50df85",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-      "cb2c6069-1491-4560-acae-4af73a133683"
+      "cb2c6069-1491-4560-acae-4af73a133683",
+      "ea20e1e4-2954-4511-ad58-6082931302bf"
     ],
     "song_id": 1493774,
     "notes": null,
@@ -13979,6 +13979,7 @@
     "tags": [
       "0ccb4d72-a68f-48fe-acce-7b1363c55698",
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
+      "422128dd-9512-40ad-958c-3dd5a8582b3e",
       "7323b68e-e5c6-4ebc-a660-9241cc50df85",
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
       "a5120814-7f23-46b9-97d0-18e9ccd57bff",
@@ -15334,7 +15335,7 @@
       "original_position": 586,
       "gddl_tier": null,
       "nlw_tier": null,
-      "enjoyment": 0,
+      "enjoyment": 32.5,
       "length_category": null
     },
     "tags": [
@@ -16044,7 +16045,7 @@
     },
     "stats": {
       "original_position": 614,
-      "gddl_tier": 26.75,
+      "gddl_tier": 26.6,
       "nlw_tier": "Extreme",
       "enjoyment": 67.27,
       "length_category": null
@@ -16777,7 +16778,7 @@
     },
     "stats": {
       "original_position": 643,
-      "gddl_tier": 27.27,
+      "gddl_tier": 27.69,
       "nlw_tier": "Extreme",
       "enjoyment": 50.76,
       "length_category": null
@@ -17010,7 +17011,9 @@
       "length_category": null
     },
     "tags": [
+      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
       "a062e9a5-58de-4405-b285-1fd35e87e117",
+      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
       "cb2c6069-1491-4560-acae-4af73a133683",
       "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
@@ -17778,13 +17781,38 @@
     "legacy": false
   },
   {
-    "id": 94410319,
-    "name": "Ouroboros Startpos 2",
+    "id": 57430694,
+    "name": "Anoxysm",
     "tiers": {
       "aredl": 683
     },
     "stats": {
       "original_position": 683,
+      "gddl_tier": 26.12,
+      "nlw_tier": "Insane",
+      "enjoyment": 72.07,
+      "length_category": null
+    },
+    "tags": [
+      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
+      "8ef590da-0cb1-4da8-89c3-b7318067d2da",
+      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
+      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
+      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
+      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+    ],
+    "song_id": 129910,
+    "notes": null,
+    "legacy": false
+  },
+  {
+    "id": 94410319,
+    "name": "Ouroboros Startpos 2",
+    "tiers": {
+      "aredl": 684
+    },
+    "stats": {
+      "original_position": 684,
       "gddl_tier": 26.03,
       "nlw_tier": "Insane",
       "enjoyment": 70.99,
@@ -17807,10 +17835,10 @@
     "id": 27904579,
     "name": "The Hell World",
     "tiers": {
-      "aredl": 684
+      "aredl": 685
     },
     "stats": {
-      "original_position": 684,
+      "original_position": 685,
       "gddl_tier": 26.87,
       "nlw_tier": "Insane",
       "enjoyment": 51.58,
@@ -17832,10 +17860,10 @@
     "id": 33387622,
     "name": "SubSonic",
     "tiers": {
-      "aredl": 685
+      "aredl": 686
     },
     "stats": {
-      "original_position": 685,
+      "original_position": 686,
       "gddl_tier": 26.07,
       "nlw_tier": "Insane",
       "enjoyment": 72.4,
@@ -17858,10 +17886,10 @@
     "id": 48679353,
     "name": "Audio Expulsion",
     "tiers": {
-      "aredl": 686
+      "aredl": 687
     },
     "stats": {
-      "original_position": 686,
+      "original_position": 687,
       "gddl_tier": 26.22,
       "nlw_tier": "Insane",
       "enjoyment": 71.42,
@@ -17884,10 +17912,10 @@
     "id": 83652881,
     "name": "Dormant World",
     "tiers": {
-      "aredl": 687
+      "aredl": 688
     },
     "stats": {
-      "original_position": 687,
+      "original_position": 688,
       "gddl_tier": 25.75,
       "nlw_tier": "Extreme",
       "enjoyment": 92.54,
@@ -17910,10 +17938,10 @@
     "id": 71524389,
     "name": "MONSTROSITY",
     "tiers": {
-      "aredl": 688
+      "aredl": 689
     },
     "stats": {
-      "original_position": 688,
+      "original_position": 689,
       "gddl_tier": 26.75,
       "nlw_tier": "Insane",
       "enjoyment": 39.95,
@@ -17936,10 +17964,10 @@
     "id": 58578389,
     "name": "Khorne",
     "tiers": {
-      "aredl": 689
+      "aredl": 690
     },
     "stats": {
-      "original_position": 689,
+      "original_position": 690,
       "gddl_tier": 26.75,
       "nlw_tier": "Extreme",
       "enjoyment": 77.93,
@@ -17961,10 +17989,10 @@
     "id": 107226949,
     "name": "Unfair Evening",
     "tiers": {
-      "aredl": 690
+      "aredl": 691
     },
     "stats": {
-      "original_position": 690,
+      "original_position": 691,
       "gddl_tier": 26.33,
       "nlw_tier": "Insane",
       "enjoyment": 74.04,
@@ -17987,10 +18015,10 @@
     "id": 140155271,
     "name": "Enamored",
     "tiers": {
-      "aredl": 691
+      "aredl": 692
     },
     "stats": {
-      "original_position": 691,
+      "original_position": 692,
       "gddl_tier": null,
       "nlw_tier": null,
       "enjoyment": 92.5,
@@ -18013,10 +18041,10 @@
     "id": 89748074,
     "name": "Crippled Depression",
     "tiers": {
-      "aredl": 692
+      "aredl": 693
     },
     "stats": {
-      "original_position": 692,
+      "original_position": 693,
       "gddl_tier": 26.71,
       "nlw_tier": "Insane",
       "enjoyment": 33.84,
@@ -18031,31 +18059,6 @@
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
     ],
     "song_id": -1,
-    "notes": null,
-    "legacy": false
-  },
-  {
-    "id": 57430694,
-    "name": "Anoxysm",
-    "tiers": {
-      "aredl": 693
-    },
-    "stats": {
-      "original_position": 693,
-      "gddl_tier": 26.12,
-      "nlw_tier": "Insane",
-      "enjoyment": 72.07,
-      "length_category": null
-    },
-    "tags": [
-      "52c89b81-c65a-4bfe-99ac-c45249dbb727",
-      "8ef590da-0cb1-4da8-89c3-b7318067d2da",
-      "a5120814-7f23-46b9-97d0-18e9ccd57bff",
-      "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
-      "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
-    ],
-    "song_id": 129910,
     "notes": null,
     "legacy": false
   },
@@ -19353,7 +19356,6 @@
       "161c9e2f-c8b6-4cde-8b76-d02a87f552d6",
       "422128dd-9512-40ad-958c-3dd5a8582b3e",
       "697f3149-218c-4037-9419-679fbe35c346",
-      "7323b68e-e5c6-4ebc-a660-9241cc50df85",
       "a5120814-7f23-46b9-97d0-18e9ccd57bff",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
       "cb2c6069-1491-4560-acae-4af73a133683",
@@ -19511,6 +19513,7 @@
       "264239a1-9478-4560-a1f6-d68e7e43575c",
       "41e31113-f4df-4947-8565-e4118c264da7",
       "422128dd-9512-40ad-958c-3dd5a8582b3e",
+      "568dec20-9ed6-4709-9017-c60aafde0069",
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
       "ea20e1e4-2954-4511-ad58-6082931302bf",
@@ -21452,7 +21455,8 @@
       "79f98946-eaaa-4fd0-ba65-e73055007701",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
       "cb2c6069-1491-4560-acae-4af73a133683",
-      "f962bff4-a4dd-44f1-91c2-47e34f554284"
+      "f962bff4-a4dd-44f1-91c2-47e34f554284",
+      "fbd44034-9db7-46bf-b283-2daa384b6af0"
     ],
     "song_id": 1100206,
     "notes": null,
@@ -23726,7 +23730,7 @@
       "original_position": 919,
       "gddl_tier": 23.34,
       "nlw_tier": "Hard",
-      "enjoyment": 84.02,
+      "enjoyment": 84.3,
       "length_category": null
     },
     "tags": [
@@ -24167,7 +24171,7 @@
     },
     "stats": {
       "original_position": 936,
-      "gddl_tier": 24.73,
+      "gddl_tier": 24.58,
       "nlw_tier": "Very Hard",
       "enjoyment": 76.5,
       "length_category": null
@@ -24612,7 +24616,9 @@
       "length_category": null
     },
     "tags": [
+      "0ccb4d72-a68f-48fe-acce-7b1363c55698",
       "264239a1-9478-4560-a1f6-d68e7e43575c",
+      "79f98946-eaaa-4fd0-ba65-e73055007701",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
       "cb2c6069-1491-4560-acae-4af73a133683",
       "d2ebd1b6-b698-4720-8a13-c254d5d5dd72",
@@ -25643,7 +25649,7 @@
       "original_position": 994,
       "gddl_tier": 23.6,
       "nlw_tier": "Hard",
-      "enjoyment": 63.75,
+      "enjoyment": 64.01,
       "length_category": null
     },
     "tags": [
@@ -29959,7 +29965,7 @@
       "original_position": 1170,
       "gddl_tier": 22.89,
       "nlw_tier": "Easy",
-      "enjoyment": 55.87,
+      "enjoyment": 55.3,
       "length_category": null
     },
     "tags": [
@@ -30750,6 +30756,7 @@
       "7323b68e-e5c6-4ebc-a660-9241cc50df85",
       "a062e9a5-58de-4405-b285-1fd35e87e117",
       "cb2c6069-1491-4560-acae-4af73a133683",
+      "ea3f89d3-d9d7-422a-b5c0-2f1639074a69",
       "f962bff4-a4dd-44f1-91c2-47e34f554284"
     ],
     "song_id": 678606,
@@ -31707,7 +31714,7 @@
       "original_position": 1244,
       "gddl_tier": 21.56,
       "nlw_tier": "Easy",
-      "enjoyment": 69.76,
+      "enjoyment": 70.22,
       "length_category": null
     },
     "tags": [
@@ -32165,7 +32172,7 @@
       "original_position": 1262,
       "gddl_tier": 21.56,
       "nlw_tier": "Easy",
-      "enjoyment": 69.03,
+      "enjoyment": 69.67,
       "length_category": null
     },
     "tags": [
@@ -34889,7 +34896,7 @@
       "original_position": 1371,
       "gddl_tier": 21.05,
       "nlw_tier": "Beginner",
-      "enjoyment": 80.33,
+      "enjoyment": 80,
       "length_category": null
     },
     "tags": [
@@ -35740,6 +35747,7 @@
       "length_category": null
     },
     "tags": [
+      "1126a7d5-658a-4b03-91cb-698160156bbc",
       "79f98946-eaaa-4fd0-ba65-e73055007701",
       "8ef590da-0cb1-4da8-89c3-b7318067d2da",
       "ad96cde2-cf5e-4cd6-85fb-cc9a42fdd243",
@@ -39179,7 +39187,7 @@
     },
     "stats": {
       "original_position": 1542,
-      "gddl_tier": 21.5,
+      "gddl_tier": 21.51,
       "nlw_tier": "Beginner",
       "enjoyment": 66.74,
       "length_category": null
@@ -40267,7 +40275,7 @@
       "original_position": 1585,
       "gddl_tier": 20.74,
       "nlw_tier": "Beginner",
-      "enjoyment": 74.71,
+      "enjoyment": 75.12,
       "length_category": null
     },
     "tags": [
@@ -40565,7 +40573,7 @@
       "original_position": 1597,
       "gddl_tier": 20.34,
       "nlw_tier": "Beginner",
-      "enjoyment": 41,
+      "enjoyment": 34.17,
       "length_category": null
     },
     "tags": [
@@ -40663,7 +40671,7 @@
       "original_position": 1601,
       "gddl_tier": 20.89,
       "nlw_tier": "Beginner",
-      "enjoyment": 88.22,
+      "enjoyment": 88.51,
       "length_category": null
     },
     "tags": [
@@ -41149,7 +41157,7 @@
       "original_position": 1620,
       "gddl_tier": 20.18,
       "nlw_tier": "Beginner",
-      "enjoyment": 77.71,
+      "enjoyment": 78.07,
       "length_category": null
     },
     "tags": [
@@ -41549,7 +41557,7 @@
     },
     "stats": {
       "original_position": 1636,
-      "gddl_tier": 20.16,
+      "gddl_tier": 20.19,
       "nlw_tier": "Beginner",
       "enjoyment": 72.31,
       "length_category": null
@@ -42085,7 +42093,7 @@
       "original_position": 1659,
       "gddl_tier": 20.3,
       "nlw_tier": "Beginner",
-      "enjoyment": 54.02,
+      "enjoyment": 54.63,
       "length_category": null
     },
     "tags": [
@@ -42261,7 +42269,7 @@
       "original_position": 1667,
       "gddl_tier": 20.73,
       "nlw_tier": "Beginner",
-      "enjoyment": 56.38,
+      "enjoyment": 60.6,
       "length_category": null
     },
     "tags": [

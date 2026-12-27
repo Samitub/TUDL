@@ -832,32 +832,6 @@
     "notes": null
   },
   {
-    "id": 100841803,
-    "name": "Dashplorers",
-    "creator": "RuebeXPX",
-    "tiers": {
-      "hds": "Demote"
-    },
-    "stats": {
-      "enjoyment": 78,
-      "length": "1:46"
-    },
-    "notes": "A level that combines Dash and Explorers, and abuses camera and wall-walking features endlessly. This is the Deadlocked X of 2.2."
-  },
-  {
-    "id": 121977564,
-    "name": "Deadly Games II",
-    "creator": "DamianosKabanos",
-    "tiers": {
-      "hds": "Demote"
-    },
-    "stats": {
-      "enjoyment": 65,
-      "length": "1:03"
-    },
-    "notes": null
-  },
-  {
     "id": 267443,
     "name": "deluxeedition",
     "creator": "JiJangs",
@@ -1688,19 +1662,6 @@
       "length": "1:03"
     },
     "notes": "Flowy level with basic decoration that is aggressively fast with high suspense and an awkward last jump."
-  },
-  {
-    "id": 108218214,
-    "name": "KATAMARI",
-    "creator": "MonkeyInABowl",
-    "tiers": {
-      "hds": "Demote"
-    },
-    "stats": {
-      "enjoyment": 79,
-      "length": "1:35"
-    },
-    "notes": null
   },
   {
     "id": 149867590,
