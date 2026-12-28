@@ -208,6 +208,19 @@
     "notes": "Fairly flashy and monochromatic effect level that only uses the ship alongside 2.2 ship physics. Tests the capabilities of this restriction in various ways. ADOFAI ass song"
   },
   {
+    "id": 147255948,
+    "name": "Quantum Circles",
+    "creator": "Xepheron",
+    "tiers": {
+      "nlw_lw": "Fuck"
+    },
+    "stats": {
+      "enjoyment": null,
+      "length": "1:22"
+    },
+    "notes": "2-player Nine Circles level that consists almost entirely of dual wave shenanigans (even outside of the drop) and an obscene surplus of keys"
+  },
+  {
     "id": 91042484,
     "name": "Sides Of My Mind",
     "creator": "MaxxoRMeN",
@@ -1060,7 +1073,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 79,
+      "enjoyment": 81,
       "length": "0:58"
     },
     "notes": "Colorful level with lots of unique gameplay ideas and a well-synced wave part near the end"
@@ -1307,7 +1320,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 34,
+      "enjoyment": 39,
       "length": "1:25"
     },
     "notes": "Basically like MadHouse but more annoying and hack-buffed, thus placing it at the bottom of the legacy list and permanently tricking people into thinking it's gonna be easy"
@@ -4353,6 +4366,19 @@
       "length": "1:27"
     },
     "notes": "Originally hack verified hi remake that got unrated for that reason but then rerated a few days later after being reverified legitimately. Just like the original, the drop is a lot harder"
+  },
+  {
+    "id": 123978376,
+    "name": "Candy",
+    "creator": "JellyPPG",
+    "tiers": {
+      "nlw_lw": "Easy"
+    },
+    "stats": {
+      "enjoyment": null,
+      "length": "1:24"
+    },
+    "notes": "Ridiculously overflashy level that was supposed to be a layout according to the creator. Features Roblox, Powerpuff Girls and a… S3rl song? (that has to replace Skibidi Toilet DUBSTEP)"
   },
   {
     "id": 111849025,
@@ -7499,6 +7525,19 @@
       "length": "1:01"
     },
     "notes": "Extreme demon that started as a ship challenge, but was made into a full level (with 90% of the difficulty in the ship). Uses some shaders as it was released in super early 2.2"
+  },
+  {
+    "id": 93188625,
+    "name": "Friend Zone",
+    "creator": "BangoDack",
+    "tiers": {
+      "nlw_lw": "Medium"
+    },
+    "stats": {
+      "enjoyment": 46,
+      "length": "2:06"
+    },
+    "notes": "Modern styled level that took three years to get rated. The enjoyment could be explained by the questionable predrop and scattered chokepoints throughout"
   },
   {
     "id": 108267677,
