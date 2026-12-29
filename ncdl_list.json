@@ -3872,7 +3872,7 @@
       "ncdl": 48
     },
     "stats": {
-      "enjoyment": 64.67,
+      "enjoyment": 64.72,
       "length": "0:59",
       "victors": 211,
       "coins": 2,
@@ -4855,11 +4855,172 @@
     ]
   },
   {
+    "id": 134171086,
+    "name": "Time Lapse",
+    "creator": "GrenadeofTacos",
+    "tiers": {
+      "ncdl": 60
+    },
+    "stats": {
+      "enjoyment": 46.91,
+      "length": "1:37",
+      "victors": 57,
+      "coins": 3,
+      "rating": "Featured",
+      "difficulty": "Insane Demon",
+      "game_version": "2.2",
+      "worst_fail": 98
+    },
+    "verifier": "GrenadeofTacos",
+    "extra": false,
+    "description": "Earth Circles 02",
+    "packs": [
+      "1.9 GDPS Pack V1"
+    ],
+    "ncdl_id": 167,
+    "added": null,
+    "history": [
+      {
+        "from": null,
+        "to": 52,
+        "type": "MOVE",
+        "reason": "Time Lapse promoted to #52",
+        "date": "2026-03-09"
+      },
+      {
+        "from": 52,
+        "to": 49,
+        "type": "MOVE",
+        "reason": "Time Lapse moved to #49",
+        "date": "2026-03-09"
+      },
+      {
+        "from": 49,
+        "to": 50,
+        "type": "SHIFT",
+        "reason": "Ringy Paracosm promoted to #9",
+        "date": "2026-03-16"
+      },
+      {
+        "from": 50,
+        "to": 51,
+        "type": "SHIFT",
+        "reason": "The Nautical moved to #8",
+        "date": "2026-04-01"
+      },
+      {
+        "from": 51,
+        "to": 52,
+        "type": "SHIFT",
+        "reason": "Golden Paracosm moved to #12",
+        "date": "2026-04-01"
+      },
+      {
+        "from": 52,
+        "to": 46,
+        "type": "SHIFT",
+        "reason": "Renumber after deletion cleanup",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 46,
+        "to": 47,
+        "type": "SHIFT",
+        "reason": "Aerial Gleam moved to #7",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 47,
+        "to": 48,
+        "type": "SHIFT",
+        "reason": "Indivine moved to #11",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 48,
+        "to": 49,
+        "type": "SHIFT",
+        "reason": "Auditory Breaker moved to #33",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 49,
+        "to": 50,
+        "type": "SHIFT",
+        "reason": "Our Fountain moved to #46",
+        "date": "2026-04-04"
+      },
+      {
+        "from": 50,
+        "to": 49,
+        "type": "MOVE",
+        "reason": "Time Lapse moved to #49",
+        "date": "2026-04-26"
+      },
+      {
+        "from": 49,
+        "to": 50,
+        "type": "SHIFT",
+        "reason": "Fracture promoted to #6",
+        "date": "2026-04-30"
+      },
+      {
+        "from": 62,
+        "to": 60,
+        "type": "SHIFT",
+        "reason": "Below No Survivors\nAbove Cant Let Go Circles",
+        "date": "2026-12-29"
+      },
+      {
+        "from": 62,
+        "to": 60,
+        "type": "SHIFT",
+        "reason": "Below No Survivors\nAbove Nine CircleX",
+        "date": "2026-12-29"
+      }
+    ],
+    "copies": []
+  },
+  {
+    "id": 136107497,
+    "name": "Cant Let Go Circles",
+    "creator": "awesomeme360",
+    "tiers": {
+      "ncdl": 61
+    },
+    "stats": {
+      "enjoyment": 54.53,
+      "length": "1:21",
+      "victors": 37,
+      "coins": 3,
+      "rating": "Featured",
+      "difficulty": "Insane Demon",
+      "game_version": "2.2",
+      "worst_fail": 83
+    },
+    "verifier": "awesomeme360",
+    "extra": false,
+    "description": "Insane Demon remake of Cant Let Go Circles by Tapwreck / Verified by Me / #DemonTime",
+    "packs": [],
+    "ncdl_id": 202,
+    "added": "2026-08-19",
+    "history": [
+      {
+        "from": null,
+        "to": 58,
+        "type": "CREATE",
+        "reason": "Below Nine CircleX\nAbove Time Lapse",
+        "date": "2026-08-19"
+      }
+    ],
+    "copies": []
+  },
+  {
     "id": 36522386,
     "name": "Nine CircleX",
     "creator": "ViPriN, Rustam, & Zobros",
     "tiers": {
-      "ncdl": 60
+      "ncdl": 62
     },
     "stats": {
       "enjoyment": 48.86,
@@ -4972,153 +5133,20 @@
         "type": "SHIFT",
         "reason": "Fracture promoted to #6",
         "date": "2026-04-30"
-      }
-    ],
-    "copies": []
-  },
-  {
-    "id": 136107497,
-    "name": "Cant Let Go Circles",
-    "creator": "awesomeme360",
-    "tiers": {
-      "ncdl": 61
-    },
-    "stats": {
-      "enjoyment": 54.53,
-      "length": "1:21",
-      "victors": 37,
-      "coins": 3,
-      "rating": "Featured",
-      "difficulty": "Insane Demon",
-      "game_version": "2.2",
-      "worst_fail": 83
-    },
-    "verifier": "awesomeme360",
-    "extra": false,
-    "description": "Insane Demon remake of Cant Let Go Circles by Tapwreck / Verified by Me / #DemonTime",
-    "packs": [],
-    "ncdl_id": 202,
-    "added": "2026-08-19",
-    "history": [
-      {
-        "from": null,
-        "to": 58,
-        "type": "CREATE",
-        "reason": "Below Nine CircleX\nAbove Time Lapse",
-        "date": "2026-08-19"
-      }
-    ],
-    "copies": []
-  },
-  {
-    "id": 134171086,
-    "name": "Time Lapse",
-    "creator": "GrenadeofTacos",
-    "tiers": {
-      "ncdl": 62
-    },
-    "stats": {
-      "enjoyment": 46.91,
-      "length": "1:37",
-      "victors": 57,
-      "coins": 3,
-      "rating": "Featured",
-      "difficulty": "Insane Demon",
-      "game_version": "2.2",
-      "worst_fail": 98
-    },
-    "verifier": "GrenadeofTacos",
-    "extra": false,
-    "description": "Earth Circles 02",
-    "packs": [
-      "1.9 GDPS Pack V1"
-    ],
-    "ncdl_id": 167,
-    "added": null,
-    "history": [
-      {
-        "from": null,
-        "to": 52,
-        "type": "MOVE",
-        "reason": "Time Lapse promoted to #52",
-        "date": "2026-03-09"
       },
       {
-        "from": 52,
-        "to": 49,
-        "type": "MOVE",
-        "reason": "Time Lapse moved to #49",
-        "date": "2026-03-09"
-      },
-      {
-        "from": 49,
-        "to": 50,
+        "from": 61,
+        "to": 62,
         "type": "SHIFT",
-        "reason": "Ringy Paracosm promoted to #9",
-        "date": "2026-03-16"
+        "reason": "Below Nine CircleX\nAbove Falling Stars",
+        "date": "2026-12-29"
       },
       {
-        "from": 50,
-        "to": 51,
+        "from": 61,
+        "to": 62,
         "type": "SHIFT",
-        "reason": "The Nautical moved to #8",
-        "date": "2026-04-01"
-      },
-      {
-        "from": 51,
-        "to": 52,
-        "type": "SHIFT",
-        "reason": "Golden Paracosm moved to #12",
-        "date": "2026-04-01"
-      },
-      {
-        "from": 52,
-        "to": 46,
-        "type": "SHIFT",
-        "reason": "Renumber after deletion cleanup",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 46,
-        "to": 47,
-        "type": "SHIFT",
-        "reason": "Aerial Gleam moved to #7",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 47,
-        "to": 48,
-        "type": "SHIFT",
-        "reason": "Indivine moved to #11",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 48,
-        "to": 49,
-        "type": "SHIFT",
-        "reason": "Auditory Breaker moved to #33",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 49,
-        "to": 50,
-        "type": "SHIFT",
-        "reason": "Our Fountain moved to #46",
-        "date": "2026-04-04"
-      },
-      {
-        "from": 50,
-        "to": 49,
-        "type": "MOVE",
-        "reason": "Time Lapse moved to #49",
-        "date": "2026-04-26"
-      },
-      {
-        "from": 49,
-        "to": 50,
-        "type": "SHIFT",
-        "reason": "Fracture promoted to #6",
-        "date": "2026-04-30"
+        "reason": "Below Cant Let Go Circles\nAbove Falling Stars",
+        "date": "2026-12-29"
       }
     ],
     "copies": []
@@ -9962,7 +9990,7 @@
       "ncdl": 98
     },
     "stats": {
-      "enjoyment": 72.1,
+      "enjoyment": 72.06,
       "length": "1:11",
       "victors": 293,
       "coins": 0,
@@ -10900,9 +10928,9 @@
       "ncdl": 104
     },
     "stats": {
-      "enjoyment": 66.84,
+      "enjoyment": 66.71,
       "length": "1:08",
-      "victors": 279,
+      "victors": 280,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -11055,9 +11083,9 @@
       "ncdl": 105
     },
     "stats": {
-      "enjoyment": 39,
+      "enjoyment": 38.91,
       "length": "1:12",
-      "victors": 160,
+      "victors": 161,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -12140,9 +12168,9 @@
       "ncdl": 112
     },
     "stats": {
-      "enjoyment": 71.66,
+      "enjoyment": 71.96,
       "length": "2:02",
-      "victors": 144,
+      "victors": 145,
       "coins": 3,
       "rating": "Epic",
       "difficulty": "Hard Demon",
@@ -13218,7 +13246,7 @@
     "stats": {
       "enjoyment": 62.22,
       "length": "1:00",
-      "victors": 533,
+      "victors": 534,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -13393,9 +13421,9 @@
       "ncdl": 121
     },
     "stats": {
-      "enjoyment": 72.65,
+      "enjoyment": 72.7,
       "length": "1:08",
-      "victors": 227,
+      "victors": 228,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
@@ -13904,9 +13932,9 @@
       "ncdl": 124
     },
     "stats": {
-      "enjoyment": 68.74,
+      "enjoyment": 68.97,
       "length": "1:18",
-      "victors": 174,
+      "victors": 175,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -14841,9 +14869,9 @@
       "ncdl": 131
     },
     "stats": {
-      "enjoyment": 62.17,
+      "enjoyment": 62.19,
       "length": "1:15",
-      "victors": 230,
+      "victors": 231,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15369,9 +15397,9 @@
       "ncdl": 134
     },
     "stats": {
-      "enjoyment": 71.79,
+      "enjoyment": 71.81,
       "length": "1:31",
-      "victors": 950,
+      "victors": 951,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15541,9 +15569,9 @@
       "ncdl": 135
     },
     "stats": {
-      "enjoyment": 72.27,
+      "enjoyment": 72.29,
       "length": "1:02",
-      "victors": 800,
+      "victors": 801,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Hard Demon",
@@ -15880,14 +15908,14 @@
       "ncdl": 137
     },
     "stats": {
-      "enjoyment": 60.47,
+      "enjoyment": 60.56,
       "length": "1:05",
-      "victors": 298,
+      "victors": 299,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Hard Demon",
       "game_version": "1.9",
-      "worst_fail": 89
+      "worst_fail": 96
     },
     "verifier": "Hakkou",
     "extra": false,
@@ -16259,9 +16287,9 @@
       "ncdl": 140
     },
     "stats": {
-      "enjoyment": 50.09,
+      "enjoyment": 49.79,
       "length": "1:06",
-      "victors": 246,
+      "victors": 247,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Medium Demon",
@@ -17414,9 +17442,9 @@
       "ncdl": 148
     },
     "stats": {
-      "enjoyment": 57.22,
+      "enjoyment": 57.35,
       "length": "1:11",
-      "victors": 250,
+      "victors": 251,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -17833,9 +17861,9 @@
       "ncdl": 151
     },
     "stats": {
-      "enjoyment": 61.24,
+      "enjoyment": 61.21,
       "length": "1:07",
-      "victors": 355,
+      "victors": 356,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -18024,14 +18052,14 @@
       "ncdl": 152
     },
     "stats": {
-      "enjoyment": 64.37,
+      "enjoyment": 64.71,
       "length": "1:00",
-      "victors": 128,
+      "victors": 129,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
       "game_version": "2.1",
-      "worst_fail": 83
+      "worst_fail": 95
     },
     "verifier": "qiomiin",
     "extra": true,
@@ -18058,9 +18086,9 @@
       "ncdl": 153
     },
     "stats": {
-      "enjoyment": 63.85,
+      "enjoyment": 64.17,
       "length": "1:10",
-      "victors": 256,
+      "victors": 259,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -19441,9 +19469,9 @@
       "ncdl": 160
     },
     "stats": {
-      "enjoyment": 61.49,
+      "enjoyment": 61.56,
       "length": "0:55",
-      "victors": 397,
+      "victors": 398,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Medium Demon",
@@ -19851,9 +19879,9 @@
       "ncdl": 162
     },
     "stats": {
-      "enjoyment": 56.35,
+      "enjoyment": 56.31,
       "length": "0:41",
-      "victors": 378,
+      "victors": 383,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Medium Demon",
@@ -20059,7 +20087,7 @@
     "stats": {
       "enjoyment": 71.19,
       "length": "1:04",
-      "victors": 405,
+      "victors": 406,
       "coins": 0,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -20275,9 +20303,9 @@
       "ncdl": 164
     },
     "stats": {
-      "enjoyment": 74.11,
+      "enjoyment": 74.1,
       "length": "1:15",
-      "victors": 388,
+      "victors": 389,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -20685,9 +20713,9 @@
       "ncdl": 166
     },
     "stats": {
-      "enjoyment": 82.13,
+      "enjoyment": 82.14,
       "length": "1:02",
-      "victors": 540,
+      "victors": 542,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -20891,7 +20919,7 @@
     "stats": {
       "enjoyment": 63.06,
       "length": "1:07",
-      "victors": 449,
+      "victors": 450,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -21095,7 +21123,7 @@
     "stats": {
       "enjoyment": 63.28,
       "length": "1:00",
-      "victors": 386,
+      "victors": 388,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -21301,7 +21329,7 @@
     "stats": {
       "enjoyment": 62.69,
       "length": "1:34",
-      "victors": 358,
+      "victors": 359,
       "coins": 1,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -21507,7 +21535,7 @@
     "stats": {
       "enjoyment": 58.7,
       "length": "1:01",
-      "victors": 397,
+      "victors": 398,
       "coins": 0,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -22142,9 +22170,9 @@
       "ncdl": 173
     },
     "stats": {
-      "enjoyment": 55.53,
+      "enjoyment": 55.47,
       "length": "0:46",
-      "victors": 262,
+      "victors": 263,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -24038,9 +24066,9 @@
       "ncdl": 183
     },
     "stats": {
-      "enjoyment": 60.19,
+      "enjoyment": 60.14,
       "length": "0:59",
-      "victors": 739,
+      "victors": 743,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -24263,9 +24291,9 @@
       "ncdl": 184
     },
     "stats": {
-      "enjoyment": 59.28,
+      "enjoyment": 59.16,
       "length": "1:26",
-      "victors": 674,
+      "victors": 676,
       "coins": 2,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -24488,9 +24516,9 @@
       "ncdl": 185
     },
     "stats": {
-      "enjoyment": 76.99,
+      "enjoyment": 76.92,
       "length": "0:48",
-      "victors": 799,
+      "victors": 802,
       "coins": 3,
       "rating": "Featured",
       "difficulty": "Easy Demon",
@@ -24713,9 +24741,9 @@
       "ncdl": 186
     },
     "stats": {
-      "enjoyment": 50.89,
+      "enjoyment": 50.86,
       "length": "1:09",
-      "victors": 866,
+      "victors": 868,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Easy Demon",
@@ -24939,9 +24967,9 @@
       "ncdl": 187
     },
     "stats": {
-      "enjoyment": 68.81,
+      "enjoyment": 68.79,
       "length": "1:10",
-      "victors": 1046,
+      "victors": 1047,
       "coins": 3,
       "rating": "Rated",
       "difficulty": "Easy Demon",
