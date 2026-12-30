@@ -1237,15 +1237,15 @@
   {
     "id": 143189976,
     "name": "Fracture",
-    "creator": "sirdoggy",
+    "creator": "sirdoggy and Tellibira",
     "tiers": {
       "hds": "Demote"
     },
     "stats": {
       "enjoyment": 90,
-      "length": null
+      "length": "1:09"
     },
-    "notes": null
+    "notes": "Very well received duality gauntlet entry with pretty unique gameplay. May or may not have turned out a bit too hard for the contest."
   },
   {
     "id": 111209234,
@@ -5353,7 +5353,7 @@
       "enjoyment": 76,
       "length": "1:53"
     },
-    "notes": null
+    "notes": "Hell-themed level that takes itself a little too seriously. Beware of the last dual, as well as the level taking a bit of time to learn."
   },
   {
     "id": 106562277,
@@ -6263,7 +6263,7 @@
       "enjoyment": 66,
       "length": "1:05"
     },
-    "notes": null
+    "notes": "A level with the song slowly getting more intense as the level progresses. Has some ship chokepoints, as well as a learny ending with hard timings."
   },
   {
     "id": 56936301,
@@ -10839,7 +10839,7 @@
       "enjoyment": 66,
       "length": "1:22"
     },
-    "notes": null
+    "notes": "Electrodynamix remake with a twist, the twist being that it’s made by Noriega. Expect his signature duals and a fuckton of memory."
   },
   {
     "id": 14321727,
@@ -11879,7 +11879,7 @@
       "enjoyment": 54,
       "length": "1:37"
     },
-    "notes": null
+    "notes": "Fanmade threequel to the TOE series. Has memory parts, gimmicky gameplay, and an annoying UFO in the first half."
   },
   {
     "id": 29917082,
@@ -12594,7 +12594,7 @@
       "enjoyment": 67,
       "length": "1:30"
     },
-    "notes": null
+    "notes": "A pretty first-half heavy level that becomes much easier once you learn it. Most of the learning will be done at the memory cube in the middle."
   },
   {
     "id": 116138739,
@@ -14687,7 +14687,7 @@
       "enjoyment": 66,
       "length": "1:07"
     },
-    "notes": null
+    "notes": "Sync-based design level with some difficult timings, a spider in the middle that doesn't sync well, and a very chokeable ending. The name has nothing to do with the level."
   },
   {
     "id": 67461519,

@@ -4932,6 +4932,18 @@
     "notes": "1.9 level very highly regarded as one of the best of its time (and probably ever). The duals at the drop are quite learny, especially the later ones"
   },
   {
+    "id": 9386703,
+    "name": "Combo Breaker",
+    "creator": "Konter123",
+    "tiers": {
+      "ids": "Easy"
+    },
+    "stats": {
+      "length": "1:15"
+    },
+    "notes": "Faithful Vlacc-styled level reminiscent of Bit Reaper, but without the back-heavy balancing"
+  },
+  {
     "id": 90854946,
     "name": "Comeback",
     "creator": "Soverney",
