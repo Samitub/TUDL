@@ -75,7 +75,7 @@
       "enjoyment": 90,
       "length": "Varies"
     },
-    "notes": "A damn near list-worthy minigame level made by renowned indie developer YoReid. 50 rooms of 2 button controls that thankfully play better than its predecessors"
+    "notes": "A damn near list-worthy (at some point) minigame level made by renowned indie developer YoReid. 50 rooms of 2 button controls that thankfully play better than its predecessors"
   },
   {
     "id": 43357575,
@@ -1788,7 +1788,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 71,
+      "enjoyment": null,
       "length": "1:20"
     },
     "notes": "Not to be confused with Hyper Ascent by the same creator, this is a remake of that. Doesn't change much except adding a dual at the end and being deliberately end heavy. EXTERMINATE"
@@ -1814,7 +1814,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 79,
+      "enjoyment": 80,
       "length": "1:08"
     },
     "notes": "WHO WANT ME? NO [100%]"
@@ -1827,7 +1827,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 48,
+      "enjoyment": null,
       "length": "1:10"
     },
     "notes": "Very warm-colored level that is hell-themed but only, like, sometimes. You will NOT believe what the song is!"
@@ -2581,7 +2581,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 73,
+      "enjoyment": 72,
       "length": "1:09"
     },
     "notes": "Solo grayscale Nine Circles level moreso inspired by the 2016-2018 era \"vortex\" levels, created by a name that Might be familiar"
@@ -3725,7 +3725,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 51,
+      "enjoyment": 50,
       "length": "1:05"
     },
     "notes": "Twitch \"themed\" (mostly glow) map with some EDM song that some guy you might have heard of thinks is bad"
@@ -5298,7 +5298,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 82,
+      "enjoyment": 83,
       "length": "2:04"
     },
     "notes": "Impressive rainbow level that RobTop inexplicably took 4 years to rate somehow. Formerly filled to the brim with jank but recently got updated to remove said jank"
@@ -6104,7 +6104,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 69,
       "length": "1:10"
     },
     "notes": "A solo made and verified extreme demon that focuses exclusively on 2.2 upside down and dual ship physics with the last third ramping up in difficulty. Beware of the trollface."
@@ -8691,7 +8691,7 @@
       "nlw_lw": "Medium"
     },
     "stats": {
-      "enjoyment": 56,
+      "enjoyment": 57,
       "length": "1:38"
     },
     "notes": "Extremely skillbased 1.9 style level with some unique ideas and many tricky timings scattered throughout."
@@ -8938,7 +8938,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 54,
+      "enjoyment": null,
       "length": "1:53"
     },
     "notes": "\"1.9 remake of Bloodbath\" with a space theme made to make fun of 1.9 demakes of popular levels. Features similar gameplay with random twists in certain parts, including a memory ball"
@@ -9679,7 +9679,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 74,
+      "enjoyment": null,
       "length": "1:30"
     },
     "notes": "A harder remake of Night Terrors by Hinds, so expect fast-paced skill-based ship and wave gameplay. Not to be confused with ItsHybrid's other level of the exact same description"
@@ -9835,7 +9835,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 62,
+      "enjoyment": 61,
       "length": "1:54"
     },
     "notes": "High quality yet laggy megacollab with a rainbow colour scheme. Flash's part is by far the hardest. Lame"
@@ -11295,6 +11295,19 @@
       "length": "5:13"
     },
     "notes": "Long effect level representing the creator's personal struggles with creating, testing many gamemodes (but mostly cube) across its runtime"
+  },
+  {
+    "id": 148951841,
+    "name": "Spider Waltz",
+    "creator": "KuraiYonaka & more",
+    "tiers": {
+      "nlw_lw": "Very Hard"
+    },
+    "stats": {
+      "enjoyment": 25,
+      "length": "1:27"
+    },
+    "notes": "Quirky level with lots of fun spider gameplay set to a wJust kidding it's a weirdly chokepointy Vlacc-inspired design level with no waltz and like six seconds of spider gameplay"
   },
   {
     "id": 125387083,
@@ -13956,7 +13969,7 @@
       "nlw_lw": "Remorseless"
     },
     "stats": {
-      "enjoyment": 84,
+      "enjoyment": 85,
       "length": "3:38"
     },
     "notes": "<- read for info (Extremely long and stressful level with hard gameplay throughout the entirety of its runtime)"
@@ -18467,7 +18480,7 @@
       "nlw_lw": "Excruciating"
     },
     "stats": {
-      "enjoyment": 75,
+      "enjoyment": 74,
       "length": "0:39"
     },
     "notes": "Short level with extremely noisy decoration and a difficult wave section for the entire drop. Might as well be a memory level with how hard to see it is. Don't wait on the title screen......"
@@ -19520,7 +19533,7 @@
       "nlw_lw": "Apocalyptic"
     },
     "stats": {
-      "enjoyment": 66,
+      "enjoyment": 65,
       "length": "2:05"
     },
     "notes": "Hence the name, yet another 2p level. Played in \"splitscreen\", with the two players separated into the top and bottom halves of the screen. Two insane demons in a trenchcoat"
