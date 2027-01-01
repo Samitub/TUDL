@@ -5280,6 +5280,18 @@
     "notes": "Fairly unremarkable megacollab primarily made by French creators. Features a lot of random memory elements and ridiculously disjointed decoration"
   },
   {
+    "id": 8164555,
+    "name": "effot",
+    "creator": "ozpectro",
+    "tiers": {
+      "ids": "Easy"
+    },
+    "stats": {
+      "length": "0:50"
+    },
+    "notes": "Short level that recieved a \"bug fix\" update yet still remains one of the most painfully non functional levels in the game"
+  },
+  {
     "id": 16592526,
     "name": "Electric Facility",
     "creator": "AbstractDark",
@@ -8098,18 +8110,6 @@
       "length": "1:01"
     },
     "notes": "1.9GDPS core-esque level with some visibility issues in the wave at 32% and some really tight ending timings, especially 95%"
-  },
-  {
-    "id": 8164555,
-    "name": "effot",
-    "creator": "ozpectro",
-    "tiers": {
-      "ids": "Medium"
-    },
-    "stats": {
-      "length": "0:50"
-    },
-    "notes": "Short level that recieved a \"bug fix\" update yet still remains one of the most painfully non functional levels in the game"
   },
   {
     "id": 88620181,

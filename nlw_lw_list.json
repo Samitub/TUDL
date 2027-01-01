@@ -7646,7 +7646,7 @@
   {
     "id": 66858272,
     "name": "Goldcrest Palace",
-    "creator": "GrenadeOfTacos",
+    "creator": "GrenadeOfTacos & royen",
     "tiers": {
       "nlw_lw": "Medium"
     },
@@ -7654,7 +7654,7 @@
       "enjoyment": 68,
       "length": "1:25"
     },
-    "notes": "Megacollab made entirely within the 1.9 editor with very impressive visuals given those restrictions. Probably responsible for the popularization of the 1.9 GDPS"
+    "notes": "Collab made entirely within the 1.9 editor with very impressive visuals given those restrictions. Probably responsible for the popularization of the 1.9 GDPS"
   },
   {
     "id": 81518815,
@@ -7928,6 +7928,19 @@
       "length": "2:55"
     },
     "notes": "Heartbreak conveyed through a very dual-heavy level. The deco and difficulty significantly fall off as soon as you lose your dual icon, turning the second half into a map pack level"
+  },
+  {
+    "id": 101341519,
+    "name": "Lyrae",
+    "creator": "GDSkele & more",
+    "tiers": {
+      "nlw_lw": "Medium"
+    },
+    "stats": {
+      "enjoyment": 70,
+      "length": "1:27"
+    },
+    "notes": "Colorful (though typically purple) megacollab with a vague fantasy theme and average fast-paced gameplay"
   },
   {
     "id": 83214961,
@@ -14417,6 +14430,19 @@
     "notes": "Mostly purple glow/flow level with bad optimization and transitions and y'know what the gameplay is just weird"
   },
   {
+    "id": 150445388,
+    "name": "MACHINEGUN",
+    "creator": "Renn241",
+    "tiers": {
+      "nlw_lw": "Remorseless"
+    },
+    "stats": {
+      "enjoyment": 81,
+      "length": "1:22"
+    },
+    "notes": "Extremely intense level with very dynamic gameplay including a symmetric dual near the end and a last wave similar to Saul Goodman's wave. Impossible to fluke from 0%"
+  },
+  {
     "id": 47043002,
     "name": "Missing Benefits",
     "creator": "T G I & more",
@@ -15997,7 +16023,7 @@
       "nlw_lw": "Terrifying"
     },
     "stats": {
-      "enjoyment": 68,
+      "enjoyment": 66,
       "length": "2:10"
     },
     "notes": "1.9 GDPS level with much less detailed decoration than what usually comes from over there. Thankfully it still has the absurdly hard wave parts to compensate"
@@ -17472,6 +17498,19 @@
     "notes": "Barbaros Finale remake infected with the shmigels virus. Makes for a really funny level, some wacky imported gameplay, and Barbaros becoming TOO powerful"
   },
   {
+    "id": 113750365,
+    "name": "BIRD MACHINE LANDS",
+    "creator": "Bimms",
+    "tiers": {
+      "nlw_lw": "Inexorable"
+    },
+    "stats": {
+      "enjoyment": 69,
+      "length": "1:47"
+    },
+    "notes": "Heartbeat-esque level filled with extremely odd timing gameplay and a brief 2-player section. Carries disturbing implications on the state of the Industrialized Bird Society"
+  },
+  {
     "id": 42584142,
     "name": "Bloodlust",
     "creator": "Knobbelboy & more",
@@ -18798,6 +18837,19 @@
     "notes": "Short pixely robot-only extreme taking place on a snowy mountain. Gets progressively faster and faster with consistently difficult timings all the way through"
   },
   {
+    "id": 115380769,
+    "name": "Starlit Stroll",
+    "creator": "Enfur",
+    "tiers": {
+      "nlw_lw": "Merciless"
+    },
+    "stats": {
+      "enjoyment": 74,
+      "length": "2:05"
+    },
+    "notes": "Very calm and starlit level with some really neat progression and a gnarly last click. Gets very fast which juxtaposes with the calm song well"
+  },
+  {
     "id": 112231282,
     "name": "Swing Swing",
     "creator": "KazaGD & more",
@@ -19017,19 +19069,6 @@
       "length": "1:16"
     },
     "notes": "Very floral Amplitron endeavor with their signature gameplay style with lots of tight ship and wave parts, tight timings, and CPS bursts"
-  },
-  {
-    "id": 115380769,
-    "name": "Starlit Stroll",
-    "creator": "Enfur",
-    "tiers": {
-      "nlw_lw": "Merciless"
-    },
-    "stats": {
-      "enjoyment": 74,
-      "length": "2:05"
-    },
-    "notes": "Extremely interesting level with alot of progression, getting harder throughout its runtime and going very well with the song, be afraid of the dual"
   },
   {
     "id": 87130877,
@@ -20742,7 +20781,7 @@
       "nlw_lw": "Unfathomable"
     },
     "stats": {
-      "enjoyment": null,
+      "enjoyment": 10,
       "length": "2:46"
     },
     "notes": "The official sequel to Slaughterhouse, now verified after almost 400 streams. Contains lots of harsh high CPS wave and has some particularly brutal parts later on in Greafer and Burgadaz."

@@ -59,14 +59,14 @@
       "ncdl": 0
     },
     "stats": {
-      "enjoyment": 52,
+      "enjoyment": 59.91,
       "length": "2:30",
-      "victors": 2,
+      "victors": 12,
       "coins": 2,
       "rating": "Featured",
       "difficulty": "Insane Demon",
       "game_version": "2.2",
-      "worst_fail": 70
+      "worst_fail": 82
     },
     "verifier": "Henabi",
     "extra": false,
@@ -3898,7 +3898,7 @@
       "ncdl": 48
     },
     "stats": {
-      "enjoyment": 64.64,
+      "enjoyment": 64.7,
       "length": "0:59",
       "victors": 212,
       "coins": 2,
