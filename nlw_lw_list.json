@@ -3283,7 +3283,7 @@
       "nlw_lw": "Beginner"
     },
     "stats": {
-      "enjoyment": 52,
+      "enjoyment": 51,
       "length": "1:00"
     },
     "notes": "Slow-paced icy timing level with very frontloaded balancing. The Wise Mystical Tree Awaits"
@@ -4219,7 +4219,7 @@
       "nlw_lw": "Easy"
     },
     "stats": {
-      "enjoyment": 73,
+      "enjoyment": 72,
       "length": "1:01"
     },
     "notes": "Generally well liked, the difficulty drops substantially in the second half. Watch out for the wave around 30%!"
@@ -8899,7 +8899,7 @@
       "nlw_lw": "Hard"
     },
     "stats": {
-      "enjoyment": 61,
+      "enjoyment": 60,
       "length": "1:29"
     },
     "notes": "The third levle in the TeamN2 trilogy, with the strangest gameplay gimmicks out of all of them. Rare example of a Hand Demon"
@@ -11200,7 +11200,7 @@
       "nlw_lw": "Very Hard"
     },
     "stats": {
-      "enjoyment": 39,
+      "enjoyment": 48,
       "length": "10:18"
     },
     "notes": "The first classic extreme between 10 and 20 minutes, using the song to its fullest. Very dual heavy and can be pretty laggy due to lots of particles. COME ON, FIGHT THE POWER!"
@@ -12738,6 +12738,19 @@
       "length": "1:12"
     },
     "notes": "Fittingly trippy in both gameplay and visuals, with lots of gimmicks that take a bit to figure out. Canny"
+  },
+  {
+    "id": 125504051,
+    "name": "XDAY",
+    "creator": "Gam3r2234",
+    "tiers": {
+      "nlw_lw": "Insane"
+    },
+    "stats": {
+      "enjoyment": 55,
+      "length": "1:48"
+    },
+    "notes": "Gimmicky and eclectic in both deco and gameplay, switching between a bunch of surreal glitchy environments and being loaded with 2.2 features. The song says homosexuality Lol"
   },
   {
     "id": 93241372,

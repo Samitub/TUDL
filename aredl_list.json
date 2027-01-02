@@ -9,7 +9,7 @@
       "original_position": 1,
       "gddl_tier": 39,
       "nlw_tier": null,
-      "enjoyment": null,
+      "enjoyment": 10,
       "length_category": null
     },
     "tags": [
@@ -3989,7 +3989,7 @@
     },
     "stats": {
       "original_position": 148,
-      "gddl_tier": 35,
+      "gddl_tier": 34.8,
       "nlw_tier": null,
       "enjoyment": 61.31,
       "length_category": null
@@ -4076,7 +4076,7 @@
     "stats": {
       "original_position": 151,
       "gddl_tier": 35,
-      "nlw_tier": null,
+      "nlw_tier": "Merciless",
       "enjoyment": 74.38,
       "length_category": null
     },
@@ -6994,7 +6994,7 @@
     "stats": {
       "original_position": 261,
       "gddl_tier": 33,
-      "nlw_tier": null,
+      "nlw_tier": "Inexorable",
       "enjoyment": 69,
       "length_category": null
     },
@@ -7280,7 +7280,7 @@
     },
     "stats": {
       "original_position": 272,
-      "gddl_tier": 32.63,
+      "gddl_tier": 32.67,
       "nlw_tier": "Inexorable",
       "enjoyment": 62.25,
       "length_category": null
@@ -7929,7 +7929,7 @@
     },
     "stats": {
       "original_position": 297,
-      "gddl_tier": 31.87,
+      "gddl_tier": 31.85,
       "nlw_tier": "Catastrophic",
       "enjoyment": 78,
       "length_category": null
@@ -11420,7 +11420,7 @@
       "original_position": 431,
       "gddl_tier": 29.08,
       "nlw_tier": "Relentless",
-      "enjoyment": 61.45,
+      "enjoyment": 61.48,
       "length_category": null
     },
     "tags": [
@@ -13276,7 +13276,7 @@
     },
     "stats": {
       "original_position": 505,
-      "gddl_tier": 28.5,
+      "gddl_tier": 28.47,
       "nlw_tier": "Remorseless",
       "enjoyment": 66.33,
       "length_category": null
@@ -14059,7 +14059,7 @@
     },
     "stats": {
       "original_position": 536,
-      "gddl_tier": 26.9,
+      "gddl_tier": 27,
       "nlw_tier": "Remorseless",
       "enjoyment": 82.14,
       "length_category": null
@@ -14513,7 +14513,7 @@
     },
     "stats": {
       "original_position": 554,
-      "gddl_tier": 26.9,
+      "gddl_tier": 26.85,
       "nlw_tier": "Remorseless",
       "enjoyment": 82.65,
       "length_category": null
@@ -15068,7 +15068,7 @@
     },
     "stats": {
       "original_position": 575,
-      "gddl_tier": 27.87,
+      "gddl_tier": 27.89,
       "nlw_tier": "Remorseless",
       "enjoyment": 86.26,
       "length_category": null
@@ -15956,7 +15956,7 @@
     "stats": {
       "original_position": 610,
       "gddl_tier": 28,
-      "nlw_tier": null,
+      "nlw_tier": "Remorseless",
       "enjoyment": 80.86,
       "length_category": null
     },
@@ -16335,7 +16335,7 @@
     },
     "stats": {
       "original_position": 625,
-      "gddl_tier": 26.71,
+      "gddl_tier": 26.72,
       "nlw_tier": "Extreme",
       "enjoyment": 84,
       "length_category": null
@@ -16637,7 +16637,7 @@
     },
     "stats": {
       "original_position": 637,
-      "gddl_tier": 26.88,
+      "gddl_tier": 26.89,
       "nlw_tier": "Extreme",
       "enjoyment": 63.26,
       "length_category": null
@@ -20148,7 +20148,7 @@
     },
     "stats": {
       "original_position": 776,
-      "gddl_tier": 25.22,
+      "gddl_tier": 25.2,
       "nlw_tier": "Very Hard",
       "enjoyment": 87.63,
       "length_category": null
@@ -20378,7 +20378,7 @@
     },
     "stats": {
       "original_position": 785,
-      "gddl_tier": 25.16,
+      "gddl_tier": 25.17,
       "nlw_tier": "Insane",
       "enjoyment": 65.84,
       "length_category": null
@@ -20498,7 +20498,7 @@
     },
     "stats": {
       "original_position": 790,
-      "gddl_tier": 25.53,
+      "gddl_tier": 25.55,
       "nlw_tier": "Very Hard",
       "enjoyment": 56.03,
       "length_category": null
@@ -20598,7 +20598,7 @@
     },
     "stats": {
       "original_position": 794,
-      "gddl_tier": 25.18,
+      "gddl_tier": 25.17,
       "nlw_tier": "Very Hard",
       "enjoyment": 83.25,
       "length_category": null
@@ -21855,7 +21855,7 @@
       "original_position": 843,
       "gddl_tier": 25.2,
       "nlw_tier": "Very Hard",
-      "enjoyment": 39.3,
+      "enjoyment": 47.93,
       "length_category": null
     },
     "tags": [
@@ -22084,7 +22084,7 @@
     },
     "stats": {
       "original_position": 852,
-      "gddl_tier": 23.67,
+      "gddl_tier": 24,
       "nlw_tier": "Hard",
       "enjoyment": null,
       "length_category": null
@@ -24057,7 +24057,7 @@
     },
     "stats": {
       "original_position": 931,
-      "gddl_tier": 23.54,
+      "gddl_tier": 23.55,
       "nlw_tier": "Hard",
       "enjoyment": 60.5,
       "length_category": null
@@ -24157,7 +24157,7 @@
       "original_position": 935,
       "gddl_tier": 23.77,
       "nlw_tier": "Hard",
-      "enjoyment": 60.83,
+      "enjoyment": 60.17,
       "length_category": null
     },
     "tags": [
@@ -25380,7 +25380,7 @@
     },
     "stats": {
       "original_position": 983,
-      "gddl_tier": 23.87,
+      "gddl_tier": 23.88,
       "nlw_tier": "Hard",
       "enjoyment": 79.2,
       "length_category": null
@@ -26511,7 +26511,7 @@
     },
     "stats": {
       "original_position": 1029,
-      "gddl_tier": 23.62,
+      "gddl_tier": 23.64,
       "nlw_tier": "Hard",
       "enjoyment": 60.57,
       "length_category": null
@@ -27942,7 +27942,7 @@
     },
     "stats": {
       "original_position": 1087,
-      "gddl_tier": 22.78,
+      "gddl_tier": 22.77,
       "nlw_tier": "Medium",
       "enjoyment": 78.83,
       "length_category": null
@@ -28042,7 +28042,7 @@
     },
     "stats": {
       "original_position": 1091,
-      "gddl_tier": 22.69,
+      "gddl_tier": 22.71,
       "nlw_tier": "Medium",
       "enjoyment": 73.95,
       "length_category": null
@@ -28595,7 +28595,7 @@
     "stats": {
       "original_position": 1114,
       "gddl_tier": null,
-      "nlw_tier": null,
+      "nlw_tier": "Medium",
       "enjoyment": 70,
       "length_category": null
     },
@@ -29136,7 +29136,7 @@
     },
     "stats": {
       "original_position": 1135,
-      "gddl_tier": 22.2,
+      "gddl_tier": 22.19,
       "nlw_tier": "Medium",
       "enjoyment": 59.97,
       "length_category": null
@@ -30049,7 +30049,7 @@
     },
     "stats": {
       "original_position": 1173,
-      "gddl_tier": 22.89,
+      "gddl_tier": 22.86,
       "nlw_tier": "Easy",
       "enjoyment": 55.51,
       "length_category": null
@@ -31051,7 +31051,7 @@
     },
     "stats": {
       "original_position": 1217,
-      "gddl_tier": 22.7,
+      "gddl_tier": 22.72,
       "nlw_tier": "Medium",
       "enjoyment": 55.52,
       "length_category": null
@@ -31501,7 +31501,7 @@
       "original_position": 1235,
       "gddl_tier": 22.15,
       "nlw_tier": "Easy",
-      "enjoyment": 64.78,
+      "enjoyment": 64.8,
       "length_category": null
     },
     "tags": [
@@ -31773,7 +31773,7 @@
     },
     "stats": {
       "original_position": 1246,
-      "gddl_tier": 22.54,
+      "gddl_tier": 22.57,
       "nlw_tier": "Easy",
       "enjoyment": 60.14,
       "length_category": null
@@ -31824,7 +31824,7 @@
     },
     "stats": {
       "original_position": 1248,
-      "gddl_tier": 22.33,
+      "gddl_tier": 22.25,
       "nlw_tier": "Easy",
       "enjoyment": 79.44,
       "length_category": null
@@ -32153,7 +32153,7 @@
       "original_position": 1261,
       "gddl_tier": 21.8,
       "nlw_tier": "Easy",
-      "enjoyment": 72.74,
+      "enjoyment": 72.39,
       "length_category": null
     },
     "tags": [
@@ -33675,7 +33675,7 @@
     },
     "stats": {
       "original_position": 1322,
-      "gddl_tier": 21.88,
+      "gddl_tier": 21.89,
       "nlw_tier": "Easy",
       "enjoyment": 49.87,
       "length_category": null
@@ -33876,7 +33876,7 @@
     },
     "stats": {
       "original_position": 1330,
-      "gddl_tier": 22.07,
+      "gddl_tier": 22.06,
       "nlw_tier": "Medium",
       "enjoyment": 62.77,
       "length_category": null
@@ -34785,7 +34785,7 @@
     },
     "stats": {
       "original_position": 1366,
-      "gddl_tier": 21.34,
+      "gddl_tier": 21.35,
       "nlw_tier": "Beginner",
       "enjoyment": 65.18,
       "length_category": null
@@ -35524,7 +35524,7 @@
     },
     "stats": {
       "original_position": 1395,
-      "gddl_tier": 21.67,
+      "gddl_tier": 21.66,
       "nlw_tier": "Easy",
       "enjoyment": 59.05,
       "length_category": null
@@ -36107,7 +36107,7 @@
     },
     "stats": {
       "original_position": 1418,
-      "gddl_tier": 21.4,
+      "gddl_tier": 21.38,
       "nlw_tier": "Beginner",
       "enjoyment": 49.94,
       "length_category": null
@@ -38969,7 +38969,7 @@
     },
     "stats": {
       "original_position": 1533,
-      "gddl_tier": 21.04,
+      "gddl_tier": 21.07,
       "nlw_tier": "Beginner",
       "enjoyment": 54.06,
       "length_category": null
@@ -39299,7 +39299,7 @@
     },
     "stats": {
       "original_position": 1546,
-      "gddl_tier": 21.51,
+      "gddl_tier": 21.5,
       "nlw_tier": "Beginner",
       "enjoyment": 67.22,
       "length_category": null
@@ -39346,7 +39346,7 @@
     },
     "stats": {
       "original_position": 1548,
-      "gddl_tier": 20.87,
+      "gddl_tier": 20.88,
       "nlw_tier": "Beginner",
       "enjoyment": 62.81,
       "length_category": null
@@ -39952,7 +39952,7 @@
       "original_position": 1572,
       "gddl_tier": 21,
       "nlw_tier": "Beginner",
-      "enjoyment": 51.67,
+      "enjoyment": 51.16,
       "length_category": null
     },
     "tags": [
@@ -40709,7 +40709,7 @@
     },
     "stats": {
       "original_position": 1602,
-      "gddl_tier": 20.33,
+      "gddl_tier": 20.32,
       "nlw_tier": "Beginner",
       "enjoyment": 39.23,
       "length_category": null
@@ -41293,7 +41293,7 @@
     },
     "stats": {
       "original_position": 1625,
-      "gddl_tier": 20.21,
+      "gddl_tier": 20.2,
       "nlw_tier": "Beginner",
       "enjoyment": 78.07,
       "length_category": null
@@ -41397,7 +41397,7 @@
       "original_position": 1629,
       "gddl_tier": 20.92,
       "nlw_tier": "Beginner",
-      "enjoyment": 76.55,
+      "enjoyment": 76.52,
       "length_category": null
     },
     "tags": [
@@ -41418,7 +41418,7 @@
     },
     "stats": {
       "original_position": 1630,
-      "gddl_tier": 20.73,
+      "gddl_tier": 20.74,
       "nlw_tier": "Beginner",
       "enjoyment": 75.53,
       "length_category": null
@@ -41592,7 +41592,7 @@
     },
     "stats": {
       "original_position": 1637,
-      "gddl_tier": 20.78,
+      "gddl_tier": 20.79,
       "nlw_tier": "Beginner",
       "enjoyment": 78.69,
       "length_category": null
@@ -42406,7 +42406,7 @@
     },
     "stats": {
       "original_position": 1672,
-      "gddl_tier": 20.77,
+      "gddl_tier": 20.71,
       "nlw_tier": "Beginner",
       "enjoyment": 60.6,
       "length_category": null
@@ -42613,7 +42613,7 @@
     },
     "stats": {
       "original_position": 1681,
-      "gddl_tier": 19.93,
+      "gddl_tier": 19.94,
       "nlw_tier": "Beginner",
       "enjoyment": 47.6,
       "length_category": null
